@@ -1,0 +1,36 @@
+# Configuration for EEG Denoising Experiment
+
+# Dataset paths
+dataset:
+  raw_dir: "data/raw"
+  noisy_dir: "data/noisy"
+  splits_dir: "data/splits"
+
+# Noise mixing parameters
+noise:
+  snr_levels: [-7, -6, -5, -4, -3, -2, -1, 0, 1, 2]
+  artifact_types: ["eog", "emg"]
+
+# Band Decomposition parameters
+band_decomposition:
+  fs: 256 # Sampling frequency (assumed 256 Hz for EEGDenoiseNet)
+  bands:
+    delta: [0.5, 4]
+    theta: [4, 8]
+    alpha: [8, 13]
+    beta: [13, 30]
+    gamma: [30, 45]
+    high_freq: [45, 128] # Up to Nyquist freq
+
+# Training hyperparameters
+training:
+  learning_rate: 0.001
+  batch_size: 64
+  epochs: 50
+  optimizer: "adam"
+  loss_function: "mse"
+
+# Experiment parameters
+experiments:
+  models: ["cnn", "lstm", "rescnn", "band2cleanformer"]
+  seed: 42
