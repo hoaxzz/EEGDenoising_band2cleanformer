@@ -16,27 +16,34 @@ def run_rescnn_experiment(config_path="config.yaml"):
     config = load_config(config_path)
     set_seed(config['experiments']['seed'])
     
-    logger = setup_logger("rescnn_expr", "results/logs/rescnn_experiment.log")
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    
-    noisy_path = os.path.join(config['dataset']['noisy_dir'], "noisy_eog/noisy_eog_epochs.npy")
     clean_path = os.path.join(config['dataset']['raw_dir'], "EEG_all_epochs.npy")
     
-    dataset = EEGDataset(noisy_path, clean_path, decompose=False)
-    
-    train_size = int(0.8 * len(dataset))
-    val_size = len(dataset) - train_size
-    train_dataset, val_dataset = torch.utils.data.random_split(dataset, [train_size, val_size])
-    
-    train_loader = DataLoader(train_dataset, batch_size=config['training']['batch_size'], shuffle=True)
-    val_loader = DataLoader(val_dataset, batch_size=config['training']['batch_size'], shuffle=False)
-    
-    model = ResCNNBaseline()
-    criterion = get_loss_function(config['training']['loss_function'])
-    optimizer = torch.optim.Adam(model.parameters(), lr=config['training']['learning_rate'])
-    
-    trainer = Trainer(model, train_loader, val_loader, criterion, optimizer, device, logger, config, model_name="rescnn")
-    trainer.train()
+    for artifact_type in config['noise']['artifact_types']:
+        for mode in ['signal', 'band']:
+            print(f"\n--- Starting ResCNN training for {artifact_type.upper()} ({mode.upper()}) ---")
+            model_name = f"rescnn_{mode}_{artifact_type}"
+            logger = setup_logger(model_name, f"results/logs/{model_name}_experiment.log")
+            
+            noisy_path = os.path.join(config['dataset']['noisy_dir'], f"noisy_{artifact_type}/noisy_{artifact_type}_epochs.npy")
+            
+            decompose = (mode == 'band')
+            dataset = EEGDataset(noisy_path, clean_path, fs=config['band_decomposition']['fs'], decompose=decompose)
+            
+            train_size = int(0.8 * len(dataset))
+            val_size = len(dataset) - train_size
+            train_dataset, val_dataset = torch.utils.data.random_split(dataset, [train_size, val_size])
+            
+            train_loader = DataLoader(train_dataset, batch_size=config['training']['batch_size'], shuffle=True)
+            val_loader = DataLoader(val_dataset, batch_size=config['training']['batch_size'], shuffle=False)
+            
+            in_channels = 6 if mode == 'band' else 1
+            model = ResCNNBaseline(in_channels=in_channels)
+            criterion = get_loss_function(config['training']['loss_function'])
+            optimizer = torch.optim.Adam(model.parameters(), lr=config['training']['learning_rate'])
+            
+            trainer = Trainer(model, train_loader, val_loader, criterion, optimizer, device, logger, config, model_name=model_name)
+            trainer.train()
 
 if __name__ == "__main__":
     run_rescnn_experiment()

@@ -7,11 +7,11 @@ class CNNBaseline(nn.Module):
     Standard CNN Baseline Model for 1D EEG Denoising.
     Takes noisy EEG as input and predicts clean EEG.
     """
-    def __init__(self, input_size=512, hidden_channels=32):
+    def __init__(self, in_channels=1, input_size=512, hidden_channels=32):
         super(CNNBaseline, self).__init__()
         
         # Encoder
-        self.conv1 = nn.Conv1d(1, hidden_channels, kernel_size=15, padding=7)
+        self.conv1 = nn.Conv1d(in_channels, hidden_channels, kernel_size=15, padding=7)
         self.conv2 = nn.Conv1d(hidden_channels, hidden_channels*2, kernel_size=15, padding=7)
         self.conv3 = nn.Conv1d(hidden_channels*2, hidden_channels*4, kernel_size=15, padding=7)
         
@@ -23,8 +23,8 @@ class CNNBaseline(nn.Module):
         self.relu = nn.ReLU()
         
     def forward(self, x):
-        # x expected shape: [Batch_size, Time_steps]
-        # Reshape for Conv1d: [Batch_size, 1, Time_steps]
+        # x expected shape: [Batch_size, Time_steps] or [Batch_size, Channels, Time_steps]
+        # Reshape for Conv1d if 1D signal: [Batch_size, 1, Time_steps]
         if x.dim() == 2:
             x = x.unsqueeze(1)
             

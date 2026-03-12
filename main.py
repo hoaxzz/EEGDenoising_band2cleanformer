@@ -12,7 +12,7 @@ from experiments.band2cleanformer_experiment import run_band2cleanformer_experim
 def main():
     parser = argparse.ArgumentParser(description="EEG Denoising with Band2CleanFormer")
     parser.add_argument('--action', type=str, required=True, 
-                        choices=['setup', 'prep_data', 'train_cnn', 'train_lstm', 'train_rescnn', 'train_b2cf', 'train_all'],
+                        choices=['setup', 'prep_data', 'train_cnn', 'train_lstm', 'train_rescnn', 'train_b2cf', 'train_all', 'evaluate'],
                         help="Action to perform")
     parser.add_argument('--config', type=str, default="config.yaml", help="Path to config file")
                         
@@ -55,6 +55,11 @@ def main():
         print("--- Band2CleanFormer ---")
         run_band2cleanformer_experiment(args.config)
         print("All training complete.")
+        
+    elif args.action == 'evaluate':
+        from experiments.evaluate import evaluate_and_visualize
+        print("Starting evaluation and visualization generation...")
+        evaluate_and_visualize(args.config)
 
 if __name__ == "__main__":
     main()

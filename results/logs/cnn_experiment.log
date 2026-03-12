@@ -1,0 +1,141 @@
+2026-03-12 19:23:40,740 - cnn_expr - INFO - Starting training for cnn on cpu
+2026-03-12 19:23:51,616 - cnn_expr - INFO - Epoch 1/50 - Train Loss: 21371.360987 - Val Loss: 15040.636452
+2026-03-12 19:23:51,646 - cnn_expr - INFO - Saved new best model with Val Loss: 15040.636452
+2026-03-12 19:24:02,599 - cnn_expr - INFO - Epoch 2/50 - Train Loss: 13403.955987 - Val Loss: 12502.290039
+2026-03-12 19:24:02,606 - cnn_expr - INFO - Saved new best model with Val Loss: 12502.290039
+2026-03-12 19:24:15,129 - cnn_expr - INFO - Epoch 3/50 - Train Loss: 12012.463118 - Val Loss: 11961.433594
+2026-03-12 19:24:15,136 - cnn_expr - INFO - Saved new best model with Val Loss: 11961.433594
+2026-03-12 19:24:28,146 - cnn_expr - INFO - Epoch 4/50 - Train Loss: 11483.296739 - Val Loss: 11581.110529
+2026-03-12 19:24:28,154 - cnn_expr - INFO - Saved new best model with Val Loss: 11581.110529
+2026-03-12 19:24:40,880 - cnn_expr - INFO - Starting training for cnn on cpu
+2026-03-12 19:24:41,306 - cnn_expr - INFO - Epoch 5/50 - Train Loss: 11209.637059 - Val Loss: 11557.428800
+2026-03-12 19:24:41,314 - cnn_expr - INFO - Saved new best model with Val Loss: 11557.428800
+2026-03-12 19:24:54,777 - cnn_expr - INFO - Starting training for cnn on cpu
+2026-03-12 19:24:54,842 - cnn_expr - INFO - Epoch 6/50 - Train Loss: 11315.981922 - Val Loss: 11885.492720
+2026-03-12 19:25:12,493 - cnn_expr - INFO - Epoch 7/50 - Train Loss: 11001.260311 - Val Loss: 11468.519709
+2026-03-12 19:25:12,502 - cnn_expr - INFO - Saved new best model with Val Loss: 11468.519709
+2026-03-12 19:25:12,598 - cnn_expr - INFO - Epoch 1/50 - Train Loss: 21371.360987 - Val Loss: 15040.636452
+2026-03-12 19:25:12,610 - cnn_expr - INFO - Saved new best model with Val Loss: 15040.636452
+2026-03-12 19:25:30,946 - cnn_expr - INFO - Epoch 8/50 - Train Loss: 10832.623615 - Val Loss: 11207.958807
+2026-03-12 19:25:30,955 - cnn_expr - INFO - Saved new best model with Val Loss: 11207.958807
+2026-03-12 19:25:31,107 - cnn_expr - INFO - Epoch 2/50 - Train Loss: 13403.955987 - Val Loss: 12502.290039
+2026-03-12 19:25:31,117 - cnn_expr - INFO - Saved new best model with Val Loss: 12502.290039
+2026-03-12 19:25:48,356 - cnn_expr - INFO - Epoch 9/50 - Train Loss: 10820.449378 - Val Loss: 10948.037553
+2026-03-12 19:25:48,364 - cnn_expr - INFO - Saved new best model with Val Loss: 10948.037553
+2026-03-12 19:26:00,081 - cnn_expr - INFO - Epoch 10/50 - Train Loss: 10691.813442 - Val Loss: 10925.797585
+2026-03-12 19:26:00,088 - cnn_expr - INFO - Saved new best model with Val Loss: 10925.797585
+2026-03-12 19:26:12,135 - cnn_expr - INFO - Epoch 11/50 - Train Loss: 10563.190975 - Val Loss: 10776.539240
+2026-03-12 19:26:12,141 - cnn_expr - INFO - Saved new best model with Val Loss: 10776.539240
+2026-03-12 19:26:23,924 - cnn_expr - INFO - Epoch 12/50 - Train Loss: 10554.499750 - Val Loss: 11305.238459
+2026-03-12 19:26:34,736 - cnn_expr - INFO - Epoch 13/50 - Train Loss: 10515.813352 - Val Loss: 10868.353871
+2026-03-12 19:26:45,823 - cnn_expr - INFO - Epoch 14/50 - Train Loss: 10387.993300 - Val Loss: 11096.938299
+2026-03-12 19:26:58,020 - cnn_expr - INFO - Epoch 15/50 - Train Loss: 10295.373388 - Val Loss: 10856.136009
+2026-03-12 19:27:09,300 - cnn_expr - INFO - Epoch 16/50 - Train Loss: 10141.467455 - Val Loss: 10834.625355
+2026-03-12 19:27:21,071 - cnn_expr - INFO - Epoch 17/50 - Train Loss: 10117.524823 - Val Loss: 11081.284268
+2026-03-12 19:27:33,456 - cnn_expr - INFO - Epoch 18/50 - Train Loss: 10174.596203 - Val Loss: 10537.831143
+2026-03-12 19:27:33,463 - cnn_expr - INFO - Saved new best model with Val Loss: 10537.831143
+2026-03-12 19:27:46,406 - cnn_expr - INFO - Epoch 19/50 - Train Loss: 10050.205226 - Val Loss: 10617.868164
+2026-03-12 19:27:59,410 - cnn_expr - INFO - Epoch 20/50 - Train Loss: 10143.184797 - Val Loss: 10647.467596
+2026-03-12 19:28:12,717 - cnn_expr - INFO - Epoch 21/50 - Train Loss: 9926.377725 - Val Loss: 10682.150923
+2026-03-12 19:28:25,762 - cnn_expr - INFO - Epoch 22/50 - Train Loss: 9764.469204 - Val Loss: 10668.819425
+2026-03-12 19:28:38,576 - cnn_expr - INFO - Epoch 23/50 - Train Loss: 9711.191543 - Val Loss: 10785.271751
+2026-03-12 19:28:51,558 - cnn_expr - INFO - Epoch 24/50 - Train Loss: 9727.056743 - Val Loss: 10334.852805
+2026-03-12 19:28:51,565 - cnn_expr - INFO - Saved new best model with Val Loss: 10334.852805
+2026-03-12 19:29:04,778 - cnn_expr - INFO - Epoch 25/50 - Train Loss: 9508.458553 - Val Loss: 10633.927734
+2026-03-12 19:29:17,784 - cnn_expr - INFO - Epoch 26/50 - Train Loss: 9504.092490 - Val Loss: 11266.843839
+2026-03-12 19:29:30,956 - cnn_expr - INFO - Epoch 27/50 - Train Loss: 9363.099053 - Val Loss: 10315.448242
+2026-03-12 19:29:30,963 - cnn_expr - INFO - Saved new best model with Val Loss: 10315.448242
+2026-03-12 19:29:43,981 - cnn_expr - INFO - Epoch 28/50 - Train Loss: 9311.831736 - Val Loss: 10335.633789
+2026-03-12 19:29:57,174 - cnn_expr - INFO - Epoch 29/50 - Train Loss: 9228.495185 - Val Loss: 10546.114347
+2026-03-12 19:30:10,645 - cnn_expr - INFO - Epoch 30/50 - Train Loss: 9098.668150 - Val Loss: 10628.717685
+2026-03-12 19:30:23,767 - cnn_expr - INFO - Epoch 31/50 - Train Loss: 8960.852414 - Val Loss: 10584.070845
+2026-03-12 19:30:36,673 - cnn_expr - INFO - Epoch 32/50 - Train Loss: 8765.919286 - Val Loss: 10227.580433
+2026-03-12 19:30:36,681 - cnn_expr - INFO - Saved new best model with Val Loss: 10227.580433
+2026-03-12 19:30:49,507 - cnn_expr - INFO - Epoch 33/50 - Train Loss: 8700.050509 - Val Loss: 10305.911310
+2026-03-12 19:31:02,270 - cnn_expr - INFO - Epoch 34/50 - Train Loss: 8583.200491 - Val Loss: 10311.616655
+2026-03-12 19:31:15,349 - cnn_expr - INFO - Epoch 35/50 - Train Loss: 8365.873058 - Val Loss: 10319.456587
+2026-03-12 19:31:28,975 - cnn_expr - INFO - Epoch 36/50 - Train Loss: 8373.344079 - Val Loss: 11042.249734
+2026-03-12 19:31:42,345 - cnn_expr - INFO - Epoch 37/50 - Train Loss: 8370.431300 - Val Loss: 10342.054244
+2026-03-12 19:31:55,496 - cnn_expr - INFO - Epoch 38/50 - Train Loss: 8034.537836 - Val Loss: 10325.085494
+2026-03-12 19:32:09,228 - cnn_expr - INFO - Epoch 39/50 - Train Loss: 7865.727959 - Val Loss: 10492.231268
+2026-03-12 19:32:23,216 - cnn_expr - INFO - Epoch 40/50 - Train Loss: 7969.069256 - Val Loss: 10337.322621
+2026-03-12 19:32:37,317 - cnn_expr - INFO - Epoch 41/50 - Train Loss: 7804.178143 - Val Loss: 10587.051225
+2026-03-12 19:32:51,234 - cnn_expr - INFO - Epoch 42/50 - Train Loss: 7764.429642 - Val Loss: 10336.729759
+2026-03-12 19:33:05,002 - cnn_expr - INFO - Epoch 43/50 - Train Loss: 7422.088277 - Val Loss: 11023.661488
+2026-03-12 19:33:18,638 - cnn_expr - INFO - Epoch 44/50 - Train Loss: 7338.847656 - Val Loss: 10353.585050
+2026-03-12 19:33:32,178 - cnn_expr - INFO - Epoch 45/50 - Train Loss: 7124.099859 - Val Loss: 10208.630460
+2026-03-12 19:33:32,184 - cnn_expr - INFO - Saved new best model with Val Loss: 10208.630460
+2026-03-12 19:33:44,765 - cnn_expr - INFO - Epoch 46/50 - Train Loss: 7107.316315 - Val Loss: 10186.784979
+2026-03-12 19:33:44,771 - cnn_expr - INFO - Saved new best model with Val Loss: 10186.784979
+2026-03-12 19:33:58,442 - cnn_expr - INFO - Epoch 47/50 - Train Loss: 6845.285588 - Val Loss: 10246.595348
+2026-03-12 19:34:10,082 - cnn_expr - INFO - Epoch 48/50 - Train Loss: 6742.487509 - Val Loss: 10437.465021
+2026-03-12 19:34:22,936 - cnn_expr - INFO - Epoch 49/50 - Train Loss: 6529.670387 - Val Loss: 10377.479670
+2026-03-12 19:34:33,997 - cnn_expr - INFO - Epoch 50/50 - Train Loss: 6319.322890 - Val Loss: 10506.436390
+2026-03-12 19:34:33,999 - cnn_expr - INFO - Training complete.
+2026-03-12 19:35:03,139 - cnn_expr - INFO - Starting training for cnn on cuda
+2026-03-12 19:35:04,622 - cnn_expr - INFO - Epoch 1/50 - Train Loss: 21373.366007 - Val Loss: 15086.817028
+2026-03-12 19:35:04,632 - cnn_expr - INFO - Saved new best model with Val Loss: 15086.817028
+2026-03-12 19:35:05,849 - cnn_expr - INFO - Epoch 2/50 - Train Loss: 13457.734511 - Val Loss: 12556.088690
+2026-03-12 19:35:05,858 - cnn_expr - INFO - Saved new best model with Val Loss: 12556.088690
+2026-03-12 19:35:07,087 - cnn_expr - INFO - Epoch 3/50 - Train Loss: 12007.114757 - Val Loss: 12016.797053
+2026-03-12 19:35:07,098 - cnn_expr - INFO - Saved new best model with Val Loss: 12016.797053
+2026-03-12 19:35:08,333 - cnn_expr - INFO - Epoch 4/50 - Train Loss: 11482.648097 - Val Loss: 11573.776101
+2026-03-12 19:35:08,341 - cnn_expr - INFO - Saved new best model with Val Loss: 11573.776101
+2026-03-12 19:35:09,572 - cnn_expr - INFO - Epoch 5/50 - Train Loss: 11204.729878 - Val Loss: 11580.190696
+2026-03-12 19:35:10,803 - cnn_expr - INFO - Epoch 6/50 - Train Loss: 11245.084757 - Val Loss: 11760.184126
+2026-03-12 19:35:12,037 - cnn_expr - INFO - Epoch 7/50 - Train Loss: 11013.356945 - Val Loss: 11888.875089
+2026-03-12 19:35:13,276 - cnn_expr - INFO - Epoch 8/50 - Train Loss: 10911.830260 - Val Loss: 11034.242543
+2026-03-12 19:35:13,285 - cnn_expr - INFO - Saved new best model with Val Loss: 11034.242543
+2026-03-12 19:35:14,515 - cnn_expr - INFO - Epoch 9/50 - Train Loss: 10775.492642 - Val Loss: 10979.815518
+2026-03-12 19:35:14,524 - cnn_expr - INFO - Saved new best model with Val Loss: 10979.815518
+2026-03-12 19:35:15,751 - cnn_expr - INFO - Epoch 10/50 - Train Loss: 10679.688953 - Val Loss: 10908.555398
+2026-03-12 19:35:15,760 - cnn_expr - INFO - Saved new best model with Val Loss: 10908.555398
+2026-03-12 19:35:16,988 - cnn_expr - INFO - Epoch 11/50 - Train Loss: 10540.856377 - Val Loss: 10812.061080
+2026-03-12 19:35:16,997 - cnn_expr - INFO - Saved new best model with Val Loss: 10812.061080
+2026-03-12 19:35:18,224 - cnn_expr - INFO - Epoch 12/50 - Train Loss: 10591.706191 - Val Loss: 11059.102273
+2026-03-12 19:35:19,451 - cnn_expr - INFO - Epoch 13/50 - Train Loss: 10428.457917 - Val Loss: 10798.116211
+2026-03-12 19:35:19,460 - cnn_expr - INFO - Saved new best model with Val Loss: 10798.116211
+2026-03-12 19:35:20,684 - cnn_expr - INFO - Epoch 14/50 - Train Loss: 10374.811069 - Val Loss: 11178.563033
+2026-03-12 19:35:21,914 - cnn_expr - INFO - Epoch 15/50 - Train Loss: 10293.962573 - Val Loss: 10862.701083
+2026-03-12 19:35:23,140 - cnn_expr - INFO - Epoch 16/50 - Train Loss: 10141.596328 - Val Loss: 10844.493164
+2026-03-12 19:35:24,379 - cnn_expr - INFO - Epoch 17/50 - Train Loss: 10077.109784 - Val Loss: 10848.672940
+2026-03-12 19:35:25,640 - cnn_expr - INFO - Epoch 18/50 - Train Loss: 10142.987736 - Val Loss: 10541.845614
+2026-03-12 19:35:25,649 - cnn_expr - INFO - Saved new best model with Val Loss: 10541.845614
+2026-03-12 19:35:26,896 - cnn_expr - INFO - Epoch 19/50 - Train Loss: 10049.449628 - Val Loss: 10607.932351
+2026-03-12 19:35:28,122 - cnn_expr - INFO - Epoch 20/50 - Train Loss: 10149.821289 - Val Loss: 10591.107955
+2026-03-12 19:35:29,354 - cnn_expr - INFO - Epoch 21/50 - Train Loss: 9835.876885 - Val Loss: 10986.839222
+2026-03-12 19:35:30,576 - cnn_expr - INFO - Epoch 22/50 - Train Loss: 9831.962323 - Val Loss: 10534.051580
+2026-03-12 19:35:30,585 - cnn_expr - INFO - Saved new best model with Val Loss: 10534.051580
+2026-03-12 19:35:31,807 - cnn_expr - INFO - Epoch 23/50 - Train Loss: 9611.847895 - Val Loss: 10665.348278
+2026-03-12 19:35:33,034 - cnn_expr - INFO - Epoch 24/50 - Train Loss: 9668.822550 - Val Loss: 10693.673651
+2026-03-12 19:35:34,265 - cnn_expr - INFO - Epoch 25/50 - Train Loss: 9539.232751 - Val Loss: 10573.913885
+2026-03-12 19:35:35,502 - cnn_expr - INFO - Epoch 26/50 - Train Loss: 9506.343898 - Val Loss: 10839.892578
+2026-03-12 19:35:36,757 - cnn_expr - INFO - Epoch 27/50 - Train Loss: 9485.680687 - Val Loss: 10445.476207
+2026-03-12 19:35:36,766 - cnn_expr - INFO - Saved new best model with Val Loss: 10445.476207
+2026-03-12 19:35:37,993 - cnn_expr - INFO - Epoch 28/50 - Train Loss: 9281.492585 - Val Loss: 10288.709339
+2026-03-12 19:35:38,001 - cnn_expr - INFO - Saved new best model with Val Loss: 10288.709339
+2026-03-12 19:35:39,227 - cnn_expr - INFO - Epoch 29/50 - Train Loss: 9195.105332 - Val Loss: 10594.954723
+2026-03-12 19:35:40,467 - cnn_expr - INFO - Epoch 30/50 - Train Loss: 9120.378679 - Val Loss: 10486.906516
+2026-03-12 19:35:41,766 - cnn_expr - INFO - Epoch 31/50 - Train Loss: 9050.789346 - Val Loss: 10353.633345
+2026-03-12 19:35:43,027 - cnn_expr - INFO - Epoch 32/50 - Train Loss: 8802.298533 - Val Loss: 10326.743608
+2026-03-12 19:35:44,294 - cnn_expr - INFO - Epoch 33/50 - Train Loss: 8798.961766 - Val Loss: 10172.649059
+2026-03-12 19:35:44,304 - cnn_expr - INFO - Saved new best model with Val Loss: 10172.649059
+2026-03-12 19:35:45,563 - cnn_expr - INFO - Epoch 34/50 - Train Loss: 8591.125170 - Val Loss: 10521.831587
+2026-03-12 19:35:46,831 - cnn_expr - INFO - Epoch 35/50 - Train Loss: 8533.044013 - Val Loss: 10253.744940
+2026-03-12 19:35:48,100 - cnn_expr - INFO - Epoch 36/50 - Train Loss: 8512.769395 - Val Loss: 10275.292614
+2026-03-12 19:35:49,357 - cnn_expr - INFO - Epoch 37/50 - Train Loss: 8289.126385 - Val Loss: 10596.744585
+2026-03-12 19:35:50,601 - cnn_expr - INFO - Epoch 38/50 - Train Loss: 8200.468296 - Val Loss: 10642.833452
+2026-03-12 19:35:51,859 - cnn_expr - INFO - Epoch 39/50 - Train Loss: 8117.604413 - Val Loss: 10782.989435
+2026-03-12 19:35:53,122 - cnn_expr - INFO - Epoch 40/50 - Train Loss: 8046.034339 - Val Loss: 10422.356268
+2026-03-12 19:35:54,382 - cnn_expr - INFO - Epoch 41/50 - Train Loss: 7758.018123 - Val Loss: 10578.825373
+2026-03-12 19:35:55,630 - cnn_expr - INFO - Epoch 42/50 - Train Loss: 7735.177280 - Val Loss: 10492.609197
+2026-03-12 19:35:56,874 - cnn_expr - INFO - Epoch 43/50 - Train Loss: 7419.960654 - Val Loss: 10172.484109
+2026-03-12 19:35:56,884 - cnn_expr - INFO - Saved new best model with Val Loss: 10172.484109
+2026-03-12 19:35:58,123 - cnn_expr - INFO - Epoch 44/50 - Train Loss: 7282.407215 - Val Loss: 10521.485352
+2026-03-12 19:35:59,374 - cnn_expr - INFO - Epoch 45/50 - Train Loss: 7376.957599 - Val Loss: 10768.888761
+2026-03-12 19:36:00,625 - cnn_expr - INFO - Epoch 46/50 - Train Loss: 7030.672045 - Val Loss: 10355.679421
+2026-03-12 19:36:01,871 - cnn_expr - INFO - Epoch 47/50 - Train Loss: 6721.786723 - Val Loss: 10729.236328
+2026-03-12 19:36:03,120 - cnn_expr - INFO - Epoch 48/50 - Train Loss: 6702.371241 - Val Loss: 10747.019798
+2026-03-12 19:36:04,373 - cnn_expr - INFO - Epoch 49/50 - Train Loss: 6563.155319 - Val Loss: 10419.280362
+2026-03-12 19:36:05,619 - cnn_expr - INFO - Epoch 50/50 - Train Loss: 6262.720090 - Val Loss: 10515.921076
+2026-03-12 19:36:05,620 - cnn_expr - INFO - Training complete.

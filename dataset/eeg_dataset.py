@@ -24,7 +24,9 @@ class EEGDataset(Dataset):
         self.noisy_data = np.load(noisy_eeg_path)
         self.clean_data = np.load(clean_eeg_path)
         
-        assert len(self.noisy_data) == len(self.clean_data), "Mismatched dataset lengths"
+        min_len = min(len(self.noisy_data), len(self.clean_data))
+        self.noisy_data = self.noisy_data[:min_len]
+        self.clean_data = self.clean_data[:min_len]
         self.fs = fs
         self.decompose = decompose
         

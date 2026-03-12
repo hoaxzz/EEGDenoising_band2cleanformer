@@ -23,10 +23,13 @@ class LSTMBaseline(nn.Module):
         self.fc = nn.Linear(hidden_size * 2, 1)
         
     def forward(self, x):
-        # x expected shape: [Batch_size, Time_steps]
+        # x expected shape: [Batch_size, Time_steps] or [Batch_size, Channels, Time_steps]
         # Reshape for LSTM: [Batch_size, Time_steps, Features]
         if x.dim() == 2:
             x = x.unsqueeze(2)
+        elif x.dim() == 3:
+            # If input is [Batch_size, Channels, Time_steps], swap to [Batch_size, Time_steps, Channels]
+            x = x.transpose(1, 2)
             
         # lstm_out shape: [Batch_size, Time_steps, Hidden_size*2]
         lstm_out, _ = self.lstm(x)

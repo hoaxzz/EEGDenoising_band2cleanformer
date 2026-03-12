@@ -40,11 +40,11 @@ class ResCNNBaseline(nn.Module):
     """
     Residual CNN Baseline Model.
     """
-    def __init__(self, channels=32):
+    def __init__(self, in_channels=1, channels=32):
         super(ResCNNBaseline, self).__init__()
         
         # Initial Convolution
-        self.initial_conv = nn.Conv1d(1, channels, kernel_size=15, padding=7)
+        self.initial_conv = nn.Conv1d(in_channels, channels, kernel_size=15, padding=7)
         self.relu = nn.ReLU()
         
         # Residual Blocks
@@ -56,7 +56,7 @@ class ResCNNBaseline(nn.Module):
         self.final_conv = nn.Conv1d(channels, 1, kernel_size=15, padding=7)
         
     def forward(self, x):
-        # x expected shape: [Batch_size, Time_steps]
+        # x expected shape: [Batch_size, Time_steps] or [Batch_size, Channels, Time_steps]
         if x.dim() == 2:
             x = x.unsqueeze(1) # [Batch_size, 1, Time_steps]
             

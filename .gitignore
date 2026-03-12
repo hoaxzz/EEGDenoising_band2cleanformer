@@ -1,5 +1,16 @@
-# Ignore all files in the data directory
-./checkpoints
-./results
-./data
-./logs
+# Directories to ignore
+checkpoints/
+# results/
+data/
+# logs/
+venv/
+.venv/
+__pycache__/
+
+# Environment & editor files
+.env
+.vscode/
+.idea/
+
+# OS files
+.DS_Store

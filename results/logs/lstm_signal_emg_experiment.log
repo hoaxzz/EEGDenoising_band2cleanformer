@@ -1,0 +1,102 @@
+2026-03-12 22:29:10,236 - lstm_signal_emg - INFO - Starting training for lstm_signal_emg on cuda
+2026-03-12 22:29:11,681 - lstm_signal_emg - INFO - Epoch 1/50 - Train Loss: 51069.306675 - Val Loss: 49163.870573
+2026-03-12 22:29:11,688 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 49163.870573
+2026-03-12 22:29:13,119 - lstm_signal_emg - INFO - Epoch 2/50 - Train Loss: 48228.497122 - Val Loss: 46350.622135
+2026-03-12 22:29:13,128 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 46350.622135
+2026-03-12 22:29:14,551 - lstm_signal_emg - INFO - Epoch 3/50 - Train Loss: 45880.755551 - Val Loss: 44365.177865
+2026-03-12 22:29:14,559 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 44365.177865
+2026-03-12 22:29:15,979 - lstm_signal_emg - INFO - Epoch 4/50 - Train Loss: 44018.679208 - Val Loss: 42614.421094
+2026-03-12 22:29:15,986 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 42614.421094
+2026-03-12 22:29:17,403 - lstm_signal_emg - INFO - Epoch 5/50 - Train Loss: 42341.670504 - Val Loss: 41097.529427
+2026-03-12 22:29:17,412 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 41097.529427
+2026-03-12 22:29:18,829 - lstm_signal_emg - INFO - Epoch 6/50 - Train Loss: 40962.128872 - Val Loss: 39745.176042
+2026-03-12 22:29:18,836 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 39745.176042
+2026-03-12 22:29:20,253 - lstm_signal_emg - INFO - Epoch 7/50 - Train Loss: 39551.596765 - Val Loss: 38577.906250
+2026-03-12 22:29:20,261 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 38577.906250
+2026-03-12 22:29:21,683 - lstm_signal_emg - INFO - Epoch 8/50 - Train Loss: 38402.555784 - Val Loss: 37354.220964
+2026-03-12 22:29:21,690 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 37354.220964
+2026-03-12 22:29:23,109 - lstm_signal_emg - INFO - Epoch 9/50 - Train Loss: 37342.966523 - Val Loss: 36299.343229
+2026-03-12 22:29:23,117 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 36299.343229
+2026-03-12 22:29:24,533 - lstm_signal_emg - INFO - Epoch 10/50 - Train Loss: 36307.142304 - Val Loss: 35354.167578
+2026-03-12 22:29:24,542 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 35354.167578
+2026-03-12 22:29:25,961 - lstm_signal_emg - INFO - Epoch 11/50 - Train Loss: 35356.168072 - Val Loss: 34386.105339
+2026-03-12 22:29:25,970 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 34386.105339
+2026-03-12 22:29:27,388 - lstm_signal_emg - INFO - Epoch 12/50 - Train Loss: 34402.451583 - Val Loss: 33570.224740
+2026-03-12 22:29:27,395 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 33570.224740
+2026-03-12 22:29:28,818 - lstm_signal_emg - INFO - Epoch 13/50 - Train Loss: 33577.171018 - Val Loss: 32729.807031
+2026-03-12 22:29:28,826 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 32729.807031
+2026-03-12 22:29:30,246 - lstm_signal_emg - INFO - Epoch 14/50 - Train Loss: 32815.454084 - Val Loss: 32124.982812
+2026-03-12 22:29:30,253 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 32124.982812
+2026-03-12 22:29:31,671 - lstm_signal_emg - INFO - Epoch 15/50 - Train Loss: 32123.290330 - Val Loss: 31355.774479
+2026-03-12 22:29:31,680 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 31355.774479
+2026-03-12 22:29:33,098 - lstm_signal_emg - INFO - Epoch 16/50 - Train Loss: 31433.617701 - Val Loss: 30700.136198
+2026-03-12 22:29:33,106 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 30700.136198
+2026-03-12 22:29:34,521 - lstm_signal_emg - INFO - Epoch 17/50 - Train Loss: 30753.279263 - Val Loss: 30043.116406
+2026-03-12 22:29:34,529 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 30043.116406
+2026-03-12 22:29:35,945 - lstm_signal_emg - INFO - Epoch 18/50 - Train Loss: 30177.916461 - Val Loss: 29520.529687
+2026-03-12 22:29:35,952 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 29520.529687
+2026-03-12 22:29:37,373 - lstm_signal_emg - INFO - Epoch 19/50 - Train Loss: 29654.646107 - Val Loss: 28885.181510
+2026-03-12 22:29:37,382 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 28885.181510
+2026-03-12 22:29:38,875 - lstm_signal_emg - INFO - Epoch 20/50 - Train Loss: 28994.808183 - Val Loss: 28439.704557
+2026-03-12 22:29:39,002 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 28439.704557
+2026-03-12 22:29:40,485 - lstm_signal_emg - INFO - Epoch 21/50 - Train Loss: 28513.809176 - Val Loss: 27869.870052
+2026-03-12 22:29:40,495 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 27869.870052
+2026-03-12 22:29:41,932 - lstm_signal_emg - INFO - Epoch 22/50 - Train Loss: 28046.717996 - Val Loss: 27528.743750
+2026-03-12 22:29:41,939 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 27528.743750
+2026-03-12 22:29:43,357 - lstm_signal_emg - INFO - Epoch 23/50 - Train Loss: 27657.152104 - Val Loss: 27081.490625
+2026-03-12 22:29:43,365 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 27081.490625
+2026-03-12 22:29:44,778 - lstm_signal_emg - INFO - Epoch 24/50 - Train Loss: 27178.387884 - Val Loss: 26639.010547
+2026-03-12 22:29:44,785 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 26639.010547
+2026-03-12 22:29:46,201 - lstm_signal_emg - INFO - Epoch 25/50 - Train Loss: 26853.353207 - Val Loss: 26186.049740
+2026-03-12 22:29:46,209 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 26186.049740
+2026-03-12 22:29:47,631 - lstm_signal_emg - INFO - Epoch 26/50 - Train Loss: 26429.591523 - Val Loss: 25940.523177
+2026-03-12 22:29:47,638 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 25940.523177
+2026-03-12 22:29:49,058 - lstm_signal_emg - INFO - Epoch 27/50 - Train Loss: 26033.108484 - Val Loss: 25547.565104
+2026-03-12 22:29:49,066 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 25547.565104
+2026-03-12 22:29:50,483 - lstm_signal_emg - INFO - Epoch 28/50 - Train Loss: 25700.939110 - Val Loss: 25134.026953
+2026-03-12 22:29:50,490 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 25134.026953
+2026-03-12 22:29:51,912 - lstm_signal_emg - INFO - Epoch 29/50 - Train Loss: 25315.410876 - Val Loss: 24875.976042
+2026-03-12 22:29:51,920 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 24875.976042
+2026-03-12 22:29:53,342 - lstm_signal_emg - INFO - Epoch 30/50 - Train Loss: 25054.064624 - Val Loss: 24636.321615
+2026-03-12 22:29:53,350 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 24636.321615
+2026-03-12 22:29:54,770 - lstm_signal_emg - INFO - Epoch 31/50 - Train Loss: 24771.772204 - Val Loss: 24235.267708
+2026-03-12 22:29:54,778 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 24235.267708
+2026-03-12 22:29:56,202 - lstm_signal_emg - INFO - Epoch 32/50 - Train Loss: 24398.790844 - Val Loss: 23999.272917
+2026-03-12 22:29:56,208 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 23999.272917
+2026-03-12 22:29:57,634 - lstm_signal_emg - INFO - Epoch 33/50 - Train Loss: 24227.961794 - Val Loss: 23689.885417
+2026-03-12 22:29:57,641 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 23689.885417
+2026-03-12 22:29:59,065 - lstm_signal_emg - INFO - Epoch 34/50 - Train Loss: 23830.145731 - Val Loss: 23567.669141
+2026-03-12 22:29:59,073 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 23567.669141
+2026-03-12 22:30:00,493 - lstm_signal_emg - INFO - Epoch 35/50 - Train Loss: 23584.988076 - Val Loss: 23263.727344
+2026-03-12 22:30:00,501 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 23263.727344
+2026-03-12 22:30:01,924 - lstm_signal_emg - INFO - Epoch 36/50 - Train Loss: 23421.038069 - Val Loss: 22920.111719
+2026-03-12 22:30:01,931 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 22920.111719
+2026-03-12 22:30:03,358 - lstm_signal_emg - INFO - Epoch 37/50 - Train Loss: 23133.830010 - Val Loss: 22806.507682
+2026-03-12 22:30:03,366 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 22806.507682
+2026-03-12 22:30:04,787 - lstm_signal_emg - INFO - Epoch 38/50 - Train Loss: 22842.707323 - Val Loss: 22597.132422
+2026-03-12 22:30:04,794 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 22597.132422
+2026-03-12 22:30:06,217 - lstm_signal_emg - INFO - Epoch 39/50 - Train Loss: 22688.077166 - Val Loss: 22335.480339
+2026-03-12 22:30:06,226 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 22335.480339
+2026-03-12 22:30:07,654 - lstm_signal_emg - INFO - Epoch 40/50 - Train Loss: 22510.588713 - Val Loss: 22265.170052
+2026-03-12 22:30:07,661 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 22265.170052
+2026-03-12 22:30:09,092 - lstm_signal_emg - INFO - Epoch 41/50 - Train Loss: 22298.560444 - Val Loss: 21929.963802
+2026-03-12 22:30:09,101 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 21929.963802
+2026-03-12 22:30:10,520 - lstm_signal_emg - INFO - Epoch 42/50 - Train Loss: 22141.907278 - Val Loss: 21881.745573
+2026-03-12 22:30:10,528 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 21881.745573
+2026-03-12 22:30:11,957 - lstm_signal_emg - INFO - Epoch 43/50 - Train Loss: 22040.466009 - Val Loss: 21601.117839
+2026-03-12 22:30:11,966 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 21601.117839
+2026-03-12 22:30:13,396 - lstm_signal_emg - INFO - Epoch 44/50 - Train Loss: 21759.175164 - Val Loss: 21496.959766
+2026-03-12 22:30:13,404 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 21496.959766
+2026-03-12 22:30:14,833 - lstm_signal_emg - INFO - Epoch 45/50 - Train Loss: 21637.527172 - Val Loss: 21458.301042
+2026-03-12 22:30:14,840 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 21458.301042
+2026-03-12 22:30:16,269 - lstm_signal_emg - INFO - Epoch 46/50 - Train Loss: 21535.314727 - Val Loss: 21200.925000
+2026-03-12 22:30:16,276 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 21200.925000
+2026-03-12 22:30:17,708 - lstm_signal_emg - INFO - Epoch 47/50 - Train Loss: 21281.300130 - Val Loss: 20895.868229
+2026-03-12 22:30:17,716 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 20895.868229
+2026-03-12 22:30:19,142 - lstm_signal_emg - INFO - Epoch 48/50 - Train Loss: 21195.658409 - Val Loss: 20877.166406
+2026-03-12 22:30:19,149 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 20877.166406
+2026-03-12 22:30:20,575 - lstm_signal_emg - INFO - Epoch 49/50 - Train Loss: 20949.989926 - Val Loss: 20681.444531
+2026-03-12 22:30:20,582 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 20681.444531
+2026-03-12 22:30:22,013 - lstm_signal_emg - INFO - Epoch 50/50 - Train Loss: 20857.108930 - Val Loss: 20594.800521
+2026-03-12 22:30:22,021 - lstm_signal_emg - INFO - Saved new best model with Val Loss: 20594.800521
+2026-03-12 22:30:22,022 - lstm_signal_emg - INFO - Training complete.

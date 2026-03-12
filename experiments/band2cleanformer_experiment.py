@@ -16,28 +16,31 @@ def run_band2cleanformer_experiment(config_path="config.yaml"):
     config = load_config(config_path)
     set_seed(config['experiments']['seed'])
     
-    logger = setup_logger("b2cf_expr", "results/logs/band2cleanformer_experiment.log")
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    
-    noisy_path = os.path.join(config['dataset']['noisy_dir'], "noisy_eog/noisy_eog_epochs.npy")
     clean_path = os.path.join(config['dataset']['raw_dir'], "EEG_all_epochs.npy")
     
-    # Must decompose for this model
-    dataset = EEGDataset(noisy_path, clean_path, fs=config['band_decomposition']['fs'], decompose=True)
-    
-    train_size = int(0.8 * len(dataset))
-    val_size = len(dataset) - train_size
-    train_dataset, val_dataset = torch.utils.data.random_split(dataset, [train_size, val_size])
-    
-    train_loader = DataLoader(train_dataset, batch_size=config['training']['batch_size'], shuffle=True)
-    val_loader = DataLoader(val_dataset, batch_size=config['training']['batch_size'], shuffle=False)
-    
-    model = Band2CleanFormer()
-    criterion = get_loss_function(config['training']['loss_function'])
-    optimizer = torch.optim.Adam(model.parameters(), lr=config['training']['learning_rate'])
-    
-    trainer = Trainer(model, train_loader, val_loader, criterion, optimizer, device, logger, config, model_name="band2cleanformer")
-    trainer.train()
+    for artifact_type in config['noise']['artifact_types']:
+        print(f"\n--- Starting Band2CleanFormer training for {artifact_type.upper()} ---")
+        logger = setup_logger(f"b2cf_{artifact_type}", f"results/logs/band2cleanformer_{artifact_type}_experiment.log")
+        
+        noisy_path = os.path.join(config['dataset']['noisy_dir'], f"noisy_{artifact_type}/noisy_{artifact_type}_epochs.npy")
+        
+        # Must decompose for this model
+        dataset = EEGDataset(noisy_path, clean_path, fs=config['band_decomposition']['fs'], decompose=True)
+        
+        train_size = int(0.8 * len(dataset))
+        val_size = len(dataset) - train_size
+        train_dataset, val_dataset = torch.utils.data.random_split(dataset, [train_size, val_size])
+        
+        train_loader = DataLoader(train_dataset, batch_size=config['training']['batch_size'], shuffle=True)
+        val_loader = DataLoader(val_dataset, batch_size=config['training']['batch_size'], shuffle=False)
+        
+        model = Band2CleanFormer()
+        criterion = get_loss_function(config['training']['loss_function'])
+        optimizer = torch.optim.Adam(model.parameters(), lr=config['training']['learning_rate'])
+        
+        trainer = Trainer(model, train_loader, val_loader, criterion, optimizer, device, logger, config, model_name=f"band2cleanformer_{artifact_type}")
+        trainer.train()
 
 if __name__ == "__main__":
     run_band2cleanformer_experiment()

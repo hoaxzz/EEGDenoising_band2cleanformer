@@ -1,0 +1,138 @@
+2026-03-12 19:53:03,307 - cnn_band_eog - INFO - Starting training for cnn_band_eog on cuda
+2026-03-12 19:53:04,992 - cnn_band_eog - INFO - Epoch 1/50 - Train Loss: 25025.842796 - Val Loss: 16040.259411
+2026-03-12 19:53:05,001 - cnn_band_eog - INFO - Saved new best model with Val Loss: 16040.259411
+2026-03-12 19:53:06,664 - cnn_band_eog - INFO - Epoch 2/50 - Train Loss: 13644.955691 - Val Loss: 12512.296964
+2026-03-12 19:53:06,674 - cnn_band_eog - INFO - Saved new best model with Val Loss: 12512.296964
+2026-03-12 19:53:08,328 - cnn_band_eog - INFO - Epoch 3/50 - Train Loss: 12013.364076 - Val Loss: 11563.045721
+2026-03-12 19:53:08,337 - cnn_band_eog - INFO - Saved new best model with Val Loss: 11563.045721
+2026-03-12 19:53:09,999 - cnn_band_eog - INFO - Epoch 4/50 - Train Loss: 11541.627612 - Val Loss: 11508.791104
+2026-03-12 19:53:10,008 - cnn_band_eog - INFO - Saved new best model with Val Loss: 11508.791104
+2026-03-12 19:53:11,678 - cnn_band_eog - INFO - Epoch 5/50 - Train Loss: 11131.188181 - Val Loss: 10970.258700
+2026-03-12 19:53:11,686 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10970.258700
+2026-03-12 19:53:13,341 - cnn_band_eog - INFO - Epoch 6/50 - Train Loss: 10799.833167 - Val Loss: 11133.309570
+2026-03-12 19:53:14,992 - cnn_band_eog - INFO - Epoch 7/50 - Train Loss: 10660.769032 - Val Loss: 10577.667791
+2026-03-12 19:53:15,001 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10577.667791
+2026-03-12 19:53:16,657 - cnn_band_eog - INFO - Epoch 8/50 - Train Loss: 10448.825718 - Val Loss: 10534.451083
+2026-03-12 19:53:16,666 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10534.451083
+2026-03-12 19:53:18,320 - cnn_band_eog - INFO - Epoch 9/50 - Train Loss: 10270.423101 - Val Loss: 11003.662287
+2026-03-12 19:53:19,979 - cnn_band_eog - INFO - Epoch 10/50 - Train Loss: 10338.769168 - Val Loss: 11005.537553
+2026-03-12 19:53:21,652 - cnn_band_eog - INFO - Epoch 11/50 - Train Loss: 10143.183344 - Val Loss: 10330.746360
+2026-03-12 19:53:21,661 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10330.746360
+2026-03-12 19:53:23,315 - cnn_band_eog - INFO - Epoch 12/50 - Train Loss: 10094.223383 - Val Loss: 10319.230913
+2026-03-12 19:53:23,323 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10319.230913
+2026-03-12 19:53:24,977 - cnn_band_eog - INFO - Epoch 13/50 - Train Loss: 9829.824151 - Val Loss: 10570.543768
+2026-03-12 19:53:26,640 - cnn_band_eog - INFO - Epoch 14/50 - Train Loss: 9878.992585 - Val Loss: 10573.720259
+2026-03-12 19:53:28,293 - cnn_band_eog - INFO - Epoch 15/50 - Train Loss: 9615.651799 - Val Loss: 10205.806374
+2026-03-12 19:53:28,301 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10205.806374
+2026-03-12 19:53:29,955 - cnn_band_eog - INFO - Epoch 16/50 - Train Loss: 9630.559548 - Val Loss: 10025.281072
+2026-03-12 19:53:29,965 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10025.281072
+2026-03-12 19:53:31,626 - cnn_band_eog - INFO - Epoch 17/50 - Train Loss: 9468.376476 - Val Loss: 10716.865678
+2026-03-12 19:53:33,290 - cnn_band_eog - INFO - Epoch 18/50 - Train Loss: 9374.835960 - Val Loss: 10025.208274
+2026-03-12 19:53:33,301 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10025.208274
+2026-03-12 19:53:34,953 - cnn_band_eog - INFO - Epoch 19/50 - Train Loss: 9233.050100 - Val Loss: 10553.460938
+2026-03-12 19:53:36,613 - cnn_band_eog - INFO - Epoch 20/50 - Train Loss: 9264.140330 - Val Loss: 9978.574663
+2026-03-12 19:53:36,621 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9978.574663
+2026-03-12 19:53:38,277 - cnn_band_eog - INFO - Epoch 21/50 - Train Loss: 9093.530977 - Val Loss: 9839.352850
+2026-03-12 19:53:38,286 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9839.352850
+2026-03-12 19:53:39,940 - cnn_band_eog - INFO - Epoch 22/50 - Train Loss: 8934.805823 - Val Loss: 10389.046076
+2026-03-12 19:53:41,601 - cnn_band_eog - INFO - Epoch 23/50 - Train Loss: 8856.031999 - Val Loss: 10155.830522
+2026-03-12 19:53:43,267 - cnn_band_eog - INFO - Epoch 24/50 - Train Loss: 8850.700161 - Val Loss: 9849.938610
+2026-03-12 19:53:44,923 - cnn_band_eog - INFO - Epoch 25/50 - Train Loss: 8617.782749 - Val Loss: 9781.395907
+2026-03-12 19:53:44,932 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9781.395907
+2026-03-12 19:53:46,593 - cnn_band_eog - INFO - Epoch 26/50 - Train Loss: 8630.152083 - Val Loss: 9944.909624
+2026-03-12 19:53:48,256 - cnn_band_eog - INFO - Epoch 27/50 - Train Loss: 8397.310263 - Val Loss: 9879.939098
+2026-03-12 19:53:49,913 - cnn_band_eog - INFO - Epoch 28/50 - Train Loss: 8450.252169 - Val Loss: 10113.120561
+2026-03-12 19:53:51,579 - cnn_band_eog - INFO - Epoch 29/50 - Train Loss: 8233.244436 - Val Loss: 9979.227095
+2026-03-12 19:53:53,231 - cnn_band_eog - INFO - Epoch 30/50 - Train Loss: 7951.589935 - Val Loss: 9763.905140
+2026-03-12 19:53:53,241 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9763.905140
+2026-03-12 19:53:54,901 - cnn_band_eog - INFO - Epoch 31/50 - Train Loss: 8257.890398 - Val Loss: 9982.468572
+2026-03-12 19:53:56,558 - cnn_band_eog - INFO - Epoch 32/50 - Train Loss: 7953.704204 - Val Loss: 9841.620605
+2026-03-12 19:53:58,212 - cnn_band_eog - INFO - Epoch 33/50 - Train Loss: 7685.838799 - Val Loss: 9586.811390
+2026-03-12 19:53:58,222 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9586.811390
+2026-03-12 19:53:59,930 - cnn_band_eog - INFO - Epoch 34/50 - Train Loss: 7589.792128 - Val Loss: 10775.948242
+2026-03-12 19:54:01,627 - cnn_band_eog - INFO - Epoch 35/50 - Train Loss: 7722.794013 - Val Loss: 9837.883700
+2026-03-12 19:54:03,280 - cnn_band_eog - INFO - Epoch 36/50 - Train Loss: 7265.138740 - Val Loss: 9696.951705
+2026-03-12 19:54:04,934 - cnn_band_eog - INFO - Epoch 37/50 - Train Loss: 7234.250863 - Val Loss: 9674.049849
+2026-03-12 19:54:06,598 - cnn_band_eog - INFO - Epoch 38/50 - Train Loss: 7068.400947 - Val Loss: 9753.484419
+2026-03-12 19:54:08,289 - cnn_band_eog - INFO - Epoch 39/50 - Train Loss: 6743.755167 - Val Loss: 10142.028320
+2026-03-12 19:54:09,947 - cnn_band_eog - INFO - Epoch 40/50 - Train Loss: 6955.430221 - Val Loss: 10017.859553
+2026-03-12 19:54:11,618 - cnn_band_eog - INFO - Epoch 41/50 - Train Loss: 6836.352709 - Val Loss: 9688.360396
+2026-03-12 19:54:13,277 - cnn_band_eog - INFO - Epoch 42/50 - Train Loss: 6377.055778 - Val Loss: 9875.361594
+2026-03-12 19:54:14,933 - cnn_band_eog - INFO - Epoch 43/50 - Train Loss: 6405.779058 - Val Loss: 9646.837669
+2026-03-12 19:54:16,589 - cnn_band_eog - INFO - Epoch 44/50 - Train Loss: 6221.840593 - Val Loss: 9988.525169
+2026-03-12 19:54:18,244 - cnn_band_eog - INFO - Epoch 45/50 - Train Loss: 6033.717490 - Val Loss: 10057.704545
+2026-03-12 19:54:19,899 - cnn_band_eog - INFO - Epoch 46/50 - Train Loss: 6266.875840 - Val Loss: 10144.826172
+2026-03-12 19:54:21,553 - cnn_band_eog - INFO - Epoch 47/50 - Train Loss: 5778.220283 - Val Loss: 10410.874379
+2026-03-12 19:54:23,208 - cnn_band_eog - INFO - Epoch 48/50 - Train Loss: 5729.481309 - Val Loss: 10637.577060
+2026-03-12 19:54:24,864 - cnn_band_eog - INFO - Epoch 49/50 - Train Loss: 5468.220147 - Val Loss: 9994.587180
+2026-03-12 19:54:26,520 - cnn_band_eog - INFO - Epoch 50/50 - Train Loss: 5545.880099 - Val Loss: 9923.530185
+2026-03-12 19:54:26,521 - cnn_band_eog - INFO - Training complete.
+2026-03-12 22:22:23,096 - cnn_band_eog - INFO - Starting training for cnn_band_eog on cuda
+2026-03-12 22:22:24,795 - cnn_band_eog - INFO - Epoch 1/50 - Train Loss: 25025.842796 - Val Loss: 16040.259411
+2026-03-12 22:22:24,804 - cnn_band_eog - INFO - Saved new best model with Val Loss: 16040.259411
+2026-03-12 22:22:26,482 - cnn_band_eog - INFO - Epoch 2/50 - Train Loss: 13644.955691 - Val Loss: 12512.296964
+2026-03-12 22:22:26,493 - cnn_band_eog - INFO - Saved new best model with Val Loss: 12512.296964
+2026-03-12 22:22:28,156 - cnn_band_eog - INFO - Epoch 3/50 - Train Loss: 12013.364076 - Val Loss: 11563.045721
+2026-03-12 22:22:28,167 - cnn_band_eog - INFO - Saved new best model with Val Loss: 11563.045721
+2026-03-12 22:22:29,840 - cnn_band_eog - INFO - Epoch 4/50 - Train Loss: 11541.627612 - Val Loss: 11508.791104
+2026-03-12 22:22:29,852 - cnn_band_eog - INFO - Saved new best model with Val Loss: 11508.791104
+2026-03-12 22:22:31,529 - cnn_band_eog - INFO - Epoch 5/50 - Train Loss: 11131.188181 - Val Loss: 10970.258700
+2026-03-12 22:22:31,540 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10970.258700
+2026-03-12 22:22:33,215 - cnn_band_eog - INFO - Epoch 6/50 - Train Loss: 10799.833167 - Val Loss: 11133.309570
+2026-03-12 22:22:34,889 - cnn_band_eog - INFO - Epoch 7/50 - Train Loss: 10660.769032 - Val Loss: 10577.667791
+2026-03-12 22:22:34,902 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10577.667791
+2026-03-12 22:22:36,567 - cnn_band_eog - INFO - Epoch 8/50 - Train Loss: 10448.825718 - Val Loss: 10534.451083
+2026-03-12 22:22:36,578 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10534.451083
+2026-03-12 22:22:38,240 - cnn_band_eog - INFO - Epoch 9/50 - Train Loss: 10270.423101 - Val Loss: 11003.662287
+2026-03-12 22:22:39,913 - cnn_band_eog - INFO - Epoch 10/50 - Train Loss: 10338.769168 - Val Loss: 11005.537553
+2026-03-12 22:22:41,584 - cnn_band_eog - INFO - Epoch 11/50 - Train Loss: 10143.183344 - Val Loss: 10330.746360
+2026-03-12 22:22:41,594 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10330.746360
+2026-03-12 22:22:43,262 - cnn_band_eog - INFO - Epoch 12/50 - Train Loss: 10094.223383 - Val Loss: 10319.230913
+2026-03-12 22:22:43,273 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10319.230913
+2026-03-12 22:22:44,951 - cnn_band_eog - INFO - Epoch 13/50 - Train Loss: 9829.824151 - Val Loss: 10570.543768
+2026-03-12 22:22:46,621 - cnn_band_eog - INFO - Epoch 14/50 - Train Loss: 9878.992585 - Val Loss: 10573.720259
+2026-03-12 22:22:48,294 - cnn_band_eog - INFO - Epoch 15/50 - Train Loss: 9615.651799 - Val Loss: 10205.806374
+2026-03-12 22:22:48,304 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10205.806374
+2026-03-12 22:22:49,991 - cnn_band_eog - INFO - Epoch 16/50 - Train Loss: 9630.559548 - Val Loss: 10025.281072
+2026-03-12 22:22:50,001 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10025.281072
+2026-03-12 22:22:51,672 - cnn_band_eog - INFO - Epoch 17/50 - Train Loss: 9468.376476 - Val Loss: 10716.865678
+2026-03-12 22:22:53,341 - cnn_band_eog - INFO - Epoch 18/50 - Train Loss: 9374.835960 - Val Loss: 10025.208274
+2026-03-12 22:22:53,352 - cnn_band_eog - INFO - Saved new best model with Val Loss: 10025.208274
+2026-03-12 22:22:55,033 - cnn_band_eog - INFO - Epoch 19/50 - Train Loss: 9233.050100 - Val Loss: 10553.460938
+2026-03-12 22:22:56,702 - cnn_band_eog - INFO - Epoch 20/50 - Train Loss: 9264.140330 - Val Loss: 9978.574663
+2026-03-12 22:22:56,713 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9978.574663
+2026-03-12 22:22:58,384 - cnn_band_eog - INFO - Epoch 21/50 - Train Loss: 9093.530977 - Val Loss: 9839.352850
+2026-03-12 22:22:58,394 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9839.352850
+2026-03-12 22:23:00,080 - cnn_band_eog - INFO - Epoch 22/50 - Train Loss: 8934.805823 - Val Loss: 10389.046076
+2026-03-12 22:23:01,753 - cnn_band_eog - INFO - Epoch 23/50 - Train Loss: 8856.031999 - Val Loss: 10155.830522
+2026-03-12 22:23:03,423 - cnn_band_eog - INFO - Epoch 24/50 - Train Loss: 8850.700161 - Val Loss: 9849.938610
+2026-03-12 22:23:05,095 - cnn_band_eog - INFO - Epoch 25/50 - Train Loss: 8617.782749 - Val Loss: 9781.395907
+2026-03-12 22:23:05,105 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9781.395907
+2026-03-12 22:23:06,787 - cnn_band_eog - INFO - Epoch 26/50 - Train Loss: 8630.152083 - Val Loss: 9944.909624
+2026-03-12 22:23:08,456 - cnn_band_eog - INFO - Epoch 27/50 - Train Loss: 8397.310263 - Val Loss: 9879.939098
+2026-03-12 22:23:10,116 - cnn_band_eog - INFO - Epoch 28/50 - Train Loss: 8450.252169 - Val Loss: 10113.120561
+2026-03-12 22:23:11,786 - cnn_band_eog - INFO - Epoch 29/50 - Train Loss: 8233.244436 - Val Loss: 9979.227095
+2026-03-12 22:23:13,453 - cnn_band_eog - INFO - Epoch 30/50 - Train Loss: 7951.589935 - Val Loss: 9763.905140
+2026-03-12 22:23:13,464 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9763.905140
+2026-03-12 22:23:15,157 - cnn_band_eog - INFO - Epoch 31/50 - Train Loss: 8257.890398 - Val Loss: 9982.468572
+2026-03-12 22:23:16,822 - cnn_band_eog - INFO - Epoch 32/50 - Train Loss: 7953.704204 - Val Loss: 9841.620605
+2026-03-12 22:23:18,548 - cnn_band_eog - INFO - Epoch 33/50 - Train Loss: 7685.838799 - Val Loss: 9586.811390
+2026-03-12 22:23:18,560 - cnn_band_eog - INFO - Saved new best model with Val Loss: 9586.811390
+2026-03-12 22:23:20,239 - cnn_band_eog - INFO - Epoch 34/50 - Train Loss: 7589.792128 - Val Loss: 10775.948242
+2026-03-12 22:23:21,921 - cnn_band_eog - INFO - Epoch 35/50 - Train Loss: 7722.794013 - Val Loss: 9837.883700
+2026-03-12 22:23:23,586 - cnn_band_eog - INFO - Epoch 36/50 - Train Loss: 7265.138740 - Val Loss: 9696.951705
+2026-03-12 22:23:25,251 - cnn_band_eog - INFO - Epoch 37/50 - Train Loss: 7234.250863 - Val Loss: 9674.049849
+2026-03-12 22:23:26,923 - cnn_band_eog - INFO - Epoch 38/50 - Train Loss: 7068.400947 - Val Loss: 9753.484419
+2026-03-12 22:23:28,587 - cnn_band_eog - INFO - Epoch 39/50 - Train Loss: 6743.755167 - Val Loss: 10142.028320
+2026-03-12 22:23:30,259 - cnn_band_eog - INFO - Epoch 40/50 - Train Loss: 6955.430221 - Val Loss: 10017.859553
+2026-03-12 22:23:31,937 - cnn_band_eog - INFO - Epoch 41/50 - Train Loss: 6836.352709 - Val Loss: 9688.360396
+2026-03-12 22:23:33,620 - cnn_band_eog - INFO - Epoch 42/50 - Train Loss: 6377.055778 - Val Loss: 9875.361594
+2026-03-12 22:23:35,292 - cnn_band_eog - INFO - Epoch 43/50 - Train Loss: 6405.779058 - Val Loss: 9646.837669
+2026-03-12 22:23:36,996 - cnn_band_eog - INFO - Epoch 44/50 - Train Loss: 6221.840593 - Val Loss: 9988.525169
+2026-03-12 22:23:38,717 - cnn_band_eog - INFO - Epoch 45/50 - Train Loss: 6033.717490 - Val Loss: 10057.704545
+2026-03-12 22:23:40,399 - cnn_band_eog - INFO - Epoch 46/50 - Train Loss: 6266.875840 - Val Loss: 10144.826172
+2026-03-12 22:23:42,081 - cnn_band_eog - INFO - Epoch 47/50 - Train Loss: 5778.220283 - Val Loss: 10410.874379
+2026-03-12 22:23:43,755 - cnn_band_eog - INFO - Epoch 48/50 - Train Loss: 5729.481309 - Val Loss: 10637.577060
+2026-03-12 22:23:45,422 - cnn_band_eog - INFO - Epoch 49/50 - Train Loss: 5468.220147 - Val Loss: 9994.587180
+2026-03-12 22:23:47,085 - cnn_band_eog - INFO - Epoch 50/50 - Train Loss: 5545.880099 - Val Loss: 9923.530185
+2026-03-12 22:23:47,086 - cnn_band_eog - INFO - Training complete.
