@@ -1,37 +1,41 @@
 import torch
 import torch.nn as nn
 
+
 class LSTMBaseline(nn.Module):
     """
-    Standard LSTM Baseline Model for 1D EEG Denoising.
+    LSTM Baseline Model for 1D EEG Denoising.
+    Architecture as per Band2CleanFormer paper:
+      - 2-layer unidirectional LSTM with hidden_size=128.
+    Input: noisy EEG [Batch, Time]
+    Output: denoised EEG [Batch, Time]
     """
-    def __init__(self, input_size=1, hidden_size=64, num_layers=2):
+    def __init__(self, input_size=1, hidden_size=128, num_layers=2):
         super(LSTMBaseline, self).__init__()
-        
-        # LSTM Layer
-        # input_size=1 because at each time step, we have 1 scalar value (amplitude)
+
+        # Unidirectional LSTM (paper does NOT use bidirectional)
         self.lstm = nn.LSTM(
-            input_size=input_size, 
-            hidden_size=hidden_size, 
+            input_size=input_size,
+            hidden_size=hidden_size,
             num_layers=num_layers,
             batch_first=True,
-            bidirectional=True
+            bidirectional=False
         )
-        
-        # Fully connected layer to map LSTM outputs back to single feature
-        # hidden_size * 2 because it's bidirectional
-        self.fc = nn.Linear(hidden_size * 2, 1)
-        
+
+        # Map LSTM output to 1 value per time step
+        self.fc = nn.Linear(hidden_size, 1)
+
     def forward(self, x):
-        # x expected shape: [Batch_size, Time_steps]
-        # Reshape for LSTM: [Batch_size, Time_steps, Features]
+        # x: [Batch, Time] or [Batch, Channels, Time]
         if x.dim() == 2:
-            x = x.unsqueeze(2)
-            
-        # lstm_out shape: [Batch_size, Time_steps, Hidden_size*2]
+            x = x.unsqueeze(2)          # [Batch, Time, 1]
+        elif x.dim() == 3:
+            x = x.transpose(1, 2)      # [Batch, Time, Channels]
+
+        # lstm_out: [Batch, Time, hidden_size]
         lstm_out, _ = self.lstm(x)
-        
-        # Pass through linear layer: [Batch_size, Time_steps, 1]
+
+        # Map to 1 scalar per time step: [Batch, Time, 1]
         out = self.fc(lstm_out)
-        
-        return out.squeeze(2) # Back to [Batch_size, Time_steps]
+
+        return out.squeeze(2)           # [Batch, Time]

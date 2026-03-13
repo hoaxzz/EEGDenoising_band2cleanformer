@@ -1,6 +1,6 @@
 import torch
 
-def train_epoch(model, dataloader, criterion, optimizer, device, is_band2cleanformer=False):
+def train_epoch(model, dataloader, criterion, optimizer, device, use_bands=False):
     """
     Train for one epoch.
     """
@@ -8,7 +8,7 @@ def train_epoch(model, dataloader, criterion, optimizer, device, is_band2cleanfo
     running_loss = 0.0
     
     for batch_idx, batch_data in enumerate(dataloader):
-        if is_band2cleanformer:
+        if use_bands:
             noisy_eeg, clean_eeg, bands_eeg = batch_data
             inputs = bands_eeg.to(device)
         else:
@@ -29,7 +29,7 @@ def train_epoch(model, dataloader, criterion, optimizer, device, is_band2cleanfo
         
     return running_loss / len(dataloader)
 
-def val_epoch(model, dataloader, criterion, device, is_band2cleanformer=False):
+def val_epoch(model, dataloader, criterion, device, use_bands=False):
     """
     Validate for one epoch.
     """
@@ -38,7 +38,7 @@ def val_epoch(model, dataloader, criterion, device, is_band2cleanformer=False):
     
     with torch.no_grad():
         for batch_data in dataloader:
-            if is_band2cleanformer:
+            if use_bands:
                 noisy_eeg, clean_eeg, bands_eeg = batch_data
                 inputs = bands_eeg.to(device)
             else:

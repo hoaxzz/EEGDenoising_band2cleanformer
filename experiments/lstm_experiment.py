@@ -1,6 +1,6 @@
 import os
 import torch
-from torch.utils.data import DataLoader
+from torch.utils.data import DataLoader, Subset
 import sys
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -12,31 +12,75 @@ from utils.helpers import load_config
 from utils.seed import set_seed
 from utils.logger import setup_logger
 
+
+def get_splits(n, train_ratio=0.7, val_ratio=0.2, seed=42):
+    """Return fixed train/val/test index splits (70/20/10) as per paper."""
+    rng = __import__('numpy').random.RandomState(seed)
+    idx = rng.permutation(n)
+    n_train = int(n * train_ratio)
+    n_val   = int(n * val_ratio)
+    return idx[:n_train], idx[n_train:n_train + n_val], idx[n_train + n_val:]
+
+
 def run_lstm_experiment(config_path="config.yaml"):
     config = load_config(config_path)
     set_seed(config['experiments']['seed'])
-    
-    logger = setup_logger("lstm_expr", "results/logs/lstm_experiment.log")
+
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    
-    noisy_path = os.path.join(config['dataset']['noisy_dir'], "noisy_eog/noisy_eog_epochs.npy")
     clean_path = os.path.join(config['dataset']['raw_dir'], "EEG_all_epochs.npy")
-    
-    dataset = EEGDataset(noisy_path, clean_path, decompose=False)
-    
-    train_size = int(0.8 * len(dataset))
-    val_size = len(dataset) - train_size
-    train_dataset, val_dataset = torch.utils.data.random_split(dataset, [train_size, val_size])
-    
-    train_loader = DataLoader(train_dataset, batch_size=config['training']['batch_size'], shuffle=True)
-    val_loader = DataLoader(val_dataset, batch_size=config['training']['batch_size'], shuffle=False)
-    
-    model = LSTMBaseline()
-    criterion = get_loss_function(config['training']['loss_function'])
-    optimizer = torch.optim.Adam(model.parameters(), lr=config['training']['learning_rate'])
-    
-    trainer = Trainer(model, train_loader, val_loader, criterion, optimizer, device, logger, config, model_name="lstm")
-    trainer.train()
+
+    for artifact_type in config['noise']['artifact_types']:
+        # Use the correct sampling frequency per artifact type (paper: EOG=256, EMG=512)
+        fs = config['band_decomposition']['fs_eog'] if artifact_type == 'eog' \
+             else config['band_decomposition']['fs_emg']
+
+        noisy_path = os.path.join(
+            config['dataset']['noisy_dir'],
+            f"noisy_{artifact_type}/noisy_{artifact_type}_epochs.npy"
+        )
+
+        # LSTM baseline receives raw noisy signal (not band-decomposed)
+        dataset = EEGDataset(noisy_path, clean_path, fs=fs, decompose=False)
+
+        # Fixed 70/20/10 train/val/test split (as per paper)
+        train_idx, val_idx, _ = get_splits(
+            len(dataset),
+            train_ratio=0.7,
+            val_ratio=0.2,
+            seed=config['experiments']['seed']
+        )
+        train_dataset = Subset(dataset, train_idx)
+        val_dataset   = Subset(dataset, val_idx)
+
+        model_name = f"lstm_{artifact_type}"
+        print(f"\n--- Starting LSTM training for {artifact_type.upper()} ---")
+        logger = setup_logger(model_name, f"results/logs/{model_name}_experiment.log")
+
+        train_loader = DataLoader(
+            train_dataset,
+            batch_size=config['training']['batch_size'],
+            shuffle=True,
+            num_workers=0
+        )
+        val_loader = DataLoader(
+            val_dataset,
+            batch_size=config['training']['batch_size'],
+            shuffle=False,
+            num_workers=0
+        )
+
+        # LSTMBaseline: hidden=128, 2 layers, unidirectional (per paper)
+        model     = LSTMBaseline(input_size=1, hidden_size=128, num_layers=2)
+        criterion = get_loss_function(config['training']['loss_function'])
+        optimizer = torch.optim.Adam(model.parameters(), lr=config['training']['learning_rate'])
+
+        trainer = Trainer(
+            model, train_loader, val_loader, criterion, optimizer,
+            device, logger, config, model_name=model_name
+        )
+        trainer.train()
+        logger.info(f"Finished LSTM experiment for {artifact_type.upper()}.")
+
 
 if __name__ == "__main__":
     run_lstm_experiment()

@@ -12,21 +12,23 @@ noise:
   artifact_types: ["eog", "emg"]
 
 # Band Decomposition parameters
+# EOG uses fs=256 Hz, EMG uses fs=512 Hz (as per paper)
 band_decomposition:
-  fs: 256 # Sampling frequency (assumed 256 Hz for EEGDenoiseNet)
+  fs_eog: 256  # Sampling frequency for EOG artifact (256 Hz)
+  fs_emg: 512  # Sampling frequency for EMG artifact (512 Hz)
   bands:
-    delta: [0.5, 4]
-    theta: [4, 8]
-    alpha: [8, 13]
-    beta: [13, 30]
-    gamma: [30, 45]
-    high_freq: [45, 128] # Up to Nyquist freq
+    delta:     [0, 4]     # 0-4 Hz
+    theta:     [4, 8]     # 4-8 Hz
+    alpha:     [8, 13]    # 8-13 Hz
+    beta:      [13, 30]   # 13-30 Hz
+    gamma:     [30, 50]   # 30-50 Hz
+    high_freq: [50, 128]  # 50-Nyquist Hz (floor of fs/2, using EOG Nyquist as reference)
 
-# Training hyperparameters
+# Training hyperparameters (as per Band2CleanFormer paper)
 training:
   learning_rate: 0.001
-  batch_size: 64
-  epochs: 50
+  batch_size: 128   # Paper uses batch_size=128
+  epochs: 200       # Train until convergence (200 epochs)
   optimizer: "adam"
   loss_function: "mse"
 

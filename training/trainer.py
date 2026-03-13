@@ -22,7 +22,9 @@ class Trainer:
         self.logger = logger
         self.config = config
         self.model_name = model_name
-        self.is_band2cleanformer = (model_name.lower() == "band2cleanformer")
+        
+        # Band2CleanFormer always uses bands. Other baselines might if explicitly marked (e.g. cnn_band).
+        self.use_bands = ("band2cleanformer" in model_name.lower()) or ("_band" in model_name.lower())
         
         self.epochs = config['training']['epochs']
         self.checkpoint_dir = f"checkpoints/{model_name}"
@@ -41,12 +43,12 @@ class Trainer:
         for epoch in range(1, self.epochs + 1):
             train_loss = train_epoch(
                 self.model, self.train_loader, self.criterion, self.optimizer, 
-                self.device, self.is_band2cleanformer
+                self.device, self.use_bands
             )
             
             val_loss = val_epoch(
                 self.model, self.val_loader, self.criterion, self.device, 
-                self.is_band2cleanformer
+                self.use_bands
             )
             
             self.train_losses.append(train_loss)
