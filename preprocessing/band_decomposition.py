@@ -14,13 +14,14 @@ def decompose_bands(signal, fs=256, bands=None):
               time-domain signals (np.ndarray) for those bands.
     """
     if bands is None:
+        # Frequency bands as per Band2CleanFormer paper
         bands = {
-            'delta': [0.5, 4],
-            'theta': [4, 8],
-            'alpha': [8, 13],
-            'beta': [13, 30],
-            'gamma': [30, 45],
-            'high_freq': [45, fs/2]
+            'delta':     [0,  4],       # 0-4 Hz
+            'theta':     [4,  8],       # 4-8 Hz
+            'alpha':     [8,  13],      # 8-13 Hz
+            'beta':      [13, 30],      # 13-30 Hz
+            'gamma':     [30, 50],      # 30-50 Hz
+            'high_freq': [50, fs / 2]   # 50 Hz to Nyquist
         }
     
     n = len(signal)

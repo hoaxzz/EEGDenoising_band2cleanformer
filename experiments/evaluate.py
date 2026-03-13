@@ -36,7 +36,8 @@ def evaluate_and_visualize(config_path="config.yaml"):
     # Try to load datasets
     try:
         dataset_signal = EEGDataset(noisy_path, clean_path, decompose=False)
-        dataset_band = EEGDataset(noisy_path, clean_path, fs=config['band_decomposition']['fs'], decompose=True)
+        fs = config['band_decomposition'][f'fs_{artifact_type}']
+        dataset_band = EEGDataset(noisy_path, clean_path, fs=fs, decompose=True)
         
         # Take a single sample to visualize
         sample_idx = 0

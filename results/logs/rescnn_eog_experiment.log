@@ -1,0 +1,235 @@
+2026-03-13 05:09:07,279 - rescnn_eog - INFO - Starting training for rescnn_eog on cuda
+2026-03-13 05:09:08,264 - rescnn_eog - INFO - Epoch 1/200 - Train Loss: 52082.464021 - Val Loss: 52410.064453
+2026-03-13 05:09:08,284 - rescnn_eog - INFO - Saved new best model with Val Loss: 52410.064453
+2026-03-13 05:09:09,248 - rescnn_eog - INFO - Epoch 2/200 - Train Loss: 50146.518298 - Val Loss: 49867.727214
+2026-03-13 05:09:09,268 - rescnn_eog - INFO - Saved new best model with Val Loss: 49867.727214
+2026-03-13 05:09:10,218 - rescnn_eog - INFO - Epoch 3/200 - Train Loss: 48603.057977 - Val Loss: 48611.770182
+2026-03-13 05:09:10,239 - rescnn_eog - INFO - Saved new best model with Val Loss: 48611.770182
+2026-03-13 05:09:11,190 - rescnn_eog - INFO - Epoch 4/200 - Train Loss: 47138.930510 - Val Loss: 47299.038411
+2026-03-13 05:09:11,210 - rescnn_eog - INFO - Saved new best model with Val Loss: 47299.038411
+2026-03-13 05:09:12,162 - rescnn_eog - INFO - Epoch 5/200 - Train Loss: 45600.877262 - Val Loss: 45196.145182
+2026-03-13 05:09:12,183 - rescnn_eog - INFO - Saved new best model with Val Loss: 45196.145182
+2026-03-13 05:09:13,132 - rescnn_eog - INFO - Epoch 6/200 - Train Loss: 44056.677220 - Val Loss: 44195.238281
+2026-03-13 05:09:13,152 - rescnn_eog - INFO - Saved new best model with Val Loss: 44195.238281
+2026-03-13 05:09:14,102 - rescnn_eog - INFO - Epoch 7/200 - Train Loss: 42621.563322 - Val Loss: 43351.451172
+2026-03-13 05:09:14,122 - rescnn_eog - INFO - Saved new best model with Val Loss: 43351.451172
+2026-03-13 05:09:15,072 - rescnn_eog - INFO - Epoch 8/200 - Train Loss: 41083.213816 - Val Loss: 41706.887370
+2026-03-13 05:09:15,092 - rescnn_eog - INFO - Saved new best model with Val Loss: 41706.887370
+2026-03-13 05:09:16,041 - rescnn_eog - INFO - Epoch 9/200 - Train Loss: 39379.418380 - Val Loss: 35932.968424
+2026-03-13 05:09:16,063 - rescnn_eog - INFO - Saved new best model with Val Loss: 35932.968424
+2026-03-13 05:09:17,015 - rescnn_eog - INFO - Epoch 10/200 - Train Loss: 37944.917763 - Val Loss: 36948.117839
+2026-03-13 05:09:17,975 - rescnn_eog - INFO - Epoch 11/200 - Train Loss: 36102.843442 - Val Loss: 33715.827148
+2026-03-13 05:09:17,995 - rescnn_eog - INFO - Saved new best model with Val Loss: 33715.827148
+2026-03-13 05:09:18,947 - rescnn_eog - INFO - Epoch 12/200 - Train Loss: 34625.439350 - Val Loss: 32580.822266
+2026-03-13 05:09:18,966 - rescnn_eog - INFO - Saved new best model with Val Loss: 32580.822266
+2026-03-13 05:09:19,917 - rescnn_eog - INFO - Epoch 13/200 - Train Loss: 33004.186575 - Val Loss: 32399.834310
+2026-03-13 05:09:19,936 - rescnn_eog - INFO - Saved new best model with Val Loss: 32399.834310
+2026-03-13 05:09:20,888 - rescnn_eog - INFO - Epoch 14/200 - Train Loss: 31463.828022 - Val Loss: 29563.484049
+2026-03-13 05:09:20,908 - rescnn_eog - INFO - Saved new best model with Val Loss: 29563.484049
+2026-03-13 05:09:21,857 - rescnn_eog - INFO - Epoch 15/200 - Train Loss: 29899.090666 - Val Loss: 26886.204102
+2026-03-13 05:09:21,878 - rescnn_eog - INFO - Saved new best model with Val Loss: 26886.204102
+2026-03-13 05:09:22,828 - rescnn_eog - INFO - Epoch 16/200 - Train Loss: 28477.465152 - Val Loss: 24955.528971
+2026-03-13 05:09:22,848 - rescnn_eog - INFO - Saved new best model with Val Loss: 24955.528971
+2026-03-13 05:09:23,796 - rescnn_eog - INFO - Epoch 17/200 - Train Loss: 27046.792044 - Val Loss: 26275.083984
+2026-03-13 05:09:24,748 - rescnn_eog - INFO - Epoch 18/200 - Train Loss: 25615.608039 - Val Loss: 26928.369466
+2026-03-13 05:09:25,699 - rescnn_eog - INFO - Epoch 19/200 - Train Loss: 24288.695415 - Val Loss: 22935.861979
+2026-03-13 05:09:25,719 - rescnn_eog - INFO - Saved new best model with Val Loss: 22935.861979
+2026-03-13 05:09:26,670 - rescnn_eog - INFO - Epoch 20/200 - Train Loss: 23367.036904 - Val Loss: 21984.703125
+2026-03-13 05:09:26,689 - rescnn_eog - INFO - Saved new best model with Val Loss: 21984.703125
+2026-03-13 05:09:27,640 - rescnn_eog - INFO - Epoch 21/200 - Train Loss: 22263.434313 - Val Loss: 21443.385091
+2026-03-13 05:09:27,663 - rescnn_eog - INFO - Saved new best model with Val Loss: 21443.385091
+2026-03-13 05:09:28,613 - rescnn_eog - INFO - Epoch 22/200 - Train Loss: 21115.810958 - Val Loss: 21792.910482
+2026-03-13 05:09:29,565 - rescnn_eog - INFO - Epoch 23/200 - Train Loss: 20155.867753 - Val Loss: 20540.233073
+2026-03-13 05:09:29,585 - rescnn_eog - INFO - Saved new best model with Val Loss: 20540.233073
+2026-03-13 05:09:30,537 - rescnn_eog - INFO - Epoch 24/200 - Train Loss: 19453.740646 - Val Loss: 20756.495768
+2026-03-13 05:09:31,488 - rescnn_eog - INFO - Epoch 25/200 - Train Loss: 18653.219161 - Val Loss: 18691.679362
+2026-03-13 05:09:31,508 - rescnn_eog - INFO - Saved new best model with Val Loss: 18691.679362
+2026-03-13 05:09:32,461 - rescnn_eog - INFO - Epoch 26/200 - Train Loss: 18034.162778 - Val Loss: 17208.771647
+2026-03-13 05:09:32,482 - rescnn_eog - INFO - Saved new best model with Val Loss: 17208.771647
+2026-03-13 05:09:33,435 - rescnn_eog - INFO - Epoch 27/200 - Train Loss: 17535.366108 - Val Loss: 16989.716146
+2026-03-13 05:09:33,454 - rescnn_eog - INFO - Saved new best model with Val Loss: 16989.716146
+2026-03-13 05:09:34,406 - rescnn_eog - INFO - Epoch 28/200 - Train Loss: 16891.009046 - Val Loss: 15885.203776
+2026-03-13 05:09:34,426 - rescnn_eog - INFO - Saved new best model with Val Loss: 15885.203776
+2026-03-13 05:09:35,380 - rescnn_eog - INFO - Epoch 29/200 - Train Loss: 16561.806024 - Val Loss: 16739.682292
+2026-03-13 05:09:36,330 - rescnn_eog - INFO - Epoch 30/200 - Train Loss: 16079.130551 - Val Loss: 16367.327962
+2026-03-13 05:09:37,280 - rescnn_eog - INFO - Epoch 31/200 - Train Loss: 15866.483655 - Val Loss: 15962.745931
+2026-03-13 05:09:38,231 - rescnn_eog - INFO - Epoch 32/200 - Train Loss: 15583.488692 - Val Loss: 15177.326009
+2026-03-13 05:09:38,251 - rescnn_eog - INFO - Saved new best model with Val Loss: 15177.326009
+2026-03-13 05:09:39,201 - rescnn_eog - INFO - Epoch 33/200 - Train Loss: 15332.434673 - Val Loss: 14577.267090
+2026-03-13 05:09:39,221 - rescnn_eog - INFO - Saved new best model with Val Loss: 14577.267090
+2026-03-13 05:09:40,181 - rescnn_eog - INFO - Epoch 34/200 - Train Loss: 15134.623098 - Val Loss: 14798.439779
+2026-03-13 05:09:41,143 - rescnn_eog - INFO - Epoch 35/200 - Train Loss: 14913.407638 - Val Loss: 15491.719238
+2026-03-13 05:09:42,096 - rescnn_eog - INFO - Epoch 36/200 - Train Loss: 14810.365337 - Val Loss: 14356.687663
+2026-03-13 05:09:42,116 - rescnn_eog - INFO - Saved new best model with Val Loss: 14356.687663
+2026-03-13 05:09:43,069 - rescnn_eog - INFO - Epoch 37/200 - Train Loss: 14610.141602 - Val Loss: 14344.208008
+2026-03-13 05:09:43,090 - rescnn_eog - INFO - Saved new best model with Val Loss: 14344.208008
+2026-03-13 05:09:44,041 - rescnn_eog - INFO - Epoch 38/200 - Train Loss: 14567.026213 - Val Loss: 14665.028320
+2026-03-13 05:09:45,001 - rescnn_eog - INFO - Epoch 39/200 - Train Loss: 14489.481240 - Val Loss: 14349.936361
+2026-03-13 05:09:45,954 - rescnn_eog - INFO - Epoch 40/200 - Train Loss: 14444.843390 - Val Loss: 14665.215820
+2026-03-13 05:09:46,908 - rescnn_eog - INFO - Epoch 41/200 - Train Loss: 14473.922132 - Val Loss: 15054.789225
+2026-03-13 05:09:47,860 - rescnn_eog - INFO - Epoch 42/200 - Train Loss: 14429.887336 - Val Loss: 14452.580729
+2026-03-13 05:09:48,810 - rescnn_eog - INFO - Epoch 43/200 - Train Loss: 14375.043123 - Val Loss: 14181.290039
+2026-03-13 05:09:48,831 - rescnn_eog - INFO - Saved new best model with Val Loss: 14181.290039
+2026-03-13 05:09:49,782 - rescnn_eog - INFO - Epoch 44/200 - Train Loss: 14276.626953 - Val Loss: 14237.399577
+2026-03-13 05:09:50,736 - rescnn_eog - INFO - Epoch 45/200 - Train Loss: 14212.599198 - Val Loss: 14165.785807
+2026-03-13 05:09:50,755 - rescnn_eog - INFO - Saved new best model with Val Loss: 14165.785807
+2026-03-13 05:09:51,707 - rescnn_eog - INFO - Epoch 46/200 - Train Loss: 14184.640214 - Val Loss: 15354.953939
+2026-03-13 05:09:52,657 - rescnn_eog - INFO - Epoch 47/200 - Train Loss: 14215.347810 - Val Loss: 14081.375000
+2026-03-13 05:09:52,676 - rescnn_eog - INFO - Saved new best model with Val Loss: 14081.375000
+2026-03-13 05:09:53,630 - rescnn_eog - INFO - Epoch 48/200 - Train Loss: 14195.739155 - Val Loss: 14299.243815
+2026-03-13 05:09:54,578 - rescnn_eog - INFO - Epoch 49/200 - Train Loss: 14144.162983 - Val Loss: 15176.389323
+2026-03-13 05:09:55,536 - rescnn_eog - INFO - Epoch 50/200 - Train Loss: 14214.793226 - Val Loss: 14643.552734
+2026-03-13 05:09:56,489 - rescnn_eog - INFO - Epoch 51/200 - Train Loss: 14133.044151 - Val Loss: 14175.242839
+2026-03-13 05:09:57,440 - rescnn_eog - INFO - Epoch 52/200 - Train Loss: 14191.775905 - Val Loss: 14791.261230
+2026-03-13 05:09:58,390 - rescnn_eog - INFO - Epoch 53/200 - Train Loss: 14157.774774 - Val Loss: 14214.594889
+2026-03-13 05:09:59,339 - rescnn_eog - INFO - Epoch 54/200 - Train Loss: 14133.722245 - Val Loss: 14562.078288
+2026-03-13 05:10:00,290 - rescnn_eog - INFO - Epoch 55/200 - Train Loss: 14057.284591 - Val Loss: 14171.544759
+2026-03-13 05:10:01,242 - rescnn_eog - INFO - Epoch 56/200 - Train Loss: 14160.151573 - Val Loss: 15162.869954
+2026-03-13 05:10:02,194 - rescnn_eog - INFO - Epoch 57/200 - Train Loss: 14062.856702 - Val Loss: 14361.620768
+2026-03-13 05:10:03,145 - rescnn_eog - INFO - Epoch 58/200 - Train Loss: 14027.910619 - Val Loss: 14619.993164
+2026-03-13 05:10:04,095 - rescnn_eog - INFO - Epoch 59/200 - Train Loss: 14218.504472 - Val Loss: 14560.761882
+2026-03-13 05:10:05,047 - rescnn_eog - INFO - Epoch 60/200 - Train Loss: 14021.176347 - Val Loss: 14369.652995
+2026-03-13 05:10:06,000 - rescnn_eog - INFO - Epoch 61/200 - Train Loss: 14037.882812 - Val Loss: 14762.505046
+2026-03-13 05:10:06,951 - rescnn_eog - INFO - Epoch 62/200 - Train Loss: 13987.539679 - Val Loss: 14280.987142
+2026-03-13 05:10:07,902 - rescnn_eog - INFO - Epoch 63/200 - Train Loss: 14018.306486 - Val Loss: 14740.255697
+2026-03-13 05:10:08,852 - rescnn_eog - INFO - Epoch 64/200 - Train Loss: 14035.502313 - Val Loss: 14001.666829
+2026-03-13 05:10:08,871 - rescnn_eog - INFO - Saved new best model with Val Loss: 14001.666829
+2026-03-13 05:10:09,823 - rescnn_eog - INFO - Epoch 65/200 - Train Loss: 14039.875514 - Val Loss: 14578.490723
+2026-03-13 05:10:10,783 - rescnn_eog - INFO - Epoch 66/200 - Train Loss: 13943.912778 - Val Loss: 14249.629069
+2026-03-13 05:10:11,735 - rescnn_eog - INFO - Epoch 67/200 - Train Loss: 13949.172132 - Val Loss: 13944.805013
+2026-03-13 05:10:11,755 - rescnn_eog - INFO - Saved new best model with Val Loss: 13944.805013
+2026-03-13 05:10:12,707 - rescnn_eog - INFO - Epoch 68/200 - Train Loss: 13947.807617 - Val Loss: 15278.768555
+2026-03-13 05:10:13,656 - rescnn_eog - INFO - Epoch 69/200 - Train Loss: 14042.881887 - Val Loss: 14785.269694
+2026-03-13 05:10:14,606 - rescnn_eog - INFO - Epoch 70/200 - Train Loss: 14065.034282 - Val Loss: 14262.289714
+2026-03-13 05:10:15,560 - rescnn_eog - INFO - Epoch 71/200 - Train Loss: 14025.938888 - Val Loss: 14377.272461
+2026-03-13 05:10:16,512 - rescnn_eog - INFO - Epoch 72/200 - Train Loss: 13992.224044 - Val Loss: 14179.480794
+2026-03-13 05:10:17,463 - rescnn_eog - INFO - Epoch 73/200 - Train Loss: 13968.432720 - Val Loss: 14046.684570
+2026-03-13 05:10:18,411 - rescnn_eog - INFO - Epoch 74/200 - Train Loss: 13928.749178 - Val Loss: 14239.176595
+2026-03-13 05:10:19,363 - rescnn_eog - INFO - Epoch 75/200 - Train Loss: 13962.783769 - Val Loss: 14095.080729
+2026-03-13 05:10:20,313 - rescnn_eog - INFO - Epoch 76/200 - Train Loss: 13874.832083 - Val Loss: 14354.820312
+2026-03-13 05:10:21,265 - rescnn_eog - INFO - Epoch 77/200 - Train Loss: 13901.636873 - Val Loss: 14154.568848
+2026-03-13 05:10:22,215 - rescnn_eog - INFO - Epoch 78/200 - Train Loss: 13860.272512 - Val Loss: 13989.996257
+2026-03-13 05:10:23,165 - rescnn_eog - INFO - Epoch 79/200 - Train Loss: 13919.270816 - Val Loss: 15681.353516
+2026-03-13 05:10:24,115 - rescnn_eog - INFO - Epoch 80/200 - Train Loss: 13959.565738 - Val Loss: 14282.474284
+2026-03-13 05:10:25,067 - rescnn_eog - INFO - Epoch 81/200 - Train Loss: 13861.625822 - Val Loss: 14211.543457
+2026-03-13 05:10:26,019 - rescnn_eog - INFO - Epoch 82/200 - Train Loss: 13845.954924 - Val Loss: 13998.116211
+2026-03-13 05:10:26,971 - rescnn_eog - INFO - Epoch 83/200 - Train Loss: 13937.684005 - Val Loss: 14495.826335
+2026-03-13 05:10:27,920 - rescnn_eog - INFO - Epoch 84/200 - Train Loss: 13863.285876 - Val Loss: 14330.671549
+2026-03-13 05:10:28,872 - rescnn_eog - INFO - Epoch 85/200 - Train Loss: 13803.575915 - Val Loss: 14287.831055
+2026-03-13 05:10:29,822 - rescnn_eog - INFO - Epoch 86/200 - Train Loss: 13836.542352 - Val Loss: 14233.572754
+2026-03-13 05:10:30,774 - rescnn_eog - INFO - Epoch 87/200 - Train Loss: 13777.797903 - Val Loss: 14663.312500
+2026-03-13 05:10:31,726 - rescnn_eog - INFO - Epoch 88/200 - Train Loss: 13787.301963 - Val Loss: 15076.710124
+2026-03-13 05:10:32,675 - rescnn_eog - INFO - Epoch 89/200 - Train Loss: 13904.851562 - Val Loss: 14123.740723
+2026-03-13 05:10:33,626 - rescnn_eog - INFO - Epoch 90/200 - Train Loss: 13820.311935 - Val Loss: 14100.141113
+2026-03-13 05:10:34,578 - rescnn_eog - INFO - Epoch 91/200 - Train Loss: 13775.475535 - Val Loss: 14413.041829
+2026-03-13 05:10:35,533 - rescnn_eog - INFO - Epoch 92/200 - Train Loss: 13693.082699 - Val Loss: 14051.884440
+2026-03-13 05:10:36,485 - rescnn_eog - INFO - Epoch 93/200 - Train Loss: 13709.688939 - Val Loss: 14274.014323
+2026-03-13 05:10:37,436 - rescnn_eog - INFO - Epoch 94/200 - Train Loss: 13771.037932 - Val Loss: 13953.361165
+2026-03-13 05:10:38,386 - rescnn_eog - INFO - Epoch 95/200 - Train Loss: 13751.643760 - Val Loss: 15049.754557
+2026-03-13 05:10:39,336 - rescnn_eog - INFO - Epoch 96/200 - Train Loss: 13804.670384 - Val Loss: 14643.760254
+2026-03-13 05:10:40,288 - rescnn_eog - INFO - Epoch 97/200 - Train Loss: 13725.334447 - Val Loss: 14241.063802
+2026-03-13 05:10:41,240 - rescnn_eog - INFO - Epoch 98/200 - Train Loss: 13756.674137 - Val Loss: 14508.072754
+2026-03-13 05:10:42,191 - rescnn_eog - INFO - Epoch 99/200 - Train Loss: 13700.939248 - Val Loss: 14373.742839
+2026-03-13 05:10:43,143 - rescnn_eog - INFO - Epoch 100/200 - Train Loss: 13677.987048 - Val Loss: 14058.665365
+2026-03-13 05:10:44,094 - rescnn_eog - INFO - Epoch 101/200 - Train Loss: 13706.424959 - Val Loss: 14248.634766
+2026-03-13 05:10:45,044 - rescnn_eog - INFO - Epoch 102/200 - Train Loss: 13731.947214 - Val Loss: 14330.200195
+2026-03-13 05:10:45,996 - rescnn_eog - INFO - Epoch 103/200 - Train Loss: 13825.541118 - Val Loss: 14982.256999
+2026-03-13 05:10:46,948 - rescnn_eog - INFO - Epoch 104/200 - Train Loss: 13680.376799 - Val Loss: 14408.560547
+2026-03-13 05:10:47,903 - rescnn_eog - INFO - Epoch 105/200 - Train Loss: 13603.262952 - Val Loss: 14421.871908
+2026-03-13 05:10:48,855 - rescnn_eog - INFO - Epoch 106/200 - Train Loss: 13615.879934 - Val Loss: 14065.439290
+2026-03-13 05:10:49,805 - rescnn_eog - INFO - Epoch 107/200 - Train Loss: 13658.615234 - Val Loss: 15209.415039
+2026-03-13 05:10:50,756 - rescnn_eog - INFO - Epoch 108/200 - Train Loss: 13648.508172 - Val Loss: 14737.906087
+2026-03-13 05:10:51,706 - rescnn_eog - INFO - Epoch 109/200 - Train Loss: 13608.881682 - Val Loss: 14063.577311
+2026-03-13 05:10:52,657 - rescnn_eog - INFO - Epoch 110/200 - Train Loss: 13589.928300 - Val Loss: 14233.255208
+2026-03-13 05:10:53,610 - rescnn_eog - INFO - Epoch 111/200 - Train Loss: 13621.406507 - Val Loss: 14808.734701
+2026-03-13 05:10:54,558 - rescnn_eog - INFO - Epoch 112/200 - Train Loss: 13615.979389 - Val Loss: 14726.774414
+2026-03-13 05:10:55,508 - rescnn_eog - INFO - Epoch 113/200 - Train Loss: 13611.933697 - Val Loss: 14338.347656
+2026-03-13 05:10:56,461 - rescnn_eog - INFO - Epoch 114/200 - Train Loss: 13582.449990 - Val Loss: 14149.916178
+2026-03-13 05:10:57,416 - rescnn_eog - INFO - Epoch 115/200 - Train Loss: 13559.971217 - Val Loss: 14427.341146
+2026-03-13 05:10:58,368 - rescnn_eog - INFO - Epoch 116/200 - Train Loss: 13572.345703 - Val Loss: 14386.590495
+2026-03-13 05:10:59,320 - rescnn_eog - INFO - Epoch 117/200 - Train Loss: 13549.504163 - Val Loss: 14189.907389
+2026-03-13 05:11:00,270 - rescnn_eog - INFO - Epoch 118/200 - Train Loss: 13539.202919 - Val Loss: 14340.069661
+2026-03-13 05:11:01,221 - rescnn_eog - INFO - Epoch 119/200 - Train Loss: 13494.769428 - Val Loss: 14228.722982
+2026-03-13 05:11:02,174 - rescnn_eog - INFO - Epoch 120/200 - Train Loss: 13572.981651 - Val Loss: 14060.865560
+2026-03-13 05:11:03,124 - rescnn_eog - INFO - Epoch 121/200 - Train Loss: 13488.932926 - Val Loss: 14082.712565
+2026-03-13 05:11:04,074 - rescnn_eog - INFO - Epoch 122/200 - Train Loss: 13544.386102 - Val Loss: 14307.294108
+2026-03-13 05:11:05,025 - rescnn_eog - INFO - Epoch 123/200 - Train Loss: 13459.342979 - Val Loss: 14041.506673
+2026-03-13 05:11:05,978 - rescnn_eog - INFO - Epoch 124/200 - Train Loss: 13501.474044 - Val Loss: 14048.197266
+2026-03-13 05:11:06,929 - rescnn_eog - INFO - Epoch 125/200 - Train Loss: 13482.512027 - Val Loss: 14319.941569
+2026-03-13 05:11:07,878 - rescnn_eog - INFO - Epoch 126/200 - Train Loss: 13399.469932 - Val Loss: 14484.218587
+2026-03-13 05:11:08,830 - rescnn_eog - INFO - Epoch 127/200 - Train Loss: 13461.509920 - Val Loss: 14333.273926
+2026-03-13 05:11:09,780 - rescnn_eog - INFO - Epoch 128/200 - Train Loss: 13429.056281 - Val Loss: 14566.210938
+2026-03-13 05:11:10,730 - rescnn_eog - INFO - Epoch 129/200 - Train Loss: 13441.431538 - Val Loss: 14705.052246
+2026-03-13 05:11:11,680 - rescnn_eog - INFO - Epoch 130/200 - Train Loss: 13435.247738 - Val Loss: 14212.720215
+2026-03-13 05:11:12,634 - rescnn_eog - INFO - Epoch 131/200 - Train Loss: 13425.297595 - Val Loss: 15264.325358
+2026-03-13 05:11:13,587 - rescnn_eog - INFO - Epoch 132/200 - Train Loss: 13314.118421 - Val Loss: 14281.724609
+2026-03-13 05:11:14,539 - rescnn_eog - INFO - Epoch 133/200 - Train Loss: 13390.250822 - Val Loss: 14030.309733
+2026-03-13 05:11:15,489 - rescnn_eog - INFO - Epoch 134/200 - Train Loss: 13378.260485 - Val Loss: 15422.020833
+2026-03-13 05:11:16,441 - rescnn_eog - INFO - Epoch 135/200 - Train Loss: 13305.007401 - Val Loss: 14065.547852
+2026-03-13 05:11:17,394 - rescnn_eog - INFO - Epoch 136/200 - Train Loss: 13318.953382 - Val Loss: 14155.539388
+2026-03-13 05:11:18,343 - rescnn_eog - INFO - Epoch 137/200 - Train Loss: 13371.053043 - Val Loss: 14336.035807
+2026-03-13 05:11:19,295 - rescnn_eog - INFO - Epoch 138/200 - Train Loss: 13263.785053 - Val Loss: 14035.645182
+2026-03-13 05:11:20,247 - rescnn_eog - INFO - Epoch 139/200 - Train Loss: 13231.766396 - Val Loss: 15283.855957
+2026-03-13 05:11:21,197 - rescnn_eog - INFO - Epoch 140/200 - Train Loss: 13339.422338 - Val Loss: 14038.053060
+2026-03-13 05:11:22,149 - rescnn_eog - INFO - Epoch 141/200 - Train Loss: 13279.539011 - Val Loss: 14848.378581
+2026-03-13 05:11:23,100 - rescnn_eog - INFO - Epoch 142/200 - Train Loss: 13271.826686 - Val Loss: 14177.280599
+2026-03-13 05:11:24,049 - rescnn_eog - INFO - Epoch 143/200 - Train Loss: 13214.424496 - Val Loss: 14124.251953
+2026-03-13 05:11:25,001 - rescnn_eog - INFO - Epoch 144/200 - Train Loss: 13159.610043 - Val Loss: 14051.649902
+2026-03-13 05:11:25,953 - rescnn_eog - INFO - Epoch 145/200 - Train Loss: 13213.447882 - Val Loss: 14670.947428
+2026-03-13 05:11:26,903 - rescnn_eog - INFO - Epoch 146/200 - Train Loss: 13250.811421 - Val Loss: 16005.888021
+2026-03-13 05:11:27,854 - rescnn_eog - INFO - Epoch 147/200 - Train Loss: 13333.359375 - Val Loss: 15236.140137
+2026-03-13 05:11:28,805 - rescnn_eog - INFO - Epoch 148/200 - Train Loss: 13197.235917 - Val Loss: 14251.037923
+2026-03-13 05:11:29,754 - rescnn_eog - INFO - Epoch 149/200 - Train Loss: 13172.746813 - Val Loss: 14199.727865
+2026-03-13 05:11:30,706 - rescnn_eog - INFO - Epoch 150/200 - Train Loss: 13105.015419 - Val Loss: 14416.664225
+2026-03-13 05:11:31,658 - rescnn_eog - INFO - Epoch 151/200 - Train Loss: 13090.107268 - Val Loss: 14460.298665
+2026-03-13 05:11:32,608 - rescnn_eog - INFO - Epoch 152/200 - Train Loss: 13063.482062 - Val Loss: 14646.954753
+2026-03-13 05:11:33,557 - rescnn_eog - INFO - Epoch 153/200 - Train Loss: 13236.235557 - Val Loss: 15208.755371
+2026-03-13 05:11:34,508 - rescnn_eog - INFO - Epoch 154/200 - Train Loss: 13145.427323 - Val Loss: 14259.227702
+2026-03-13 05:11:35,460 - rescnn_eog - INFO - Epoch 155/200 - Train Loss: 13106.828433 - Val Loss: 14113.755046
+2026-03-13 05:11:36,414 - rescnn_eog - INFO - Epoch 156/200 - Train Loss: 13195.649465 - Val Loss: 15173.958496
+2026-03-13 05:11:37,364 - rescnn_eog - INFO - Epoch 157/200 - Train Loss: 13048.922800 - Val Loss: 14703.589681
+2026-03-13 05:11:38,315 - rescnn_eog - INFO - Epoch 158/200 - Train Loss: 13059.486277 - Val Loss: 14318.533040
+2026-03-13 05:11:39,265 - rescnn_eog - INFO - Epoch 159/200 - Train Loss: 13119.692229 - Val Loss: 15191.080729
+2026-03-13 05:11:40,215 - rescnn_eog - INFO - Epoch 160/200 - Train Loss: 13065.248818 - Val Loss: 14882.849121
+2026-03-13 05:11:41,167 - rescnn_eog - INFO - Epoch 161/200 - Train Loss: 13020.165502 - Val Loss: 14043.211914
+2026-03-13 05:11:42,118 - rescnn_eog - INFO - Epoch 162/200 - Train Loss: 12926.319233 - Val Loss: 14236.421712
+2026-03-13 05:11:43,067 - rescnn_eog - INFO - Epoch 163/200 - Train Loss: 12961.114772 - Val Loss: 15623.198079
+2026-03-13 05:11:44,016 - rescnn_eog - INFO - Epoch 164/200 - Train Loss: 12952.505088 - Val Loss: 15582.077474
+2026-03-13 05:11:44,967 - rescnn_eog - INFO - Epoch 165/200 - Train Loss: 12978.642116 - Val Loss: 14271.447591
+2026-03-13 05:11:45,917 - rescnn_eog - INFO - Epoch 166/200 - Train Loss: 12947.070056 - Val Loss: 14065.861165
+2026-03-13 05:11:46,869 - rescnn_eog - INFO - Epoch 167/200 - Train Loss: 12923.360711 - Val Loss: 15055.457031
+2026-03-13 05:11:47,825 - rescnn_eog - INFO - Epoch 168/200 - Train Loss: 12944.065481 - Val Loss: 15068.492676
+2026-03-13 05:11:48,778 - rescnn_eog - INFO - Epoch 169/200 - Train Loss: 12895.875308 - Val Loss: 14383.658040
+2026-03-13 05:11:49,728 - rescnn_eog - INFO - Epoch 170/200 - Train Loss: 12894.846012 - Val Loss: 14543.231608
+2026-03-13 05:11:50,680 - rescnn_eog - INFO - Epoch 171/200 - Train Loss: 12870.487870 - Val Loss: 15004.399902
+2026-03-13 05:11:51,630 - rescnn_eog - INFO - Epoch 172/200 - Train Loss: 12792.724866 - Val Loss: 14854.340983
+2026-03-13 05:11:52,581 - rescnn_eog - INFO - Epoch 173/200 - Train Loss: 12774.577765 - Val Loss: 14773.328939
+2026-03-13 05:11:53,532 - rescnn_eog - INFO - Epoch 174/200 - Train Loss: 12816.500051 - Val Loss: 16944.055013
+2026-03-13 05:11:54,483 - rescnn_eog - INFO - Epoch 175/200 - Train Loss: 12754.804276 - Val Loss: 14270.349447
+2026-03-13 05:11:55,434 - rescnn_eog - INFO - Epoch 176/200 - Train Loss: 12822.823396 - Val Loss: 14655.187500
+2026-03-13 05:11:56,386 - rescnn_eog - INFO - Epoch 177/200 - Train Loss: 12928.636667 - Val Loss: 14424.549316
+2026-03-13 05:11:57,338 - rescnn_eog - INFO - Epoch 178/200 - Train Loss: 12749.128032 - Val Loss: 14278.858236
+2026-03-13 05:11:58,289 - rescnn_eog - INFO - Epoch 179/200 - Train Loss: 12673.694490 - Val Loss: 14858.566243
+2026-03-13 05:11:59,239 - rescnn_eog - INFO - Epoch 180/200 - Train Loss: 12760.774722 - Val Loss: 16682.763509
+2026-03-13 05:12:00,191 - rescnn_eog - INFO - Epoch 181/200 - Train Loss: 12723.179328 - Val Loss: 14451.843913
+2026-03-13 05:12:01,143 - rescnn_eog - INFO - Epoch 182/200 - Train Loss: 12630.037932 - Val Loss: 15109.175293
+2026-03-13 05:12:02,092 - rescnn_eog - INFO - Epoch 183/200 - Train Loss: 12643.934673 - Val Loss: 14134.014811
+2026-03-13 05:12:03,042 - rescnn_eog - INFO - Epoch 184/200 - Train Loss: 12645.334087 - Val Loss: 17441.204753
+2026-03-13 05:12:03,993 - rescnn_eog - INFO - Epoch 185/200 - Train Loss: 12568.436986 - Val Loss: 14499.443848
+2026-03-13 05:12:04,946 - rescnn_eog - INFO - Epoch 186/200 - Train Loss: 12569.203433 - Val Loss: 14148.684408
+2026-03-13 05:12:05,897 - rescnn_eog - INFO - Epoch 187/200 - Train Loss: 12470.298777 - Val Loss: 14403.584473
+2026-03-13 05:12:06,849 - rescnn_eog - INFO - Epoch 188/200 - Train Loss: 12529.196032 - Val Loss: 14459.105143
+2026-03-13 05:12:07,799 - rescnn_eog - INFO - Epoch 189/200 - Train Loss: 12745.211554 - Val Loss: 14355.102539
+2026-03-13 05:12:08,751 - rescnn_eog - INFO - Epoch 190/200 - Train Loss: 12628.603618 - Val Loss: 14821.607422
+2026-03-13 05:12:09,701 - rescnn_eog - INFO - Epoch 191/200 - Train Loss: 12601.958676 - Val Loss: 15347.044271
+2026-03-13 05:12:10,653 - rescnn_eog - INFO - Epoch 192/200 - Train Loss: 12498.862356 - Val Loss: 15338.696126
+2026-03-13 05:12:11,604 - rescnn_eog - INFO - Epoch 193/200 - Train Loss: 12446.517321 - Val Loss: 14406.302734
+2026-03-13 05:12:12,554 - rescnn_eog - INFO - Epoch 194/200 - Train Loss: 12451.955798 - Val Loss: 14371.459310
+2026-03-13 05:12:13,506 - rescnn_eog - INFO - Epoch 195/200 - Train Loss: 12369.149414 - Val Loss: 14318.548014
+2026-03-13 05:12:14,456 - rescnn_eog - INFO - Epoch 196/200 - Train Loss: 12411.562449 - Val Loss: 14606.575033
+2026-03-13 05:12:15,407 - rescnn_eog - INFO - Epoch 197/200 - Train Loss: 12348.799702 - Val Loss: 14633.102539
+2026-03-13 05:12:16,358 - rescnn_eog - INFO - Epoch 198/200 - Train Loss: 12314.668791 - Val Loss: 15782.332520
+2026-03-13 05:12:17,309 - rescnn_eog - INFO - Epoch 199/200 - Train Loss: 12397.074887 - Val Loss: 14166.092448
+2026-03-13 05:12:18,260 - rescnn_eog - INFO - Epoch 200/200 - Train Loss: 12297.344007 - Val Loss: 15035.459147
+2026-03-13 05:12:18,261 - rescnn_eog - INFO - Training complete.
+2026-03-13 05:12:18,261 - rescnn_eog - INFO - Finished ResCNN experiment for EOG.

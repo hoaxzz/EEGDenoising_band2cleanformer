@@ -1,68 +1,243 @@
-2026-03-12 22:42:34,558 - b2cf_emg - INFO - Starting training for band2cleanformer_emg on cuda
-2026-03-12 22:42:41,860 - b2cf_emg - INFO - Epoch 1/50 - Train Loss: 44710.585458 - Val Loss: 40657.860417
-2026-03-12 22:42:41,893 - b2cf_emg - INFO - Saved new best model with Val Loss: 40657.860417
-2026-03-12 22:42:49,196 - b2cf_emg - INFO - Epoch 2/50 - Train Loss: 37395.160259 - Val Loss: 33054.516536
-2026-03-12 22:42:49,233 - b2cf_emg - INFO - Saved new best model with Val Loss: 33054.516536
-2026-03-12 22:42:56,520 - b2cf_emg - INFO - Epoch 3/50 - Train Loss: 31718.213542 - Val Loss: 30538.275000
-2026-03-12 22:42:56,565 - b2cf_emg - INFO - Saved new best model with Val Loss: 30538.275000
-2026-03-12 22:43:03,849 - b2cf_emg - INFO - Epoch 4/50 - Train Loss: 26975.076103 - Val Loss: 26949.608854
-2026-03-12 22:43:03,892 - b2cf_emg - INFO - Saved new best model with Val Loss: 26949.608854
-2026-03-12 22:43:11,183 - b2cf_emg - INFO - Epoch 5/50 - Train Loss: 23166.754626 - Val Loss: 20408.209375
-2026-03-12 22:43:11,225 - b2cf_emg - INFO - Saved new best model with Val Loss: 20408.209375
-2026-03-12 22:43:18,839 - b2cf_emg - INFO - Epoch 6/50 - Train Loss: 20485.973718 - Val Loss: 18848.867578
-2026-03-12 22:43:18,888 - b2cf_emg - INFO - Saved new best model with Val Loss: 18848.867578
-2026-03-12 22:43:26,369 - b2cf_emg - INFO - Epoch 7/50 - Train Loss: 18635.533220 - Val Loss: 17753.415690
-2026-03-12 22:43:26,409 - b2cf_emg - INFO - Saved new best model with Val Loss: 17753.415690
-2026-03-12 22:43:33,985 - b2cf_emg - INFO - Epoch 8/50 - Train Loss: 17504.342345 - Val Loss: 18523.292513
-2026-03-12 22:43:41,529 - b2cf_emg - INFO - Epoch 9/50 - Train Loss: 16675.328965 - Val Loss: 17059.280143
-2026-03-12 22:43:41,563 - b2cf_emg - INFO - Saved new best model with Val Loss: 17059.280143
-2026-03-12 22:43:48,940 - b2cf_emg - INFO - Epoch 10/50 - Train Loss: 16168.806264 - Val Loss: 16919.696224
-2026-03-12 22:43:48,976 - b2cf_emg - INFO - Saved new best model with Val Loss: 16919.696224
-2026-03-12 22:43:56,292 - b2cf_emg - INFO - Epoch 11/50 - Train Loss: 15723.543466 - Val Loss: 16590.491211
-2026-03-12 22:43:56,330 - b2cf_emg - INFO - Saved new best model with Val Loss: 16590.491211
-2026-03-12 22:44:03,645 - b2cf_emg - INFO - Epoch 12/50 - Train Loss: 15505.003889 - Val Loss: 16058.731510
-2026-03-12 22:44:03,687 - b2cf_emg - INFO - Saved new best model with Val Loss: 16058.731510
-2026-03-12 22:44:11,046 - b2cf_emg - INFO - Epoch 13/50 - Train Loss: 15190.887198 - Val Loss: 16429.971354
-2026-03-12 22:44:18,721 - b2cf_emg - INFO - Epoch 14/50 - Train Loss: 14949.664662 - Val Loss: 16541.281445
-2026-03-12 22:44:26,086 - b2cf_emg - INFO - Epoch 15/50 - Train Loss: 14775.901778 - Val Loss: 15821.097266
-2026-03-12 22:44:26,117 - b2cf_emg - INFO - Saved new best model with Val Loss: 15821.097266
-2026-03-12 22:44:33,475 - b2cf_emg - INFO - Epoch 16/50 - Train Loss: 14528.419202 - Val Loss: 15599.275130
-2026-03-12 22:44:33,505 - b2cf_emg - INFO - Saved new best model with Val Loss: 15599.275130
-2026-03-12 22:44:40,891 - b2cf_emg - INFO - Epoch 17/50 - Train Loss: 14345.379917 - Val Loss: 16110.183008
-2026-03-12 22:44:48,197 - b2cf_emg - INFO - Epoch 18/50 - Train Loss: 14187.150356 - Val Loss: 16360.503255
-2026-03-12 22:44:55,475 - b2cf_emg - INFO - Epoch 19/50 - Train Loss: 14004.439590 - Val Loss: 15757.247005
-2026-03-12 22:45:02,759 - b2cf_emg - INFO - Epoch 20/50 - Train Loss: 13860.813785 - Val Loss: 15647.133854
-2026-03-12 22:45:10,048 - b2cf_emg - INFO - Epoch 21/50 - Train Loss: 13724.467636 - Val Loss: 15895.350716
-2026-03-12 22:45:17,387 - b2cf_emg - INFO - Epoch 22/50 - Train Loss: 13520.166358 - Val Loss: 15749.803125
-2026-03-12 22:45:24,713 - b2cf_emg - INFO - Epoch 23/50 - Train Loss: 13392.271604 - Val Loss: 16277.220768
-2026-03-12 22:45:32,038 - b2cf_emg - INFO - Epoch 24/50 - Train Loss: 13315.398969 - Val Loss: 15843.281055
-2026-03-12 22:45:39,354 - b2cf_emg - INFO - Epoch 25/50 - Train Loss: 13162.806949 - Val Loss: 15771.634831
-2026-03-12 22:45:46,673 - b2cf_emg - INFO - Epoch 26/50 - Train Loss: 13050.422989 - Val Loss: 15816.210026
-2026-03-12 22:45:53,967 - b2cf_emg - INFO - Epoch 27/50 - Train Loss: 12919.427426 - Val Loss: 15770.980469
-2026-03-12 22:46:01,260 - b2cf_emg - INFO - Epoch 28/50 - Train Loss: 12804.722845 - Val Loss: 15996.160807
-2026-03-12 22:46:08,558 - b2cf_emg - INFO - Epoch 29/50 - Train Loss: 12722.391584 - Val Loss: 16178.667773
-2026-03-12 22:46:15,905 - b2cf_emg - INFO - Epoch 30/50 - Train Loss: 12581.202234 - Val Loss: 15910.325065
-2026-03-12 22:46:23,266 - b2cf_emg - INFO - Epoch 31/50 - Train Loss: 12546.907741 - Val Loss: 15918.121159
-2026-03-12 22:46:30,568 - b2cf_emg - INFO - Epoch 32/50 - Train Loss: 12442.185581 - Val Loss: 16067.918750
-2026-03-12 22:46:37,899 - b2cf_emg - INFO - Epoch 33/50 - Train Loss: 12279.440635 - Val Loss: 16414.129232
-2026-03-12 22:46:45,218 - b2cf_emg - INFO - Epoch 34/50 - Train Loss: 12236.262678 - Val Loss: 16418.692969
-2026-03-12 22:46:52,530 - b2cf_emg - INFO - Epoch 35/50 - Train Loss: 12144.223718 - Val Loss: 15528.710807
-2026-03-12 22:46:52,566 - b2cf_emg - INFO - Saved new best model with Val Loss: 15528.710807
-2026-03-12 22:46:59,889 - b2cf_emg - INFO - Epoch 36/50 - Train Loss: 12051.250000 - Val Loss: 15515.311133
-2026-03-12 22:46:59,924 - b2cf_emg - INFO - Saved new best model with Val Loss: 15515.311133
-2026-03-12 22:47:07,245 - b2cf_emg - INFO - Epoch 37/50 - Train Loss: 12025.450332 - Val Loss: 15947.996615
-2026-03-12 22:47:14,548 - b2cf_emg - INFO - Epoch 38/50 - Train Loss: 11914.217859 - Val Loss: 15827.268750
-2026-03-12 22:47:21,872 - b2cf_emg - INFO - Epoch 39/50 - Train Loss: 11790.539114 - Val Loss: 16021.334961
-2026-03-12 22:47:29,184 - b2cf_emg - INFO - Epoch 40/50 - Train Loss: 11770.301843 - Val Loss: 16236.920182
-2026-03-12 22:47:36,505 - b2cf_emg - INFO - Epoch 41/50 - Train Loss: 11627.446238 - Val Loss: 15510.972786
-2026-03-12 22:47:36,549 - b2cf_emg - INFO - Saved new best model with Val Loss: 15510.972786
-2026-03-12 22:47:43,848 - b2cf_emg - INFO - Epoch 42/50 - Train Loss: 11605.050456 - Val Loss: 15663.412240
-2026-03-12 22:47:51,157 - b2cf_emg - INFO - Epoch 43/50 - Train Loss: 11447.275425 - Val Loss: 16015.519596
-2026-03-12 22:47:58,520 - b2cf_emg - INFO - Epoch 44/50 - Train Loss: 11424.419168 - Val Loss: 16243.178646
-2026-03-12 22:48:05,859 - b2cf_emg - INFO - Epoch 45/50 - Train Loss: 11427.548177 - Val Loss: 15617.773893
-2026-03-12 22:48:13,162 - b2cf_emg - INFO - Epoch 46/50 - Train Loss: 11274.950041 - Val Loss: 16004.547005
-2026-03-12 22:48:20,460 - b2cf_emg - INFO - Epoch 47/50 - Train Loss: 11228.137164 - Val Loss: 15706.485547
-2026-03-12 22:48:27,777 - b2cf_emg - INFO - Epoch 48/50 - Train Loss: 11188.548982 - Val Loss: 15914.957422
-2026-03-12 22:48:35,108 - b2cf_emg - INFO - Epoch 49/50 - Train Loss: 11137.533289 - Val Loss: 16311.313997
-2026-03-12 22:48:42,420 - b2cf_emg - INFO - Epoch 50/50 - Train Loss: 11098.907843 - Val Loss: 15975.009961
-2026-03-12 22:48:42,421 - b2cf_emg - INFO - Training complete.
+2026-03-13 05:24:12,810 - b2cf_emg - INFO - Starting training for band2cleanformer_emg on cuda
+2026-03-13 05:24:15,905 - b2cf_emg - INFO - Epoch 1/200 - Train Loss: 50729.230469 - Val Loss: 50769.621094
+2026-03-13 05:24:15,924 - b2cf_emg - INFO - Saved new best model with Val Loss: 50769.621094
+2026-03-13 05:24:18,978 - b2cf_emg - INFO - Epoch 2/200 - Train Loss: 49866.950312 - Val Loss: 50480.508301
+2026-03-13 05:24:19,003 - b2cf_emg - INFO - Saved new best model with Val Loss: 50480.508301
+2026-03-13 05:24:22,066 - b2cf_emg - INFO - Epoch 3/200 - Train Loss: 49126.259219 - Val Loss: 49988.971680
+2026-03-13 05:24:22,085 - b2cf_emg - INFO - Saved new best model with Val Loss: 49988.971680
+2026-03-13 05:24:25,131 - b2cf_emg - INFO - Epoch 4/200 - Train Loss: 48407.140938 - Val Loss: 49401.811523
+2026-03-13 05:24:25,149 - b2cf_emg - INFO - Saved new best model with Val Loss: 49401.811523
+2026-03-13 05:24:28,199 - b2cf_emg - INFO - Epoch 5/200 - Train Loss: 47664.918437 - Val Loss: 48536.204102
+2026-03-13 05:24:28,217 - b2cf_emg - INFO - Saved new best model with Val Loss: 48536.204102
+2026-03-13 05:24:31,280 - b2cf_emg - INFO - Epoch 6/200 - Train Loss: 46788.961250 - Val Loss: 47740.772949
+2026-03-13 05:24:31,298 - b2cf_emg - INFO - Saved new best model with Val Loss: 47740.772949
+2026-03-13 05:24:34,348 - b2cf_emg - INFO - Epoch 7/200 - Train Loss: 45961.537500 - Val Loss: 46942.348633
+2026-03-13 05:24:34,364 - b2cf_emg - INFO - Saved new best model with Val Loss: 46942.348633
+2026-03-13 05:24:37,421 - b2cf_emg - INFO - Epoch 8/200 - Train Loss: 45183.106094 - Val Loss: 46071.990234
+2026-03-13 05:24:37,439 - b2cf_emg - INFO - Saved new best model with Val Loss: 46071.990234
+2026-03-13 05:24:40,498 - b2cf_emg - INFO - Epoch 9/200 - Train Loss: 44165.522187 - Val Loss: 45108.524902
+2026-03-13 05:24:40,516 - b2cf_emg - INFO - Saved new best model with Val Loss: 45108.524902
+2026-03-13 05:24:43,565 - b2cf_emg - INFO - Epoch 10/200 - Train Loss: 43178.102969 - Val Loss: 43965.938477
+2026-03-13 05:24:43,584 - b2cf_emg - INFO - Saved new best model with Val Loss: 43965.938477
+2026-03-13 05:24:46,664 - b2cf_emg - INFO - Epoch 11/200 - Train Loss: 42176.333125 - Val Loss: 43474.684570
+2026-03-13 05:24:46,680 - b2cf_emg - INFO - Saved new best model with Val Loss: 43474.684570
+2026-03-13 05:24:49,720 - b2cf_emg - INFO - Epoch 12/200 - Train Loss: 41250.699531 - Val Loss: 43107.637207
+2026-03-13 05:24:49,737 - b2cf_emg - INFO - Saved new best model with Val Loss: 43107.637207
+2026-03-13 05:24:52,786 - b2cf_emg - INFO - Epoch 13/200 - Train Loss: 40171.896406 - Val Loss: 42162.482422
+2026-03-13 05:24:52,802 - b2cf_emg - INFO - Saved new best model with Val Loss: 42162.482422
+2026-03-13 05:24:55,885 - b2cf_emg - INFO - Epoch 14/200 - Train Loss: 39061.126406 - Val Loss: 40017.351074
+2026-03-13 05:24:55,902 - b2cf_emg - INFO - Saved new best model with Val Loss: 40017.351074
+2026-03-13 05:24:58,965 - b2cf_emg - INFO - Epoch 15/200 - Train Loss: 38069.505937 - Val Loss: 39976.842773
+2026-03-13 05:24:58,982 - b2cf_emg - INFO - Saved new best model with Val Loss: 39976.842773
+2026-03-13 05:25:02,029 - b2cf_emg - INFO - Epoch 16/200 - Train Loss: 37030.348750 - Val Loss: 39129.205078
+2026-03-13 05:25:02,046 - b2cf_emg - INFO - Saved new best model with Val Loss: 39129.205078
+2026-03-13 05:25:05,091 - b2cf_emg - INFO - Epoch 17/200 - Train Loss: 35908.704922 - Val Loss: 38158.134277
+2026-03-13 05:25:05,109 - b2cf_emg - INFO - Saved new best model with Val Loss: 38158.134277
+2026-03-13 05:25:08,167 - b2cf_emg - INFO - Epoch 18/200 - Train Loss: 34849.893516 - Val Loss: 37702.732910
+2026-03-13 05:25:08,185 - b2cf_emg - INFO - Saved new best model with Val Loss: 37702.732910
+2026-03-13 05:25:11,244 - b2cf_emg - INFO - Epoch 19/200 - Train Loss: 33833.675234 - Val Loss: 35388.646729
+2026-03-13 05:25:11,264 - b2cf_emg - INFO - Saved new best model with Val Loss: 35388.646729
+2026-03-13 05:25:14,324 - b2cf_emg - INFO - Epoch 20/200 - Train Loss: 32749.172266 - Val Loss: 34848.610596
+2026-03-13 05:25:14,340 - b2cf_emg - INFO - Saved new best model with Val Loss: 34848.610596
+2026-03-13 05:25:17,391 - b2cf_emg - INFO - Epoch 21/200 - Train Loss: 31747.592734 - Val Loss: 33985.850098
+2026-03-13 05:25:17,408 - b2cf_emg - INFO - Saved new best model with Val Loss: 33985.850098
+2026-03-13 05:25:20,449 - b2cf_emg - INFO - Epoch 22/200 - Train Loss: 30711.650859 - Val Loss: 34626.233887
+2026-03-13 05:25:23,500 - b2cf_emg - INFO - Epoch 23/200 - Train Loss: 29746.335781 - Val Loss: 35264.457764
+2026-03-13 05:25:26,542 - b2cf_emg - INFO - Epoch 24/200 - Train Loss: 28791.862422 - Val Loss: 32142.470947
+2026-03-13 05:25:26,559 - b2cf_emg - INFO - Saved new best model with Val Loss: 32142.470947
+2026-03-13 05:25:29,612 - b2cf_emg - INFO - Epoch 25/200 - Train Loss: 27891.294531 - Val Loss: 31033.747070
+2026-03-13 05:25:29,630 - b2cf_emg - INFO - Saved new best model with Val Loss: 31033.747070
+2026-03-13 05:25:32,669 - b2cf_emg - INFO - Epoch 26/200 - Train Loss: 26889.298203 - Val Loss: 29448.635498
+2026-03-13 05:25:32,690 - b2cf_emg - INFO - Saved new best model with Val Loss: 29448.635498
+2026-03-13 05:25:35,753 - b2cf_emg - INFO - Epoch 27/200 - Train Loss: 26069.682500 - Val Loss: 30698.014648
+2026-03-13 05:25:38,789 - b2cf_emg - INFO - Epoch 28/200 - Train Loss: 25252.456406 - Val Loss: 28447.565918
+2026-03-13 05:25:38,806 - b2cf_emg - INFO - Saved new best model with Val Loss: 28447.565918
+2026-03-13 05:25:41,859 - b2cf_emg - INFO - Epoch 29/200 - Train Loss: 24463.251484 - Val Loss: 27914.439941
+2026-03-13 05:25:41,876 - b2cf_emg - INFO - Saved new best model with Val Loss: 27914.439941
+2026-03-13 05:25:44,915 - b2cf_emg - INFO - Epoch 30/200 - Train Loss: 23634.511172 - Val Loss: 26832.961670
+2026-03-13 05:25:44,931 - b2cf_emg - INFO - Saved new best model with Val Loss: 26832.961670
+2026-03-13 05:25:48,002 - b2cf_emg - INFO - Epoch 31/200 - Train Loss: 22947.277969 - Val Loss: 26993.427734
+2026-03-13 05:25:51,058 - b2cf_emg - INFO - Epoch 32/200 - Train Loss: 22269.105859 - Val Loss: 26106.336670
+2026-03-13 05:25:51,075 - b2cf_emg - INFO - Saved new best model with Val Loss: 26106.336670
+2026-03-13 05:25:54,115 - b2cf_emg - INFO - Epoch 33/200 - Train Loss: 21553.933437 - Val Loss: 25276.605225
+2026-03-13 05:25:54,133 - b2cf_emg - INFO - Saved new best model with Val Loss: 25276.605225
+2026-03-13 05:25:57,220 - b2cf_emg - INFO - Epoch 34/200 - Train Loss: 21041.331953 - Val Loss: 26221.705322
+2026-03-13 05:26:00,262 - b2cf_emg - INFO - Epoch 35/200 - Train Loss: 20428.932734 - Val Loss: 27201.622803
+2026-03-13 05:26:03,302 - b2cf_emg - INFO - Epoch 36/200 - Train Loss: 19986.626172 - Val Loss: 24566.718506
+2026-03-13 05:26:03,321 - b2cf_emg - INFO - Saved new best model with Val Loss: 24566.718506
+2026-03-13 05:26:06,380 - b2cf_emg - INFO - Epoch 37/200 - Train Loss: 19456.295781 - Val Loss: 24599.574219
+2026-03-13 05:26:09,424 - b2cf_emg - INFO - Epoch 38/200 - Train Loss: 18974.786016 - Val Loss: 24072.495117
+2026-03-13 05:26:09,442 - b2cf_emg - INFO - Saved new best model with Val Loss: 24072.495117
+2026-03-13 05:26:12,494 - b2cf_emg - INFO - Epoch 39/200 - Train Loss: 18615.907734 - Val Loss: 22988.090088
+2026-03-13 05:26:12,512 - b2cf_emg - INFO - Saved new best model with Val Loss: 22988.090088
+2026-03-13 05:26:15,603 - b2cf_emg - INFO - Epoch 40/200 - Train Loss: 18228.580859 - Val Loss: 22847.100342
+2026-03-13 05:26:15,620 - b2cf_emg - INFO - Saved new best model with Val Loss: 22847.100342
+2026-03-13 05:26:18,694 - b2cf_emg - INFO - Epoch 41/200 - Train Loss: 17982.193828 - Val Loss: 22925.278076
+2026-03-13 05:26:21,743 - b2cf_emg - INFO - Epoch 42/200 - Train Loss: 17607.148594 - Val Loss: 22917.847656
+2026-03-13 05:26:24,787 - b2cf_emg - INFO - Epoch 43/200 - Train Loss: 17331.848242 - Val Loss: 23677.647217
+2026-03-13 05:26:27,828 - b2cf_emg - INFO - Epoch 44/200 - Train Loss: 17093.643789 - Val Loss: 22767.927734
+2026-03-13 05:26:27,847 - b2cf_emg - INFO - Saved new best model with Val Loss: 22767.927734
+2026-03-13 05:26:30,907 - b2cf_emg - INFO - Epoch 45/200 - Train Loss: 16902.070039 - Val Loss: 22853.416260
+2026-03-13 05:26:33,949 - b2cf_emg - INFO - Epoch 46/200 - Train Loss: 16738.319141 - Val Loss: 22618.601807
+2026-03-13 05:26:33,972 - b2cf_emg - INFO - Saved new best model with Val Loss: 22618.601807
+2026-03-13 05:26:37,149 - b2cf_emg - INFO - Epoch 47/200 - Train Loss: 16529.884141 - Val Loss: 23584.885742
+2026-03-13 05:26:40,538 - b2cf_emg - INFO - Epoch 48/200 - Train Loss: 16387.738242 - Val Loss: 23077.715332
+2026-03-13 05:26:43,682 - b2cf_emg - INFO - Epoch 49/200 - Train Loss: 16266.500703 - Val Loss: 22748.792969
+2026-03-13 05:26:46,720 - b2cf_emg - INFO - Epoch 50/200 - Train Loss: 16215.064141 - Val Loss: 24024.459229
+2026-03-13 05:26:49,760 - b2cf_emg - INFO - Epoch 51/200 - Train Loss: 16075.526562 - Val Loss: 22260.050293
+2026-03-13 05:26:49,778 - b2cf_emg - INFO - Saved new best model with Val Loss: 22260.050293
+2026-03-13 05:26:52,830 - b2cf_emg - INFO - Epoch 52/200 - Train Loss: 15925.292227 - Val Loss: 23249.923340
+2026-03-13 05:26:55,891 - b2cf_emg - INFO - Epoch 53/200 - Train Loss: 15852.998906 - Val Loss: 21949.426514
+2026-03-13 05:26:55,912 - b2cf_emg - INFO - Saved new best model with Val Loss: 21949.426514
+2026-03-13 05:26:58,980 - b2cf_emg - INFO - Epoch 54/200 - Train Loss: 15866.384180 - Val Loss: 22364.248779
+2026-03-13 05:27:02,018 - b2cf_emg - INFO - Epoch 55/200 - Train Loss: 15767.661719 - Val Loss: 21766.998047
+2026-03-13 05:27:02,036 - b2cf_emg - INFO - Saved new best model with Val Loss: 21766.998047
+2026-03-13 05:27:05,099 - b2cf_emg - INFO - Epoch 56/200 - Train Loss: 15695.131445 - Val Loss: 23519.359131
+2026-03-13 05:27:08,139 - b2cf_emg - INFO - Epoch 57/200 - Train Loss: 15594.152461 - Val Loss: 22008.820068
+2026-03-13 05:27:11,183 - b2cf_emg - INFO - Epoch 58/200 - Train Loss: 15628.527187 - Val Loss: 22895.157959
+2026-03-13 05:27:14,221 - b2cf_emg - INFO - Epoch 59/200 - Train Loss: 15612.400469 - Val Loss: 23096.023682
+2026-03-13 05:27:17,269 - b2cf_emg - INFO - Epoch 60/200 - Train Loss: 15541.824062 - Val Loss: 22743.456299
+2026-03-13 05:27:20,321 - b2cf_emg - INFO - Epoch 61/200 - Train Loss: 15555.104453 - Val Loss: 21910.039062
+2026-03-13 05:27:23,363 - b2cf_emg - INFO - Epoch 62/200 - Train Loss: 15426.389453 - Val Loss: 22656.842041
+2026-03-13 05:27:26,412 - b2cf_emg - INFO - Epoch 63/200 - Train Loss: 15487.759180 - Val Loss: 22336.259766
+2026-03-13 05:27:29,461 - b2cf_emg - INFO - Epoch 64/200 - Train Loss: 15393.354961 - Val Loss: 22693.272217
+2026-03-13 05:27:32,519 - b2cf_emg - INFO - Epoch 65/200 - Train Loss: 15428.310156 - Val Loss: 23529.179199
+2026-03-13 05:27:35,563 - b2cf_emg - INFO - Epoch 66/200 - Train Loss: 15389.954648 - Val Loss: 22449.134277
+2026-03-13 05:27:38,607 - b2cf_emg - INFO - Epoch 67/200 - Train Loss: 15368.476094 - Val Loss: 22091.291504
+2026-03-13 05:27:41,655 - b2cf_emg - INFO - Epoch 68/200 - Train Loss: 15351.007383 - Val Loss: 22286.756592
+2026-03-13 05:27:44,695 - b2cf_emg - INFO - Epoch 69/200 - Train Loss: 15282.590391 - Val Loss: 22138.812744
+2026-03-13 05:27:47,776 - b2cf_emg - INFO - Epoch 70/200 - Train Loss: 15276.498320 - Val Loss: 22325.717041
+2026-03-13 05:27:50,813 - b2cf_emg - INFO - Epoch 71/200 - Train Loss: 15264.536719 - Val Loss: 21850.121094
+2026-03-13 05:27:53,859 - b2cf_emg - INFO - Epoch 72/200 - Train Loss: 15309.076914 - Val Loss: 22132.054199
+2026-03-13 05:27:56,947 - b2cf_emg - INFO - Epoch 73/200 - Train Loss: 15236.542578 - Val Loss: 22299.634766
+2026-03-13 05:27:59,983 - b2cf_emg - INFO - Epoch 74/200 - Train Loss: 15225.041602 - Val Loss: 21282.927246
+2026-03-13 05:28:00,000 - b2cf_emg - INFO - Saved new best model with Val Loss: 21282.927246
+2026-03-13 05:28:03,059 - b2cf_emg - INFO - Epoch 75/200 - Train Loss: 15159.280430 - Val Loss: 21444.235840
+2026-03-13 05:28:06,104 - b2cf_emg - INFO - Epoch 76/200 - Train Loss: 15106.694102 - Val Loss: 21612.184326
+2026-03-13 05:28:09,143 - b2cf_emg - INFO - Epoch 77/200 - Train Loss: 15026.143086 - Val Loss: 21441.963379
+2026-03-13 05:28:12,179 - b2cf_emg - INFO - Epoch 78/200 - Train Loss: 15006.581523 - Val Loss: 21822.647705
+2026-03-13 05:28:15,212 - b2cf_emg - INFO - Epoch 79/200 - Train Loss: 15015.865313 - Val Loss: 21608.905518
+2026-03-13 05:28:18,260 - b2cf_emg - INFO - Epoch 80/200 - Train Loss: 14926.510781 - Val Loss: 21589.417236
+2026-03-13 05:28:21,296 - b2cf_emg - INFO - Epoch 81/200 - Train Loss: 14947.161641 - Val Loss: 21079.390625
+2026-03-13 05:28:21,314 - b2cf_emg - INFO - Saved new best model with Val Loss: 21079.390625
+2026-03-13 05:28:24,356 - b2cf_emg - INFO - Epoch 82/200 - Train Loss: 14944.719414 - Val Loss: 21604.699219
+2026-03-13 05:28:27,466 - b2cf_emg - INFO - Epoch 83/200 - Train Loss: 14881.521250 - Val Loss: 21238.595215
+2026-03-13 05:28:30,501 - b2cf_emg - INFO - Epoch 84/200 - Train Loss: 14793.335156 - Val Loss: 21980.727051
+2026-03-13 05:28:33,525 - b2cf_emg - INFO - Epoch 85/200 - Train Loss: 14851.633516 - Val Loss: 21385.836914
+2026-03-13 05:28:36,552 - b2cf_emg - INFO - Epoch 86/200 - Train Loss: 14777.788359 - Val Loss: 21483.287598
+2026-03-13 05:28:39,580 - b2cf_emg - INFO - Epoch 87/200 - Train Loss: 14772.816484 - Val Loss: 21674.459717
+2026-03-13 05:28:42,601 - b2cf_emg - INFO - Epoch 88/200 - Train Loss: 14728.942383 - Val Loss: 22320.922852
+2026-03-13 05:28:45,625 - b2cf_emg - INFO - Epoch 89/200 - Train Loss: 14679.316641 - Val Loss: 21505.014160
+2026-03-13 05:28:48,649 - b2cf_emg - INFO - Epoch 90/200 - Train Loss: 14659.634414 - Val Loss: 22016.486084
+2026-03-13 05:28:51,673 - b2cf_emg - INFO - Epoch 91/200 - Train Loss: 14563.680469 - Val Loss: 22064.810791
+2026-03-13 05:28:54,694 - b2cf_emg - INFO - Epoch 92/200 - Train Loss: 14565.750234 - Val Loss: 21643.008789
+2026-03-13 05:28:57,723 - b2cf_emg - INFO - Epoch 93/200 - Train Loss: 14567.718711 - Val Loss: 21954.417236
+2026-03-13 05:29:00,748 - b2cf_emg - INFO - Epoch 94/200 - Train Loss: 14550.755430 - Val Loss: 22000.175781
+2026-03-13 05:29:03,775 - b2cf_emg - INFO - Epoch 95/200 - Train Loss: 14503.155469 - Val Loss: 21857.061035
+2026-03-13 05:29:06,798 - b2cf_emg - INFO - Epoch 96/200 - Train Loss: 14520.527148 - Val Loss: 21958.080322
+2026-03-13 05:29:09,823 - b2cf_emg - INFO - Epoch 97/200 - Train Loss: 14503.625469 - Val Loss: 21898.373779
+2026-03-13 05:29:12,846 - b2cf_emg - INFO - Epoch 98/200 - Train Loss: 14411.912773 - Val Loss: 21937.427979
+2026-03-13 05:29:15,869 - b2cf_emg - INFO - Epoch 99/200 - Train Loss: 14366.332969 - Val Loss: 22047.053467
+2026-03-13 05:29:18,894 - b2cf_emg - INFO - Epoch 100/200 - Train Loss: 14366.295391 - Val Loss: 22492.013672
+2026-03-13 05:29:21,917 - b2cf_emg - INFO - Epoch 101/200 - Train Loss: 14356.896172 - Val Loss: 22067.719727
+2026-03-13 05:29:24,950 - b2cf_emg - INFO - Epoch 102/200 - Train Loss: 14391.531172 - Val Loss: 21562.432861
+2026-03-13 05:29:27,979 - b2cf_emg - INFO - Epoch 103/200 - Train Loss: 14274.054141 - Val Loss: 22139.915771
+2026-03-13 05:29:31,007 - b2cf_emg - INFO - Epoch 104/200 - Train Loss: 14299.376523 - Val Loss: 21795.695312
+2026-03-13 05:29:34,032 - b2cf_emg - INFO - Epoch 105/200 - Train Loss: 14300.112617 - Val Loss: 22036.087646
+2026-03-13 05:29:37,060 - b2cf_emg - INFO - Epoch 106/200 - Train Loss: 14253.373125 - Val Loss: 22255.921875
+2026-03-13 05:29:40,086 - b2cf_emg - INFO - Epoch 107/200 - Train Loss: 14286.140430 - Val Loss: 22299.919678
+2026-03-13 05:29:43,108 - b2cf_emg - INFO - Epoch 108/200 - Train Loss: 14216.270156 - Val Loss: 22392.507324
+2026-03-13 05:29:46,135 - b2cf_emg - INFO - Epoch 109/200 - Train Loss: 14157.240664 - Val Loss: 22402.236328
+2026-03-13 05:29:49,162 - b2cf_emg - INFO - Epoch 110/200 - Train Loss: 14113.594297 - Val Loss: 22484.858154
+2026-03-13 05:29:52,188 - b2cf_emg - INFO - Epoch 111/200 - Train Loss: 14173.526133 - Val Loss: 22637.102539
+2026-03-13 05:29:55,212 - b2cf_emg - INFO - Epoch 112/200 - Train Loss: 14088.438320 - Val Loss: 22107.907471
+2026-03-13 05:29:58,240 - b2cf_emg - INFO - Epoch 113/200 - Train Loss: 14125.633203 - Val Loss: 22486.186523
+2026-03-13 05:30:01,267 - b2cf_emg - INFO - Epoch 114/200 - Train Loss: 14135.644453 - Val Loss: 22103.065430
+2026-03-13 05:30:04,296 - b2cf_emg - INFO - Epoch 115/200 - Train Loss: 14044.312656 - Val Loss: 22513.318359
+2026-03-13 05:30:07,319 - b2cf_emg - INFO - Epoch 116/200 - Train Loss: 14052.658906 - Val Loss: 21928.913818
+2026-03-13 05:30:10,343 - b2cf_emg - INFO - Epoch 117/200 - Train Loss: 13953.960039 - Val Loss: 22228.692139
+2026-03-13 05:30:13,371 - b2cf_emg - INFO - Epoch 118/200 - Train Loss: 14030.347695 - Val Loss: 21947.854248
+2026-03-13 05:30:16,404 - b2cf_emg - INFO - Epoch 119/200 - Train Loss: 13998.293281 - Val Loss: 22253.338867
+2026-03-13 05:30:19,444 - b2cf_emg - INFO - Epoch 120/200 - Train Loss: 13922.772344 - Val Loss: 22549.726562
+2026-03-13 05:30:22,472 - b2cf_emg - INFO - Epoch 121/200 - Train Loss: 13914.671562 - Val Loss: 22205.341064
+2026-03-13 05:30:25,504 - b2cf_emg - INFO - Epoch 122/200 - Train Loss: 13881.047266 - Val Loss: 21723.117676
+2026-03-13 05:30:28,538 - b2cf_emg - INFO - Epoch 123/200 - Train Loss: 13856.371914 - Val Loss: 22033.832764
+2026-03-13 05:30:31,571 - b2cf_emg - INFO - Epoch 124/200 - Train Loss: 13890.891211 - Val Loss: 22486.073975
+2026-03-13 05:30:34,602 - b2cf_emg - INFO - Epoch 125/200 - Train Loss: 13862.380195 - Val Loss: 22014.250977
+2026-03-13 05:30:37,637 - b2cf_emg - INFO - Epoch 126/200 - Train Loss: 13781.061445 - Val Loss: 22556.409180
+2026-03-13 05:30:40,672 - b2cf_emg - INFO - Epoch 127/200 - Train Loss: 13799.524805 - Val Loss: 22299.449707
+2026-03-13 05:30:43,707 - b2cf_emg - INFO - Epoch 128/200 - Train Loss: 13782.090078 - Val Loss: 22523.175537
+2026-03-13 05:30:46,773 - b2cf_emg - INFO - Epoch 129/200 - Train Loss: 13804.022695 - Val Loss: 22204.860107
+2026-03-13 05:30:49,888 - b2cf_emg - INFO - Epoch 130/200 - Train Loss: 13744.024570 - Val Loss: 22576.748047
+2026-03-13 05:30:52,946 - b2cf_emg - INFO - Epoch 131/200 - Train Loss: 13698.613828 - Val Loss: 22769.890869
+2026-03-13 05:30:55,981 - b2cf_emg - INFO - Epoch 132/200 - Train Loss: 13727.684609 - Val Loss: 22383.139404
+2026-03-13 05:30:59,018 - b2cf_emg - INFO - Epoch 133/200 - Train Loss: 13673.440586 - Val Loss: 21814.715088
+2026-03-13 05:31:02,047 - b2cf_emg - INFO - Epoch 134/200 - Train Loss: 13664.578281 - Val Loss: 22321.405518
+2026-03-13 05:31:05,081 - b2cf_emg - INFO - Epoch 135/200 - Train Loss: 13670.224922 - Val Loss: 22176.180176
+2026-03-13 05:31:08,115 - b2cf_emg - INFO - Epoch 136/200 - Train Loss: 13662.242734 - Val Loss: 22312.751953
+2026-03-13 05:31:11,146 - b2cf_emg - INFO - Epoch 137/200 - Train Loss: 13615.677969 - Val Loss: 22322.803467
+2026-03-13 05:31:14,176 - b2cf_emg - INFO - Epoch 138/200 - Train Loss: 13577.811289 - Val Loss: 22478.612549
+2026-03-13 05:31:17,215 - b2cf_emg - INFO - Epoch 139/200 - Train Loss: 13599.342344 - Val Loss: 22594.642822
+2026-03-13 05:31:20,246 - b2cf_emg - INFO - Epoch 140/200 - Train Loss: 13575.144805 - Val Loss: 22449.960938
+2026-03-13 05:31:23,276 - b2cf_emg - INFO - Epoch 141/200 - Train Loss: 13573.245469 - Val Loss: 22319.677246
+2026-03-13 05:31:26,307 - b2cf_emg - INFO - Epoch 142/200 - Train Loss: 13533.202187 - Val Loss: 22323.395264
+2026-03-13 05:31:29,339 - b2cf_emg - INFO - Epoch 143/200 - Train Loss: 13526.030859 - Val Loss: 22556.136963
+2026-03-13 05:31:32,374 - b2cf_emg - INFO - Epoch 144/200 - Train Loss: 13530.119844 - Val Loss: 21714.780518
+2026-03-13 05:31:35,407 - b2cf_emg - INFO - Epoch 145/200 - Train Loss: 13557.277695 - Val Loss: 22935.702637
+2026-03-13 05:31:38,437 - b2cf_emg - INFO - Epoch 146/200 - Train Loss: 13468.032969 - Val Loss: 22498.386230
+2026-03-13 05:31:41,470 - b2cf_emg - INFO - Epoch 147/200 - Train Loss: 13475.323555 - Val Loss: 22054.963135
+2026-03-13 05:31:44,504 - b2cf_emg - INFO - Epoch 148/200 - Train Loss: 13426.853164 - Val Loss: 21814.979736
+2026-03-13 05:31:47,539 - b2cf_emg - INFO - Epoch 149/200 - Train Loss: 13404.440586 - Val Loss: 23321.822510
+2026-03-13 05:31:50,570 - b2cf_emg - INFO - Epoch 150/200 - Train Loss: 13476.975820 - Val Loss: 21874.144531
+2026-03-13 05:31:53,607 - b2cf_emg - INFO - Epoch 151/200 - Train Loss: 13436.847969 - Val Loss: 23206.454590
+2026-03-13 05:31:56,640 - b2cf_emg - INFO - Epoch 152/200 - Train Loss: 13399.562500 - Val Loss: 22366.162842
+2026-03-13 05:31:59,676 - b2cf_emg - INFO - Epoch 153/200 - Train Loss: 13317.211875 - Val Loss: 22050.307373
+2026-03-13 05:32:02,707 - b2cf_emg - INFO - Epoch 154/200 - Train Loss: 13338.123398 - Val Loss: 22256.540771
+2026-03-13 05:32:05,736 - b2cf_emg - INFO - Epoch 155/200 - Train Loss: 13399.508789 - Val Loss: 21822.384521
+2026-03-13 05:32:08,770 - b2cf_emg - INFO - Epoch 156/200 - Train Loss: 13302.682188 - Val Loss: 22036.553467
+2026-03-13 05:32:11,802 - b2cf_emg - INFO - Epoch 157/200 - Train Loss: 13300.906367 - Val Loss: 22546.135254
+2026-03-13 05:32:14,831 - b2cf_emg - INFO - Epoch 158/200 - Train Loss: 13255.085664 - Val Loss: 22083.485596
+2026-03-13 05:32:17,869 - b2cf_emg - INFO - Epoch 159/200 - Train Loss: 13251.628633 - Val Loss: 22340.362549
+2026-03-13 05:32:20,903 - b2cf_emg - INFO - Epoch 160/200 - Train Loss: 13244.641836 - Val Loss: 21906.375488
+2026-03-13 05:32:23,934 - b2cf_emg - INFO - Epoch 161/200 - Train Loss: 13200.765039 - Val Loss: 22421.242920
+2026-03-13 05:32:26,964 - b2cf_emg - INFO - Epoch 162/200 - Train Loss: 13181.824453 - Val Loss: 23085.337891
+2026-03-13 05:32:29,997 - b2cf_emg - INFO - Epoch 163/200 - Train Loss: 13266.580352 - Val Loss: 21909.137939
+2026-03-13 05:32:33,028 - b2cf_emg - INFO - Epoch 164/200 - Train Loss: 13205.359570 - Val Loss: 21975.115234
+2026-03-13 05:32:36,056 - b2cf_emg - INFO - Epoch 165/200 - Train Loss: 13193.773477 - Val Loss: 22503.298828
+2026-03-13 05:32:39,090 - b2cf_emg - INFO - Epoch 166/200 - Train Loss: 13176.839883 - Val Loss: 21741.002686
+2026-03-13 05:32:42,120 - b2cf_emg - INFO - Epoch 167/200 - Train Loss: 13114.835312 - Val Loss: 22396.345215
+2026-03-13 05:32:45,154 - b2cf_emg - INFO - Epoch 168/200 - Train Loss: 13181.707383 - Val Loss: 23085.176025
+2026-03-13 05:32:48,188 - b2cf_emg - INFO - Epoch 169/200 - Train Loss: 13179.549961 - Val Loss: 22405.622803
+2026-03-13 05:32:51,221 - b2cf_emg - INFO - Epoch 170/200 - Train Loss: 13180.569023 - Val Loss: 21686.159180
+2026-03-13 05:32:54,248 - b2cf_emg - INFO - Epoch 171/200 - Train Loss: 13076.248867 - Val Loss: 22006.512451
+2026-03-13 05:32:57,283 - b2cf_emg - INFO - Epoch 172/200 - Train Loss: 13124.496836 - Val Loss: 22023.661133
+2026-03-13 05:33:00,319 - b2cf_emg - INFO - Epoch 173/200 - Train Loss: 13078.823164 - Val Loss: 21551.401123
+2026-03-13 05:33:03,349 - b2cf_emg - INFO - Epoch 174/200 - Train Loss: 13024.702578 - Val Loss: 21617.795166
+2026-03-13 05:33:06,383 - b2cf_emg - INFO - Epoch 175/200 - Train Loss: 13021.294844 - Val Loss: 21886.874268
+2026-03-13 05:33:09,411 - b2cf_emg - INFO - Epoch 176/200 - Train Loss: 13027.891016 - Val Loss: 22290.896973
+2026-03-13 05:33:12,439 - b2cf_emg - INFO - Epoch 177/200 - Train Loss: 12998.256953 - Val Loss: 21784.844482
+2026-03-13 05:33:15,469 - b2cf_emg - INFO - Epoch 178/200 - Train Loss: 12990.078320 - Val Loss: 22290.212646
+2026-03-13 05:33:18,501 - b2cf_emg - INFO - Epoch 179/200 - Train Loss: 12932.623125 - Val Loss: 22287.176758
+2026-03-13 05:33:21,536 - b2cf_emg - INFO - Epoch 180/200 - Train Loss: 12958.398242 - Val Loss: 21870.591064
+2026-03-13 05:33:24,568 - b2cf_emg - INFO - Epoch 181/200 - Train Loss: 13008.521953 - Val Loss: 21784.176758
+2026-03-13 05:33:27,602 - b2cf_emg - INFO - Epoch 182/200 - Train Loss: 13015.318008 - Val Loss: 21951.501953
+2026-03-13 05:33:30,632 - b2cf_emg - INFO - Epoch 183/200 - Train Loss: 12949.691445 - Val Loss: 21571.938232
+2026-03-13 05:33:33,660 - b2cf_emg - INFO - Epoch 184/200 - Train Loss: 13005.886914 - Val Loss: 21319.729980
+2026-03-13 05:33:36,697 - b2cf_emg - INFO - Epoch 185/200 - Train Loss: 12864.062031 - Val Loss: 21667.350586
+2026-03-13 05:33:39,726 - b2cf_emg - INFO - Epoch 186/200 - Train Loss: 12814.864961 - Val Loss: 21960.138184
+2026-03-13 05:33:42,753 - b2cf_emg - INFO - Epoch 187/200 - Train Loss: 12854.885977 - Val Loss: 21598.131836
+2026-03-13 05:33:45,787 - b2cf_emg - INFO - Epoch 188/200 - Train Loss: 12823.589375 - Val Loss: 22132.923584
+2026-03-13 05:33:48,829 - b2cf_emg - INFO - Epoch 189/200 - Train Loss: 12812.458125 - Val Loss: 21894.920410
+2026-03-13 05:33:51,863 - b2cf_emg - INFO - Epoch 190/200 - Train Loss: 12855.397695 - Val Loss: 22094.847900
+2026-03-13 05:33:54,892 - b2cf_emg - INFO - Epoch 191/200 - Train Loss: 12927.453984 - Val Loss: 22140.531738
+2026-03-13 05:33:57,922 - b2cf_emg - INFO - Epoch 192/200 - Train Loss: 12856.328398 - Val Loss: 21973.914062
+2026-03-13 05:34:00,954 - b2cf_emg - INFO - Epoch 193/200 - Train Loss: 12811.528867 - Val Loss: 22429.519287
+2026-03-13 05:34:03,989 - b2cf_emg - INFO - Epoch 194/200 - Train Loss: 12763.727500 - Val Loss: 22266.990234
+2026-03-13 05:34:07,023 - b2cf_emg - INFO - Epoch 195/200 - Train Loss: 12834.564961 - Val Loss: 21714.746094
+2026-03-13 05:34:10,052 - b2cf_emg - INFO - Epoch 196/200 - Train Loss: 12751.725937 - Val Loss: 21622.487305
+2026-03-13 05:34:13,093 - b2cf_emg - INFO - Epoch 197/200 - Train Loss: 12735.162266 - Val Loss: 21226.761230
+2026-03-13 05:34:16,123 - b2cf_emg - INFO - Epoch 198/200 - Train Loss: 12771.903867 - Val Loss: 21835.787598
+2026-03-13 05:34:19,160 - b2cf_emg - INFO - Epoch 199/200 - Train Loss: 12685.374961 - Val Loss: 21806.329590
+2026-03-13 05:34:22,187 - b2cf_emg - INFO - Epoch 200/200 - Train Loss: 12693.945742 - Val Loss: 21766.360840
+2026-03-13 05:34:22,189 - b2cf_emg - INFO - Training complete.
+2026-03-13 05:34:22,190 - b2cf_emg - INFO - Finished Band2CleanFormer experiment for EMG.

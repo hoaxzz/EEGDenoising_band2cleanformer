@@ -1,0 +1,349 @@
+2026-03-13 04:56:39,816 - lstm_eog - INFO - Starting training for lstm_eog on cuda
+2026-03-13 04:56:41,586 - lstm_eog - INFO - Epoch 1/200 - Train Loss: 53061.319696 - Val Loss: 53835.576172
+2026-03-13 04:56:41,593 - lstm_eog - INFO - Saved new best model with Val Loss: 53835.576172
+2026-03-13 04:56:43,189 - lstm_eog - INFO - Epoch 2/200 - Train Loss: 52264.266859 - Val Loss: 52884.662109
+2026-03-13 04:56:43,197 - lstm_eog - INFO - Saved new best model with Val Loss: 52884.662109
+2026-03-13 04:56:44,801 - lstm_eog - INFO - Epoch 3/200 - Train Loss: 51186.921669 - Val Loss: 51900.005859
+2026-03-13 04:56:44,808 - lstm_eog - INFO - Saved new best model with Val Loss: 51900.005859
+2026-03-13 04:56:46,418 - lstm_eog - INFO - Epoch 4/200 - Train Loss: 50216.574630 - Val Loss: 50975.104818
+2026-03-13 04:56:46,425 - lstm_eog - INFO - Saved new best model with Val Loss: 50975.104818
+2026-03-13 04:56:48,070 - lstm_eog - INFO - Epoch 5/200 - Train Loss: 49570.387747 - Val Loss: 50163.737630
+2026-03-13 04:56:48,076 - lstm_eog - INFO - Saved new best model with Val Loss: 50163.737630
+2026-03-13 04:56:49,733 - lstm_eog - INFO - Epoch 6/200 - Train Loss: 48867.073808 - Val Loss: 49429.306641
+2026-03-13 04:56:49,739 - lstm_eog - INFO - Saved new best model with Val Loss: 49429.306641
+2026-03-13 04:56:51,346 - lstm_eog - INFO - Epoch 7/200 - Train Loss: 48017.057977 - Val Loss: 48738.571615
+2026-03-13 04:56:51,354 - lstm_eog - INFO - Saved new best model with Val Loss: 48738.571615
+2026-03-13 04:56:52,993 - lstm_eog - INFO - Epoch 8/200 - Train Loss: 47399.655016 - Val Loss: 48073.101562
+2026-03-13 04:56:52,999 - lstm_eog - INFO - Saved new best model with Val Loss: 48073.101562
+2026-03-13 04:56:54,593 - lstm_eog - INFO - Epoch 9/200 - Train Loss: 46772.658923 - Val Loss: 47429.525391
+2026-03-13 04:56:54,601 - lstm_eog - INFO - Saved new best model with Val Loss: 47429.525391
+2026-03-13 04:56:56,215 - lstm_eog - INFO - Epoch 10/200 - Train Loss: 46232.852796 - Val Loss: 46844.583984
+2026-03-13 04:56:56,222 - lstm_eog - INFO - Saved new best model with Val Loss: 46844.583984
+2026-03-13 04:56:57,814 - lstm_eog - INFO - Epoch 11/200 - Train Loss: 45576.660567 - Val Loss: 46200.144531
+2026-03-13 04:56:57,821 - lstm_eog - INFO - Saved new best model with Val Loss: 46200.144531
+2026-03-13 04:56:59,415 - lstm_eog - INFO - Epoch 12/200 - Train Loss: 44947.370066 - Val Loss: 45694.617188
+2026-03-13 04:56:59,423 - lstm_eog - INFO - Saved new best model with Val Loss: 45694.617188
+2026-03-13 04:57:01,034 - lstm_eog - INFO - Epoch 13/200 - Train Loss: 44326.213610 - Val Loss: 45095.291016
+2026-03-13 04:57:01,042 - lstm_eog - INFO - Saved new best model with Val Loss: 45095.291016
+2026-03-13 04:57:02,636 - lstm_eog - INFO - Epoch 14/200 - Train Loss: 43830.456620 - Val Loss: 44525.953125
+2026-03-13 04:57:02,644 - lstm_eog - INFO - Saved new best model with Val Loss: 44525.953125
+2026-03-13 04:57:04,265 - lstm_eog - INFO - Epoch 15/200 - Train Loss: 43278.795025 - Val Loss: 44028.288411
+2026-03-13 04:57:04,272 - lstm_eog - INFO - Saved new best model with Val Loss: 44028.288411
+2026-03-13 04:57:05,882 - lstm_eog - INFO - Epoch 16/200 - Train Loss: 42780.248972 - Val Loss: 43444.078776
+2026-03-13 04:57:05,889 - lstm_eog - INFO - Saved new best model with Val Loss: 43444.078776
+2026-03-13 04:57:07,521 - lstm_eog - INFO - Epoch 17/200 - Train Loss: 42290.547286 - Val Loss: 43039.913411
+2026-03-13 04:57:07,526 - lstm_eog - INFO - Saved new best model with Val Loss: 43039.913411
+2026-03-13 04:57:09,142 - lstm_eog - INFO - Epoch 18/200 - Train Loss: 41939.255551 - Val Loss: 42457.828776
+2026-03-13 04:57:09,150 - lstm_eog - INFO - Saved new best model with Val Loss: 42457.828776
+2026-03-13 04:57:10,782 - lstm_eog - INFO - Epoch 19/200 - Train Loss: 41305.556332 - Val Loss: 42103.804688
+2026-03-13 04:57:10,788 - lstm_eog - INFO - Saved new best model with Val Loss: 42103.804688
+2026-03-13 04:57:12,386 - lstm_eog - INFO - Epoch 20/200 - Train Loss: 40928.086554 - Val Loss: 41531.191406
+2026-03-13 04:57:12,393 - lstm_eog - INFO - Saved new best model with Val Loss: 41531.191406
+2026-03-13 04:57:13,996 - lstm_eog - INFO - Epoch 21/200 - Train Loss: 40446.298931 - Val Loss: 41084.265625
+2026-03-13 04:57:14,004 - lstm_eog - INFO - Saved new best model with Val Loss: 41084.265625
+2026-03-13 04:57:15,625 - lstm_eog - INFO - Epoch 22/200 - Train Loss: 40096.309622 - Val Loss: 40626.804688
+2026-03-13 04:57:15,633 - lstm_eog - INFO - Saved new best model with Val Loss: 40626.804688
+2026-03-13 04:57:17,220 - lstm_eog - INFO - Epoch 23/200 - Train Loss: 39634.055715 - Val Loss: 40282.505859
+2026-03-13 04:57:17,226 - lstm_eog - INFO - Saved new best model with Val Loss: 40282.505859
+2026-03-13 04:57:18,819 - lstm_eog - INFO - Epoch 24/200 - Train Loss: 39089.915090 - Val Loss: 39830.288411
+2026-03-13 04:57:18,825 - lstm_eog - INFO - Saved new best model with Val Loss: 39830.288411
+2026-03-13 04:57:20,437 - lstm_eog - INFO - Epoch 25/200 - Train Loss: 38869.087377 - Val Loss: 39401.886719
+2026-03-13 04:57:20,444 - lstm_eog - INFO - Saved new best model with Val Loss: 39401.886719
+2026-03-13 04:57:22,023 - lstm_eog - INFO - Epoch 26/200 - Train Loss: 38396.960012 - Val Loss: 39075.724609
+2026-03-13 04:57:22,029 - lstm_eog - INFO - Saved new best model with Val Loss: 39075.724609
+2026-03-13 04:57:23,605 - lstm_eog - INFO - Epoch 27/200 - Train Loss: 37884.513158 - Val Loss: 38544.572266
+2026-03-13 04:57:23,611 - lstm_eog - INFO - Saved new best model with Val Loss: 38544.572266
+2026-03-13 04:57:25,193 - lstm_eog - INFO - Epoch 28/200 - Train Loss: 37693.803865 - Val Loss: 38271.993490
+2026-03-13 04:57:25,199 - lstm_eog - INFO - Saved new best model with Val Loss: 38271.993490
+2026-03-13 04:57:26,774 - lstm_eog - INFO - Epoch 29/200 - Train Loss: 37175.434827 - Val Loss: 37951.371745
+2026-03-13 04:57:26,781 - lstm_eog - INFO - Saved new best model with Val Loss: 37951.371745
+2026-03-13 04:57:28,356 - lstm_eog - INFO - Epoch 30/200 - Train Loss: 36961.268812 - Val Loss: 37625.201172
+2026-03-13 04:57:28,362 - lstm_eog - INFO - Saved new best model with Val Loss: 37625.201172
+2026-03-13 04:57:29,943 - lstm_eog - INFO - Epoch 31/200 - Train Loss: 36546.100535 - Val Loss: 37100.329427
+2026-03-13 04:57:29,950 - lstm_eog - INFO - Saved new best model with Val Loss: 37100.329427
+2026-03-13 04:57:31,559 - lstm_eog - INFO - Epoch 32/200 - Train Loss: 36206.144326 - Val Loss: 36806.983724
+2026-03-13 04:57:31,567 - lstm_eog - INFO - Saved new best model with Val Loss: 36806.983724
+2026-03-13 04:57:33,169 - lstm_eog - INFO - Epoch 33/200 - Train Loss: 35809.914782 - Val Loss: 36569.815755
+2026-03-13 04:57:33,177 - lstm_eog - INFO - Saved new best model with Val Loss: 36569.815755
+2026-03-13 04:57:34,823 - lstm_eog - INFO - Epoch 34/200 - Train Loss: 35515.012952 - Val Loss: 36157.712240
+2026-03-13 04:57:34,830 - lstm_eog - INFO - Saved new best model with Val Loss: 36157.712240
+2026-03-13 04:57:36,451 - lstm_eog - INFO - Epoch 35/200 - Train Loss: 35237.777344 - Val Loss: 35863.797526
+2026-03-13 04:57:36,458 - lstm_eog - INFO - Saved new best model with Val Loss: 35863.797526
+2026-03-13 04:57:38,057 - lstm_eog - INFO - Epoch 36/200 - Train Loss: 34789.528783 - Val Loss: 35446.489258
+2026-03-13 04:57:38,065 - lstm_eog - INFO - Saved new best model with Val Loss: 35446.489258
+2026-03-13 04:57:39,646 - lstm_eog - INFO - Epoch 37/200 - Train Loss: 34587.102385 - Val Loss: 35241.934896
+2026-03-13 04:57:39,653 - lstm_eog - INFO - Saved new best model with Val Loss: 35241.934896
+2026-03-13 04:57:41,238 - lstm_eog - INFO - Epoch 38/200 - Train Loss: 34275.427837 - Val Loss: 34961.320964
+2026-03-13 04:57:41,246 - lstm_eog - INFO - Saved new best model with Val Loss: 34961.320964
+2026-03-13 04:57:42,881 - lstm_eog - INFO - Epoch 39/200 - Train Loss: 34034.718339 - Val Loss: 34552.519857
+2026-03-13 04:57:42,890 - lstm_eog - INFO - Saved new best model with Val Loss: 34552.519857
+2026-03-13 04:57:44,497 - lstm_eog - INFO - Epoch 40/200 - Train Loss: 33736.839330 - Val Loss: 34442.022135
+2026-03-13 04:57:44,504 - lstm_eog - INFO - Saved new best model with Val Loss: 34442.022135
+2026-03-13 04:57:46,115 - lstm_eog - INFO - Epoch 41/200 - Train Loss: 33356.207956 - Val Loss: 34060.447266
+2026-03-13 04:57:46,122 - lstm_eog - INFO - Saved new best model with Val Loss: 34060.447266
+2026-03-13 04:57:47,721 - lstm_eog - INFO - Epoch 42/200 - Train Loss: 33176.918894 - Val Loss: 33834.008138
+2026-03-13 04:57:47,728 - lstm_eog - INFO - Saved new best model with Val Loss: 33834.008138
+2026-03-13 04:57:49,315 - lstm_eog - INFO - Epoch 43/200 - Train Loss: 32802.668277 - Val Loss: 33556.812826
+2026-03-13 04:57:49,322 - lstm_eog - INFO - Saved new best model with Val Loss: 33556.812826
+2026-03-13 04:57:50,940 - lstm_eog - INFO - Epoch 44/200 - Train Loss: 32585.591694 - Val Loss: 33238.305990
+2026-03-13 04:57:50,946 - lstm_eog - INFO - Saved new best model with Val Loss: 33238.305990
+2026-03-13 04:57:52,539 - lstm_eog - INFO - Epoch 45/200 - Train Loss: 32318.599712 - Val Loss: 32850.439128
+2026-03-13 04:57:52,545 - lstm_eog - INFO - Saved new best model with Val Loss: 32850.439128
+2026-03-13 04:57:54,149 - lstm_eog - INFO - Epoch 46/200 - Train Loss: 32053.776110 - Val Loss: 32786.770182
+2026-03-13 04:57:54,156 - lstm_eog - INFO - Saved new best model with Val Loss: 32786.770182
+2026-03-13 04:57:55,804 - lstm_eog - INFO - Epoch 47/200 - Train Loss: 31711.046258 - Val Loss: 32406.900391
+2026-03-13 04:57:55,810 - lstm_eog - INFO - Saved new best model with Val Loss: 32406.900391
+2026-03-13 04:57:57,419 - lstm_eog - INFO - Epoch 48/200 - Train Loss: 31609.384971 - Val Loss: 32255.430339
+2026-03-13 04:57:57,426 - lstm_eog - INFO - Saved new best model with Val Loss: 32255.430339
+2026-03-13 04:57:59,024 - lstm_eog - INFO - Epoch 49/200 - Train Loss: 31303.424445 - Val Loss: 31978.196289
+2026-03-13 04:57:59,030 - lstm_eog - INFO - Saved new best model with Val Loss: 31978.196289
+2026-03-13 04:58:00,622 - lstm_eog - INFO - Epoch 50/200 - Train Loss: 31021.469470 - Val Loss: 31765.500651
+2026-03-13 04:58:00,629 - lstm_eog - INFO - Saved new best model with Val Loss: 31765.500651
+2026-03-13 04:58:02,233 - lstm_eog - INFO - Epoch 51/200 - Train Loss: 30905.077919 - Val Loss: 31416.278320
+2026-03-13 04:58:02,240 - lstm_eog - INFO - Saved new best model with Val Loss: 31416.278320
+2026-03-13 04:58:03,834 - lstm_eog - INFO - Epoch 52/200 - Train Loss: 30728.890419 - Val Loss: 31269.788086
+2026-03-13 04:58:03,841 - lstm_eog - INFO - Saved new best model with Val Loss: 31269.788086
+2026-03-13 04:58:05,431 - lstm_eog - INFO - Epoch 53/200 - Train Loss: 30421.586657 - Val Loss: 31176.590820
+2026-03-13 04:58:05,438 - lstm_eog - INFO - Saved new best model with Val Loss: 31176.590820
+2026-03-13 04:58:07,046 - lstm_eog - INFO - Epoch 54/200 - Train Loss: 30295.505140 - Val Loss: 31005.598633
+2026-03-13 04:58:07,053 - lstm_eog - INFO - Saved new best model with Val Loss: 31005.598633
+2026-03-13 04:58:08,687 - lstm_eog - INFO - Epoch 55/200 - Train Loss: 30081.138877 - Val Loss: 30691.022135
+2026-03-13 04:58:08,694 - lstm_eog - INFO - Saved new best model with Val Loss: 30691.022135
+2026-03-13 04:58:10,375 - lstm_eog - INFO - Epoch 56/200 - Train Loss: 29803.041427 - Val Loss: 30343.011393
+2026-03-13 04:58:10,388 - lstm_eog - INFO - Saved new best model with Val Loss: 30343.011393
+2026-03-13 04:58:12,056 - lstm_eog - INFO - Epoch 57/200 - Train Loss: 29634.882299 - Val Loss: 30249.018229
+2026-03-13 04:58:12,074 - lstm_eog - INFO - Saved new best model with Val Loss: 30249.018229
+2026-03-13 04:58:13,781 - lstm_eog - INFO - Epoch 58/200 - Train Loss: 29457.558697 - Val Loss: 30118.293945
+2026-03-13 04:58:13,790 - lstm_eog - INFO - Saved new best model with Val Loss: 30118.293945
+2026-03-13 04:58:15,440 - lstm_eog - INFO - Epoch 59/200 - Train Loss: 29099.067948 - Val Loss: 29822.740234
+2026-03-13 04:58:15,449 - lstm_eog - INFO - Saved new best model with Val Loss: 29822.740234
+2026-03-13 04:58:17,107 - lstm_eog - INFO - Epoch 60/200 - Train Loss: 28972.576583 - Val Loss: 29607.039714
+2026-03-13 04:58:17,135 - lstm_eog - INFO - Saved new best model with Val Loss: 29607.039714
+2026-03-13 04:58:18,872 - lstm_eog - INFO - Epoch 61/200 - Train Loss: 28870.973170 - Val Loss: 29600.214518
+2026-03-13 04:58:18,881 - lstm_eog - INFO - Saved new best model with Val Loss: 29600.214518
+2026-03-13 04:58:20,572 - lstm_eog - INFO - Epoch 62/200 - Train Loss: 28662.397101 - Val Loss: 29270.928060
+2026-03-13 04:58:20,624 - lstm_eog - INFO - Saved new best model with Val Loss: 29270.928060
+2026-03-13 04:58:22,469 - lstm_eog - INFO - Epoch 63/200 - Train Loss: 28369.623664 - Val Loss: 29246.931315
+2026-03-13 04:58:22,480 - lstm_eog - INFO - Saved new best model with Val Loss: 29246.931315
+2026-03-13 04:58:24,134 - lstm_eog - INFO - Epoch 64/200 - Train Loss: 28103.975021 - Val Loss: 28937.901367
+2026-03-13 04:58:24,145 - lstm_eog - INFO - Saved new best model with Val Loss: 28937.901367
+2026-03-13 04:58:25,840 - lstm_eog - INFO - Epoch 65/200 - Train Loss: 28068.414782 - Val Loss: 28947.853516
+2026-03-13 04:58:27,555 - lstm_eog - INFO - Epoch 66/200 - Train Loss: 27931.478516 - Val Loss: 28619.419596
+2026-03-13 04:58:27,570 - lstm_eog - INFO - Saved new best model with Val Loss: 28619.419596
+2026-03-13 04:58:29,242 - lstm_eog - INFO - Epoch 67/200 - Train Loss: 27769.864823 - Val Loss: 28475.205078
+2026-03-13 04:58:29,251 - lstm_eog - INFO - Saved new best model with Val Loss: 28475.205078
+2026-03-13 04:58:30,933 - lstm_eog - INFO - Epoch 68/200 - Train Loss: 27432.735197 - Val Loss: 28254.105469
+2026-03-13 04:58:30,948 - lstm_eog - INFO - Saved new best model with Val Loss: 28254.105469
+2026-03-13 04:58:32,633 - lstm_eog - INFO - Epoch 69/200 - Train Loss: 27340.544716 - Val Loss: 28777.239909
+2026-03-13 04:58:34,293 - lstm_eog - INFO - Epoch 70/200 - Train Loss: 27482.680099 - Val Loss: 28038.439779
+2026-03-13 04:58:34,302 - lstm_eog - INFO - Saved new best model with Val Loss: 28038.439779
+2026-03-13 04:58:35,920 - lstm_eog - INFO - Epoch 71/200 - Train Loss: 27133.927118 - Val Loss: 27847.695638
+2026-03-13 04:58:35,928 - lstm_eog - INFO - Saved new best model with Val Loss: 27847.695638
+2026-03-13 04:58:37,552 - lstm_eog - INFO - Epoch 72/200 - Train Loss: 26996.670950 - Val Loss: 27551.907878
+2026-03-13 04:58:37,560 - lstm_eog - INFO - Saved new best model with Val Loss: 27551.907878
+2026-03-13 04:58:39,163 - lstm_eog - INFO - Epoch 73/200 - Train Loss: 26865.691920 - Val Loss: 27645.717448
+2026-03-13 04:58:40,760 - lstm_eog - INFO - Epoch 74/200 - Train Loss: 26698.508429 - Val Loss: 27330.905273
+2026-03-13 04:58:40,769 - lstm_eog - INFO - Saved new best model with Val Loss: 27330.905273
+2026-03-13 04:58:42,380 - lstm_eog - INFO - Epoch 75/200 - Train Loss: 26494.979338 - Val Loss: 27515.791992
+2026-03-13 04:58:43,981 - lstm_eog - INFO - Epoch 76/200 - Train Loss: 26381.102076 - Val Loss: 27081.605469
+2026-03-13 04:58:43,989 - lstm_eog - INFO - Saved new best model with Val Loss: 27081.605469
+2026-03-13 04:58:45,595 - lstm_eog - INFO - Epoch 77/200 - Train Loss: 26248.620169 - Val Loss: 26986.747070
+2026-03-13 04:58:45,601 - lstm_eog - INFO - Saved new best model with Val Loss: 26986.747070
+2026-03-13 04:58:47,206 - lstm_eog - INFO - Epoch 78/200 - Train Loss: 26081.812500 - Val Loss: 26666.498698
+2026-03-13 04:58:47,213 - lstm_eog - INFO - Saved new best model with Val Loss: 26666.498698
+2026-03-13 04:58:48,894 - lstm_eog - INFO - Epoch 79/200 - Train Loss: 25768.126645 - Val Loss: 26620.943034
+2026-03-13 04:58:48,904 - lstm_eog - INFO - Saved new best model with Val Loss: 26620.943034
+2026-03-13 04:58:50,526 - lstm_eog - INFO - Epoch 80/200 - Train Loss: 25713.448396 - Val Loss: 26605.011393
+2026-03-13 04:58:50,536 - lstm_eog - INFO - Saved new best model with Val Loss: 26605.011393
+2026-03-13 04:58:52,143 - lstm_eog - INFO - Epoch 81/200 - Train Loss: 25636.937192 - Val Loss: 26492.154297
+2026-03-13 04:58:52,151 - lstm_eog - INFO - Saved new best model with Val Loss: 26492.154297
+2026-03-13 04:58:53,741 - lstm_eog - INFO - Epoch 82/200 - Train Loss: 25536.631682 - Val Loss: 26319.167643
+2026-03-13 04:58:53,748 - lstm_eog - INFO - Saved new best model with Val Loss: 26319.167643
+2026-03-13 04:58:55,335 - lstm_eog - INFO - Epoch 83/200 - Train Loss: 25394.961246 - Val Loss: 26109.104492
+2026-03-13 04:58:55,341 - lstm_eog - INFO - Saved new best model with Val Loss: 26109.104492
+2026-03-13 04:58:56,927 - lstm_eog - INFO - Epoch 84/200 - Train Loss: 25265.655428 - Val Loss: 26009.300781
+2026-03-13 04:58:56,934 - lstm_eog - INFO - Saved new best model with Val Loss: 26009.300781
+2026-03-13 04:58:58,519 - lstm_eog - INFO - Epoch 85/200 - Train Loss: 25093.844161 - Val Loss: 25987.991862
+2026-03-13 04:58:58,526 - lstm_eog - INFO - Saved new best model with Val Loss: 25987.991862
+2026-03-13 04:59:00,122 - lstm_eog - INFO - Epoch 86/200 - Train Loss: 24999.886308 - Val Loss: 25766.205729
+2026-03-13 04:59:00,130 - lstm_eog - INFO - Saved new best model with Val Loss: 25766.205729
+2026-03-13 04:59:01,747 - lstm_eog - INFO - Epoch 87/200 - Train Loss: 24852.867701 - Val Loss: 25591.902995
+2026-03-13 04:59:01,755 - lstm_eog - INFO - Saved new best model with Val Loss: 25591.902995
+2026-03-13 04:59:03,365 - lstm_eog - INFO - Epoch 88/200 - Train Loss: 24618.141345 - Val Loss: 25509.832357
+2026-03-13 04:59:03,372 - lstm_eog - INFO - Saved new best model with Val Loss: 25509.832357
+2026-03-13 04:59:04,960 - lstm_eog - INFO - Epoch 89/200 - Train Loss: 24612.502673 - Val Loss: 25400.363932
+2026-03-13 04:59:04,967 - lstm_eog - INFO - Saved new best model with Val Loss: 25400.363932
+2026-03-13 04:59:06,582 - lstm_eog - INFO - Epoch 90/200 - Train Loss: 24373.097245 - Val Loss: 25419.677083
+2026-03-13 04:59:08,172 - lstm_eog - INFO - Epoch 91/200 - Train Loss: 24253.433799 - Val Loss: 25207.194010
+2026-03-13 04:59:08,180 - lstm_eog - INFO - Saved new best model with Val Loss: 25207.194010
+2026-03-13 04:59:09,774 - lstm_eog - INFO - Epoch 92/200 - Train Loss: 24082.098376 - Val Loss: 25093.255859
+2026-03-13 04:59:09,781 - lstm_eog - INFO - Saved new best model with Val Loss: 25093.255859
+2026-03-13 04:59:11,390 - lstm_eog - INFO - Epoch 93/200 - Train Loss: 24037.702200 - Val Loss: 24988.471354
+2026-03-13 04:59:11,400 - lstm_eog - INFO - Saved new best model with Val Loss: 24988.471354
+2026-03-13 04:59:13,018 - lstm_eog - INFO - Epoch 94/200 - Train Loss: 23950.122841 - Val Loss: 24847.283529
+2026-03-13 04:59:13,025 - lstm_eog - INFO - Saved new best model with Val Loss: 24847.283529
+2026-03-13 04:59:14,630 - lstm_eog - INFO - Epoch 95/200 - Train Loss: 23858.020970 - Val Loss: 24797.935547
+2026-03-13 04:59:14,639 - lstm_eog - INFO - Saved new best model with Val Loss: 24797.935547
+2026-03-13 04:59:16,275 - lstm_eog - INFO - Epoch 96/200 - Train Loss: 23656.013569 - Val Loss: 24538.361003
+2026-03-13 04:59:16,282 - lstm_eog - INFO - Saved new best model with Val Loss: 24538.361003
+2026-03-13 04:59:17,928 - lstm_eog - INFO - Epoch 97/200 - Train Loss: 23633.319387 - Val Loss: 24575.155599
+2026-03-13 04:59:19,552 - lstm_eog - INFO - Epoch 98/200 - Train Loss: 23407.905839 - Val Loss: 24456.959961
+2026-03-13 04:59:19,560 - lstm_eog - INFO - Saved new best model with Val Loss: 24456.959961
+2026-03-13 04:59:21,164 - lstm_eog - INFO - Epoch 99/200 - Train Loss: 23404.503803 - Val Loss: 24332.050130
+2026-03-13 04:59:21,171 - lstm_eog - INFO - Saved new best model with Val Loss: 24332.050130
+2026-03-13 04:59:22,764 - lstm_eog - INFO - Epoch 100/200 - Train Loss: 23265.151316 - Val Loss: 24168.669922
+2026-03-13 04:59:22,770 - lstm_eog - INFO - Saved new best model with Val Loss: 24168.669922
+2026-03-13 04:59:24,365 - lstm_eog - INFO - Epoch 101/200 - Train Loss: 23138.856291 - Val Loss: 24268.066406
+2026-03-13 04:59:25,986 - lstm_eog - INFO - Epoch 102/200 - Train Loss: 23056.124589 - Val Loss: 24036.117839
+2026-03-13 04:59:25,993 - lstm_eog - INFO - Saved new best model with Val Loss: 24036.117839
+2026-03-13 04:59:27,587 - lstm_eog - INFO - Epoch 103/200 - Train Loss: 23118.224609 - Val Loss: 24019.230143
+2026-03-13 04:59:27,594 - lstm_eog - INFO - Saved new best model with Val Loss: 24019.230143
+2026-03-13 04:59:29,188 - lstm_eog - INFO - Epoch 104/200 - Train Loss: 22996.507504 - Val Loss: 24012.750326
+2026-03-13 04:59:29,196 - lstm_eog - INFO - Saved new best model with Val Loss: 24012.750326
+2026-03-13 04:59:30,819 - lstm_eog - INFO - Epoch 105/200 - Train Loss: 22741.674342 - Val Loss: 23736.380208
+2026-03-13 04:59:30,828 - lstm_eog - INFO - Saved new best model with Val Loss: 23736.380208
+2026-03-13 04:59:32,436 - lstm_eog - INFO - Epoch 106/200 - Train Loss: 22483.818873 - Val Loss: 23959.458659
+2026-03-13 04:59:34,026 - lstm_eog - INFO - Epoch 107/200 - Train Loss: 22662.557977 - Val Loss: 23767.564779
+2026-03-13 04:59:35,642 - lstm_eog - INFO - Epoch 108/200 - Train Loss: 22556.309827 - Val Loss: 23533.071615
+2026-03-13 04:59:35,649 - lstm_eog - INFO - Saved new best model with Val Loss: 23533.071615
+2026-03-13 04:59:37,305 - lstm_eog - INFO - Epoch 109/200 - Train Loss: 22363.893092 - Val Loss: 23458.810221
+2026-03-13 04:59:37,311 - lstm_eog - INFO - Saved new best model with Val Loss: 23458.810221
+2026-03-13 04:59:38,915 - lstm_eog - INFO - Epoch 110/200 - Train Loss: 22203.124486 - Val Loss: 23429.673503
+2026-03-13 04:59:38,922 - lstm_eog - INFO - Saved new best model with Val Loss: 23429.673503
+2026-03-13 04:59:40,521 - lstm_eog - INFO - Epoch 111/200 - Train Loss: 22132.540810 - Val Loss: 23305.720052
+2026-03-13 04:59:40,529 - lstm_eog - INFO - Saved new best model with Val Loss: 23305.720052
+2026-03-13 04:59:42,135 - lstm_eog - INFO - Epoch 112/200 - Train Loss: 22055.980160 - Val Loss: 23298.913737
+2026-03-13 04:59:42,143 - lstm_eog - INFO - Saved new best model with Val Loss: 23298.913737
+2026-03-13 04:59:43,745 - lstm_eog - INFO - Epoch 113/200 - Train Loss: 22149.552323 - Val Loss: 23255.288086
+2026-03-13 04:59:43,752 - lstm_eog - INFO - Saved new best model with Val Loss: 23255.288086
+2026-03-13 04:59:45,355 - lstm_eog - INFO - Epoch 114/200 - Train Loss: 21909.475021 - Val Loss: 22960.034831
+2026-03-13 04:59:45,362 - lstm_eog - INFO - Saved new best model with Val Loss: 22960.034831
+2026-03-13 04:59:46,968 - lstm_eog - INFO - Epoch 115/200 - Train Loss: 21685.609067 - Val Loss: 23102.132812
+2026-03-13 04:59:48,571 - lstm_eog - INFO - Epoch 116/200 - Train Loss: 21887.816406 - Val Loss: 22980.453451
+2026-03-13 04:59:50,188 - lstm_eog - INFO - Epoch 117/200 - Train Loss: 21688.886924 - Val Loss: 22715.140299
+2026-03-13 04:59:50,195 - lstm_eog - INFO - Saved new best model with Val Loss: 22715.140299
+2026-03-13 04:59:51,827 - lstm_eog - INFO - Epoch 118/200 - Train Loss: 21577.992599 - Val Loss: 22759.762370
+2026-03-13 04:59:53,446 - lstm_eog - INFO - Epoch 119/200 - Train Loss: 21434.244243 - Val Loss: 22951.066732
+2026-03-13 04:59:55,038 - lstm_eog - INFO - Epoch 120/200 - Train Loss: 21345.374383 - Val Loss: 22623.857096
+2026-03-13 04:59:55,047 - lstm_eog - INFO - Saved new best model with Val Loss: 22623.857096
+2026-03-13 04:59:56,633 - lstm_eog - INFO - Epoch 121/200 - Train Loss: 21292.602488 - Val Loss: 22490.291016
+2026-03-13 04:59:56,640 - lstm_eog - INFO - Saved new best model with Val Loss: 22490.291016
+2026-03-13 04:59:58,232 - lstm_eog - INFO - Epoch 122/200 - Train Loss: 21238.742188 - Val Loss: 22506.221354
+2026-03-13 04:59:59,830 - lstm_eog - INFO - Epoch 123/200 - Train Loss: 21008.292455 - Val Loss: 22413.850586
+2026-03-13 04:59:59,837 - lstm_eog - INFO - Saved new best model with Val Loss: 22413.850586
+2026-03-13 05:00:01,433 - lstm_eog - INFO - Epoch 124/200 - Train Loss: 21082.011822 - Val Loss: 22393.391927
+2026-03-13 05:00:01,441 - lstm_eog - INFO - Saved new best model with Val Loss: 22393.391927
+2026-03-13 05:00:03,040 - lstm_eog - INFO - Epoch 125/200 - Train Loss: 20949.958470 - Val Loss: 22372.334635
+2026-03-13 05:00:03,046 - lstm_eog - INFO - Saved new best model with Val Loss: 22372.334635
+2026-03-13 05:00:04,647 - lstm_eog - INFO - Epoch 126/200 - Train Loss: 20843.175781 - Val Loss: 22299.790365
+2026-03-13 05:00:04,655 - lstm_eog - INFO - Saved new best model with Val Loss: 22299.790365
+2026-03-13 05:00:06,250 - lstm_eog - INFO - Epoch 127/200 - Train Loss: 21012.977590 - Val Loss: 22214.635742
+2026-03-13 05:00:06,256 - lstm_eog - INFO - Saved new best model with Val Loss: 22214.635742
+2026-03-13 05:00:07,876 - lstm_eog - INFO - Epoch 128/200 - Train Loss: 20817.728927 - Val Loss: 22385.504883
+2026-03-13 05:00:09,513 - lstm_eog - INFO - Epoch 129/200 - Train Loss: 20651.893298 - Val Loss: 22069.315104
+2026-03-13 05:00:09,521 - lstm_eog - INFO - Saved new best model with Val Loss: 22069.315104
+2026-03-13 05:00:11,170 - lstm_eog - INFO - Epoch 130/200 - Train Loss: 20664.404502 - Val Loss: 21981.946289
+2026-03-13 05:00:11,176 - lstm_eog - INFO - Saved new best model with Val Loss: 21981.946289
+2026-03-13 05:00:12,799 - lstm_eog - INFO - Epoch 131/200 - Train Loss: 20382.900802 - Val Loss: 22105.431966
+2026-03-13 05:00:14,390 - lstm_eog - INFO - Epoch 132/200 - Train Loss: 20308.462479 - Val Loss: 22154.627604
+2026-03-13 05:00:16,005 - lstm_eog - INFO - Epoch 133/200 - Train Loss: 20376.568051 - Val Loss: 21970.265625
+2026-03-13 05:00:16,012 - lstm_eog - INFO - Saved new best model with Val Loss: 21970.265625
+2026-03-13 05:00:17,669 - lstm_eog - INFO - Epoch 134/200 - Train Loss: 20261.822368 - Val Loss: 21770.480143
+2026-03-13 05:00:17,677 - lstm_eog - INFO - Saved new best model with Val Loss: 21770.480143
+2026-03-13 05:00:19,290 - lstm_eog - INFO - Epoch 135/200 - Train Loss: 20141.274568 - Val Loss: 21725.372721
+2026-03-13 05:00:19,296 - lstm_eog - INFO - Saved new best model with Val Loss: 21725.372721
+2026-03-13 05:00:20,894 - lstm_eog - INFO - Epoch 136/200 - Train Loss: 20175.954359 - Val Loss: 21651.386719
+2026-03-13 05:00:20,901 - lstm_eog - INFO - Saved new best model with Val Loss: 21651.386719
+2026-03-13 05:00:22,492 - lstm_eog - INFO - Epoch 137/200 - Train Loss: 19934.509920 - Val Loss: 21561.891276
+2026-03-13 05:00:22,498 - lstm_eog - INFO - Saved new best model with Val Loss: 21561.891276
+2026-03-13 05:00:24,108 - lstm_eog - INFO - Epoch 138/200 - Train Loss: 19896.799856 - Val Loss: 21466.609701
+2026-03-13 05:00:24,117 - lstm_eog - INFO - Saved new best model with Val Loss: 21466.609701
+2026-03-13 05:00:25,806 - lstm_eog - INFO - Epoch 139/200 - Train Loss: 19779.725021 - Val Loss: 21858.648438
+2026-03-13 05:00:27,419 - lstm_eog - INFO - Epoch 140/200 - Train Loss: 19859.185238 - Val Loss: 21662.587891
+2026-03-13 05:00:29,033 - lstm_eog - INFO - Epoch 141/200 - Train Loss: 19725.555099 - Val Loss: 21582.483398
+2026-03-13 05:00:30,624 - lstm_eog - INFO - Epoch 142/200 - Train Loss: 19620.009457 - Val Loss: 21436.958984
+2026-03-13 05:00:30,632 - lstm_eog - INFO - Saved new best model with Val Loss: 21436.958984
+2026-03-13 05:00:32,229 - lstm_eog - INFO - Epoch 143/200 - Train Loss: 19516.454359 - Val Loss: 21374.527018
+2026-03-13 05:00:32,235 - lstm_eog - INFO - Saved new best model with Val Loss: 21374.527018
+2026-03-13 05:00:33,881 - lstm_eog - INFO - Epoch 144/200 - Train Loss: 19538.978104 - Val Loss: 21380.045898
+2026-03-13 05:00:35,504 - lstm_eog - INFO - Epoch 145/200 - Train Loss: 19507.931332 - Val Loss: 21496.337891
+2026-03-13 05:00:37,115 - lstm_eog - INFO - Epoch 146/200 - Train Loss: 19366.329410 - Val Loss: 21245.242188
+2026-03-13 05:00:37,122 - lstm_eog - INFO - Saved new best model with Val Loss: 21245.242188
+2026-03-13 05:00:38,731 - lstm_eog - INFO - Epoch 147/200 - Train Loss: 19356.760485 - Val Loss: 21234.811849
+2026-03-13 05:00:38,738 - lstm_eog - INFO - Saved new best model with Val Loss: 21234.811849
+2026-03-13 05:00:40,334 - lstm_eog - INFO - Epoch 148/200 - Train Loss: 19287.717414 - Val Loss: 21027.856120
+2026-03-13 05:00:40,341 - lstm_eog - INFO - Saved new best model with Val Loss: 21027.856120
+2026-03-13 05:00:41,928 - lstm_eog - INFO - Epoch 149/200 - Train Loss: 19126.432309 - Val Loss: 21067.986979
+2026-03-13 05:00:43,569 - lstm_eog - INFO - Epoch 150/200 - Train Loss: 19048.726049 - Val Loss: 21093.468750
+2026-03-13 05:00:45,172 - lstm_eog - INFO - Epoch 151/200 - Train Loss: 19098.814350 - Val Loss: 21144.228190
+2026-03-13 05:00:46,773 - lstm_eog - INFO - Epoch 152/200 - Train Loss: 19079.556538 - Val Loss: 20929.080729
+2026-03-13 05:00:46,781 - lstm_eog - INFO - Saved new best model with Val Loss: 20929.080729
+2026-03-13 05:00:48,388 - lstm_eog - INFO - Epoch 153/200 - Train Loss: 18961.351614 - Val Loss: 20862.544922
+2026-03-13 05:00:48,396 - lstm_eog - INFO - Saved new best model with Val Loss: 20862.544922
+2026-03-13 05:00:49,995 - lstm_eog - INFO - Epoch 154/200 - Train Loss: 18918.414165 - Val Loss: 20899.234049
+2026-03-13 05:00:51,586 - lstm_eog - INFO - Epoch 155/200 - Train Loss: 18749.457288 - Val Loss: 20678.663737
+2026-03-13 05:00:51,593 - lstm_eog - INFO - Saved new best model with Val Loss: 20678.663737
+2026-03-13 05:00:53,195 - lstm_eog - INFO - Epoch 156/200 - Train Loss: 18715.061369 - Val Loss: 20826.799479
+2026-03-13 05:00:54,794 - lstm_eog - INFO - Epoch 157/200 - Train Loss: 18573.532484 - Val Loss: 20861.159180
+2026-03-13 05:00:56,433 - lstm_eog - INFO - Epoch 158/200 - Train Loss: 18599.732987 - Val Loss: 20782.702148
+2026-03-13 05:00:58,031 - lstm_eog - INFO - Epoch 159/200 - Train Loss: 18677.896793 - Val Loss: 20729.372070
+2026-03-13 05:00:59,620 - lstm_eog - INFO - Epoch 160/200 - Train Loss: 18483.658923 - Val Loss: 20714.929036
+2026-03-13 05:01:01,213 - lstm_eog - INFO - Epoch 161/200 - Train Loss: 18369.278269 - Val Loss: 20613.181966
+2026-03-13 05:01:01,221 - lstm_eog - INFO - Saved new best model with Val Loss: 20613.181966
+2026-03-13 05:01:02,828 - lstm_eog - INFO - Epoch 162/200 - Train Loss: 18340.919716 - Val Loss: 20558.073893
+2026-03-13 05:01:02,835 - lstm_eog - INFO - Saved new best model with Val Loss: 20558.073893
+2026-03-13 05:01:04,452 - lstm_eog - INFO - Epoch 163/200 - Train Loss: 18300.300062 - Val Loss: 20479.525391
+2026-03-13 05:01:04,459 - lstm_eog - INFO - Saved new best model with Val Loss: 20479.525391
+2026-03-13 05:01:06,045 - lstm_eog - INFO - Epoch 164/200 - Train Loss: 18429.104235 - Val Loss: 20498.216471
+2026-03-13 05:01:07,636 - lstm_eog - INFO - Epoch 165/200 - Train Loss: 18079.041221 - Val Loss: 20619.393229
+2026-03-13 05:01:09,226 - lstm_eog - INFO - Epoch 166/200 - Train Loss: 18168.069953 - Val Loss: 20688.973307
+2026-03-13 05:01:10,861 - lstm_eog - INFO - Epoch 167/200 - Train Loss: 18280.983758 - Val Loss: 20459.153320
+2026-03-13 05:01:10,870 - lstm_eog - INFO - Saved new best model with Val Loss: 20459.153320
+2026-03-13 05:01:12,478 - lstm_eog - INFO - Epoch 168/200 - Train Loss: 17975.247738 - Val Loss: 20272.713867
+2026-03-13 05:01:12,484 - lstm_eog - INFO - Saved new best model with Val Loss: 20272.713867
+2026-03-13 05:01:14,082 - lstm_eog - INFO - Epoch 169/200 - Train Loss: 17892.734272 - Val Loss: 20509.305013
+2026-03-13 05:01:15,671 - lstm_eog - INFO - Epoch 170/200 - Train Loss: 17892.659077 - Val Loss: 20334.711589
+2026-03-13 05:01:17,271 - lstm_eog - INFO - Epoch 171/200 - Train Loss: 17792.435393 - Val Loss: 20084.017904
+2026-03-13 05:01:17,279 - lstm_eog - INFO - Saved new best model with Val Loss: 20084.017904
+2026-03-13 05:01:18,873 - lstm_eog - INFO - Epoch 172/200 - Train Loss: 17901.652858 - Val Loss: 20285.723307
+2026-03-13 05:01:20,463 - lstm_eog - INFO - Epoch 173/200 - Train Loss: 17844.867907 - Val Loss: 20275.835286
+2026-03-13 05:01:22,051 - lstm_eog - INFO - Epoch 174/200 - Train Loss: 17833.272410 - Val Loss: 20361.962891
+2026-03-13 05:01:23,646 - lstm_eog - INFO - Epoch 175/200 - Train Loss: 17802.438734 - Val Loss: 20352.055013
+2026-03-13 05:01:25,241 - lstm_eog - INFO - Epoch 176/200 - Train Loss: 17642.384817 - Val Loss: 19981.835938
+2026-03-13 05:01:25,248 - lstm_eog - INFO - Saved new best model with Val Loss: 19981.835938
+2026-03-13 05:01:26,841 - lstm_eog - INFO - Epoch 177/200 - Train Loss: 17454.517938 - Val Loss: 20013.867188
+2026-03-13 05:01:28,435 - lstm_eog - INFO - Epoch 178/200 - Train Loss: 17585.970652 - Val Loss: 20137.083333
+2026-03-13 05:01:30,024 - lstm_eog - INFO - Epoch 179/200 - Train Loss: 17421.324167 - Val Loss: 20033.958008
+2026-03-13 05:01:31,613 - lstm_eog - INFO - Epoch 180/200 - Train Loss: 17547.922595 - Val Loss: 20037.855143
+2026-03-13 05:01:33,215 - lstm_eog - INFO - Epoch 181/200 - Train Loss: 17370.370374 - Val Loss: 19875.175130
+2026-03-13 05:01:33,221 - lstm_eog - INFO - Saved new best model with Val Loss: 19875.175130
+2026-03-13 05:01:34,855 - lstm_eog - INFO - Epoch 182/200 - Train Loss: 17291.486585 - Val Loss: 19874.216146
+2026-03-13 05:01:34,861 - lstm_eog - INFO - Saved new best model with Val Loss: 19874.216146
+2026-03-13 05:01:36,524 - lstm_eog - INFO - Epoch 183/200 - Train Loss: 17245.399928 - Val Loss: 19875.429362
+2026-03-13 05:01:38,133 - lstm_eog - INFO - Epoch 184/200 - Train Loss: 17154.454924 - Val Loss: 19957.180990
+2026-03-13 05:01:39,747 - lstm_eog - INFO - Epoch 185/200 - Train Loss: 16995.427015 - Val Loss: 20097.580404
+2026-03-13 05:01:41,341 - lstm_eog - INFO - Epoch 186/200 - Train Loss: 17202.862253 - Val Loss: 19833.384115
+2026-03-13 05:01:41,349 - lstm_eog - INFO - Saved new best model with Val Loss: 19833.384115
+2026-03-13 05:01:42,990 - lstm_eog - INFO - Epoch 187/200 - Train Loss: 17004.784180 - Val Loss: 19764.873698
+2026-03-13 05:01:43,000 - lstm_eog - INFO - Saved new best model with Val Loss: 19764.873698
+2026-03-13 05:01:44,639 - lstm_eog - INFO - Epoch 188/200 - Train Loss: 16788.175216 - Val Loss: 20063.797852
+2026-03-13 05:01:46,265 - lstm_eog - INFO - Epoch 189/200 - Train Loss: 16862.958470 - Val Loss: 19720.933594
+2026-03-13 05:01:46,272 - lstm_eog - INFO - Saved new best model with Val Loss: 19720.933594
+2026-03-13 05:01:47,861 - lstm_eog - INFO - Epoch 190/200 - Train Loss: 16755.384560 - Val Loss: 19857.842773
+2026-03-13 05:01:49,461 - lstm_eog - INFO - Epoch 191/200 - Train Loss: 16844.008943 - Val Loss: 19766.512370
+2026-03-13 05:01:51,071 - lstm_eog - INFO - Epoch 192/200 - Train Loss: 16790.862356 - Val Loss: 19889.377604
+2026-03-13 05:01:52,698 - lstm_eog - INFO - Epoch 193/200 - Train Loss: 16864.318308 - Val Loss: 19721.495117
+2026-03-13 05:01:54,291 - lstm_eog - INFO - Epoch 194/200 - Train Loss: 17130.601151 - Val Loss: 19671.399740
+2026-03-13 05:01:54,299 - lstm_eog - INFO - Saved new best model with Val Loss: 19671.399740
+2026-03-13 05:01:55,890 - lstm_eog - INFO - Epoch 195/200 - Train Loss: 16754.723324 - Val Loss: 19708.746419
+2026-03-13 05:01:57,518 - lstm_eog - INFO - Epoch 196/200 - Train Loss: 16807.824219 - Val Loss: 19650.439128
+2026-03-13 05:01:57,526 - lstm_eog - INFO - Saved new best model with Val Loss: 19650.439128
+2026-03-13 05:01:59,115 - lstm_eog - INFO - Epoch 197/200 - Train Loss: 16570.498972 - Val Loss: 19624.034180
+2026-03-13 05:01:59,123 - lstm_eog - INFO - Saved new best model with Val Loss: 19624.034180
+2026-03-13 05:02:00,716 - lstm_eog - INFO - Epoch 198/200 - Train Loss: 16510.020045 - Val Loss: 19672.886719
+2026-03-13 05:02:02,313 - lstm_eog - INFO - Epoch 199/200 - Train Loss: 16372.184570 - Val Loss: 19458.630534
+2026-03-13 05:02:02,319 - lstm_eog - INFO - Saved new best model with Val Loss: 19458.630534
+2026-03-13 05:02:03,934 - lstm_eog - INFO - Epoch 200/200 - Train Loss: 16304.241674 - Val Loss: 19386.805664
+2026-03-13 05:02:03,942 - lstm_eog - INFO - Saved new best model with Val Loss: 19386.805664
+2026-03-13 05:02:03,944 - lstm_eog - INFO - Training complete.
+2026-03-13 05:02:03,945 - lstm_eog - INFO - Finished LSTM experiment for EOG.
